@@ -35,6 +35,27 @@ SCHWEIZ_WOERTER = re.compile(
     re.I)
 
 
+# Der TITEL muss nach einer Tötung/einem Angriff UND nach einer Frau klingen (oder «Femizid» enthalten).
+TAT_WOERTER = re.compile(
+    r"getötet|tot aufgefunden|tötung|tötet|ermordet|mord|erstochen|erschossen|erwürgt|erschlagen|leiche|"
+    r"tuée|tué|meurtre|homicide|assassin|poignardée|abattue|retrouvée morte|corps|"
+    r"uccisa|ucciso|omicidio|assassinat|accoltellata|trovata morta|cadavere", re.I)
+FRAU_WOERTER = re.compile(
+    r"\bfrau|ehefrau|partnerin|freundin|mutter|tochter|rentnerin|seniorin|mädchen|"
+    r"\bfemme|épouse|compagne|mère|\bfille|retraitée|"
+    r"\bdonna|moglie|compagna|madre|figlia|ragazza|anziana", re.I)
+FEMIZID = re.compile(r"femizid|féminicide|feminicide|femminicidio", re.I)
+AUSSCHLUSS = re.compile(
+    r"nahost|gaza|israel|ukraine|russland|iran|syrien|ticker|news auf einen blick|im überblick|"
+    r"proche-orient|en bref|medio oriente|in breve|serie|film|krimi|tatort|buch|roman|prozessauftakt im ausland", re.I)
+
+
+def passt_zum_thema(titel):
+    if AUSSCHLUSS.search(titel):
+        return False
+    return bool(FEMIZID.search(titel)) or (bool(TAT_WOERTER.search(titel)) and bool(FRAU_WOERTER.search(titel)))
+
+
 def ist_schweizerisch(titel, quelle_url):
     host = urllib.parse.urlparse(quelle_url or "").netloc.lower()
     return host.endswith(".ch") or bool(SCHWEIZ_WOERTER.search(titel))
@@ -60,7 +81,7 @@ def suchen():
                 datum = parsedate_to_datetime(item.findtext("pubDate")).date().isoformat()
             except Exception:  # noqa: BLE001
                 datum = datetime.now().date().isoformat()
-            if titel and link and ist_schweizerisch(titel, quelle_url):
+            if titel and link and passt_zum_thema(titel) and ist_schweizerisch(titel, quelle_url):
                 treffer.append({"titel": titel, "link": link, "quelle": quelle, "datum": datum})
     return treffer
 
