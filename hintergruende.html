@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femizide: Hintergründe – Datenlage</title>
+<meta name="description" content="Gesammelte öffentliche Daten: Suchtrends Schweiz, Femizide in der Schweiz und weltweit, Klima- und Umweltdaten.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="logo" href="index.html">Datenlage</a>
+    <nav>
+      <a href="suchtrends.html">Suchtrends</a>
+      <a href="femizide-schweiz.html">Femizide Schweiz</a>
+      <a href="hintergruende.html" class="aktiv" aria-current="page">Hintergründe</a>
+      <a href="femizide-welt.html">Femizide weltweit</a>
+      <a href="umwelt.html">Klima &amp; Umwelt</a>
+      <a href="quellen.html">Quellen</a>
+      <a href="hilfe.html" data-hilfe>Hilfe</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="bereich">
+    <div class="bereich-kopf"><h2>Femizide: Hintergründe</h2></div>
+    <p class="erklaerung">Wer sind die Täter, was sind die Auslöser, und was weiss man über die Umstände? Die Zahlen stammen aus Forschung und Behördenstatistik. Jede Grafik nennt ihre Quelle und den Zeitraum. Die Forschung untersucht meist «Partnertötungen» (Tötungen durch aktuelle oder frühere Partner) – das ist der grösste Teil der Femizide, aber nicht alle.</p>
+
+    <div class="kennzahlen" id="hg-kennzahlen"></div>
+
+    <div class="karte" id="hg-bfs-karte">
+      <div class="zeile-zwischen"><h3>Offizielle Zahlen: Getötete im häuslichen Bereich</h3><span class="stand" data-stand="bfs"></span></div>
+      <div class="diagramm hoch"><canvas id="hg-bfs"></canvas></div>
+      <p class="quelle" id="hg-bfs-quelle">Bundesamt für Statistik, Polizeiliche Kriminalstatistik. 2025: 34 Menschen durch häusliche Gewalt getötet, davon 25 weibliche Personen; 21 der Taten in einer bestehenden oder ehemaligen Partnerschaft.</p>
+    </div>
+
+    <h3 class="zwischentitel">Die Täter</h3>
+    <div class="raster zwei">
+      <div class="karte">
+        <h3>Durchschnittsalter der Täter nach Art der Tötung</h3>
+        <div class="diagramm"><canvas id="hg-alter"></canvas></div>
+        <p class="notiz">Wer die Partnerin tötet, ist im Schnitt rund 10 Jahre älter als Täter anderer Tötungsdelikte – auch weil darunter viele ältere Männer sind, die danach sich selbst töten.</p>
+        <p class="quelle">Walser, Markwalder &amp; Killias (2022): Tötungsdelikte in der Schweiz 1990–2014, Abb. 3.5 (N = 1194 Täter/-innen)</p>
+      </div>
+      <div class="karte">
+        <h3>Erwerbssituation bei Partnertötungen</h3>
+        <div class="diagramm"><canvas id="hg-erwerb"></canvas></div>
+        <p class="notiz">Die meisten Täter sind berufstätig – Femizide kommen in allen sozialen Schichten vor. Arbeitslose sind aber übervertreten. Zu Bildung und Einkommen gibt es für die Schweiz keine veröffentlichten Zahlen.</p>
+        <p class="quelle">Staubli, Markwalder &amp; Walser (2021): Ursachen von Tötungsdelikten innerhalb der Partnerschaft, im Auftrag des EBG (1990–2014)</p>
+      </div>
+      <div class="karte">
+        <h3>Weitere Merkmale der Täter bei Partnertötungen</h3>
+        <table class="tabelle">
+          <tbody>
+            <tr><td>Männlich</td><td class="zahl">90 %</td></tr>
+            <tr><td>Psychische Probleme</td><td class="zahl">34 %</td></tr>
+            <tr><td>Unter Alkoholeinfluss bei der Tat</td><td class="zahl">34 %</td></tr>
+            <tr><td>Tötet sich nach der Tat selbst</td><td class="zahl">27 %</td></tr>
+            <tr><td>Hatte das Opfer schon vorher bedroht oder geschlagen</td><td class="zahl">41 %</td></tr>
+            <tr><td>Frühere Gewalt mit Polizeieinsatz (Anteil aller Fälle)</td><td class="zahl">20 %</td></tr>
+          </tbody>
+        </table>
+        <p class="quelle">Staubli, Markwalder &amp; Walser (2021); Walser, Markwalder &amp; Killias (2022), Abb. 3.11 (2005–2014)</p>
+      </div>
+      <div class="karte">
+        <h3>Versuchte Femizide: Gerichtsurteile seit 2020</h3>
+        <table class="tabelle">
+          <tbody>
+            <tr><td>Ausgewertete Opfer</td><td class="zahl">169</td></tr>
+            <tr><td>Opfer war (Ex-)Partnerin</td><td class="zahl">75 %</td></tr>
+            <tr><td>Häufigste Methode: Würgen</td><td class="zahl">≈ 40 %</td></tr>
+            <tr><td>Frühere Gewalt erwähnt (Partner/Familie)</td><td class="zahl">⅔</td></tr>
+            <tr><td>Täter mit finanziellen Problemen</td><td class="zahl">≈ ⅓</td></tr>
+            <tr><td>Täter arbeitslos</td><td class="zahl">≈ ¼</td></tr>
+            <tr><td>Opfer hatte vorher Hilfe gesucht</td><td class="zahl">≈ ⅓</td></tr>
+          </tbody>
+        </table>
+        <p class="quelle">SRF Investigativ / SRF Data (2026): Auswertung aller auffindbaren Urteile zu versuchten Femiziden seit 2020</p>
+      </div>
+    </div>
+
+    <h3 class="zwischentitel">Auslöser und Umstände</h3>
+    <div class="raster zwei">
+      <div class="karte">
+        <h3>Motive bei getöteten Frauen</h3>
+        <div class="diagramm hoch"><canvas id="hg-motive"></canvas></div>
+        <p class="notiz">Mehrfachnennungen möglich. Trennung ist das häufigste Motiv; bei fast der Hälfte dieser Fälle spielt auch Eifersucht mit.</p>
+        <p class="quelle">Walser, Markwalder &amp; Killias (2022), Abb. 3.12 (2005–2014, 187 weibliche Opfer)</p>
+      </div>
+      <div class="karte">
+        <h3>Beziehungsstatus zur Tatzeit nach Alter des Opfers</h3>
+        <div class="diagramm hoch"><canvas id="hg-trennung"></canvas></div>
+        <p class="notiz">Bei jüngeren Opfern passiert die Tat oft während oder nach einer Trennung. Wenn eine Trennung vorausging, ging sie in 97 % der Fälle vom Opfer aus.</p>
+        <p class="quelle">Walser, Markwalder &amp; Killias (2022), Abb. 3.10 und Tab. 3.7 (1990–2014, N = 360)</p>
+      </div>
+      <div class="karte">
+        <h3>Tatwaffe bei Partnertötungen</h3>
+        <div class="diagramm"><canvas id="hg-waffe"></canvas></div>
+        <p class="notiz">Schusswaffen und Messer je fast 40 %. Ältere Täter greifen häufiger zur Schusswaffe – oft ist sie schon im Haushalt vorhanden.</p>
+        <p class="quelle">Walser, Markwalder &amp; Killias (2022), Abb. 3.19 (2005–2014)</p>
+      </div>
+      <div class="karte">
+        <h3>Die Beziehungen</h3>
+        <table class="tabelle">
+          <tbody>
+            <tr><td>Verheiratet</td><td class="zahl">62 %</td></tr>
+            <tr><td>Lebten zusammen</td><td class="zahl">61 %</td></tr>
+            <tr><td>Beziehung galt als konfliktreich</td><td class="zahl">76 %</td></tr>
+            <tr><td>… mit früherem Polizeieinsatz</td><td class="zahl">20 %</td></tr>
+            <tr><td>Galt nach aussen als harmonisch</td><td class="zahl">24 %</td></tr>
+            <tr><td>Opfer wollte sich trennen (bei bestehender Beziehung)</td><td class="zahl">41 %</td></tr>
+          </tbody>
+        </table>
+        <p class="notiz">Jede vierte Beziehung wirkte von aussen unauffällig. Am meisten Tötungen geschehen im ersten Jahr einer Beziehung.</p>
+        <p class="quelle">Walser, Markwalder &amp; Killias (2022), Tab. 3.7 (1990–2014)</p>
+      </div>
+    </div>
+
+    <aside class="hilfe">
+      <strong>Betroffen oder besorgt?</strong> Auf der Seite <a href="hilfe.html">Hilfe &amp; Prävention</a> stehen Notfallnummern, Warnsignale und was du konkret tun kannst. Notfall: <a href="tel:117">117</a> · Opferhilfe: <a href="tel:142">142</a>
+    </aside>
+
+    <details class="karte quellenliste">
+      <summary>Alle Quellen dieser Seite</summary>
+      <ul>
+        <li>Walser, S., Markwalder, N. &amp; Killias, M. (2022): <a href="https://library.oapen.org/handle/20.500.12657/58533" target="_blank" rel="noopener">Tötungsdelikte in der Schweiz von 1990 bis 2014</a>. sui generis, Open Access.</li>
+        <li>Staubli, S., Markwalder, N. &amp; Walser, S. (2021): <a href="https://www.newsd.admin.ch/newsd/message/attachments/69540.pdf" target="_blank" rel="noopener">Ursachen von Tötungsdelikten innerhalb der Partnerschaft</a>. Eidg. Büro für die Gleichstellung (EBG).</li>
+        <li>SRF Investigativ (2026): <a href="https://www.srf.ch/news/schweiz/exklusive-recherche-169-versuchte-femizide-so-brutal-ist-die-gewalt-gegen-frauen" target="_blank" rel="noopener">169 versuchte Femizide – so brutal ist die Gewalt gegen Frauen</a>.</li>
+        <li>Bundesamt für Statistik: <a href="https://www.bfs.admin.ch/bfs/de/home/statistiken/kriminalitaet-strafrecht/polizei/haeusliche-gewalt/schwere-gewalt.html" target="_blank" rel="noopener">Häusliche Gewalt – Schwere Gewalt</a>.</li>
+        <li>Albin, U. (2024): Versuchte und vollendete Femizide in der Schweiz – eine arbeits- und sozialversicherungsrechtliche Analyse. Masterarbeit ZHAW.</li>
+        <li>Stop Femizid: <a href="https://www.stopfemizid.ch" target="_blank" rel="noopener">stopfemizid.ch</a> – Dokumentation aller bekannten Femizide seit 2020.</li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<footer class="fuss">
+  <p>Private, nicht-kommerzielle Datensammlung. Alle Daten stammen aus den genannten öffentlichen Quellen und werden automatisch abgerufen; Femizid-Fälle werden einzeln geprüft. Fehler oder Hinweise bitte melden.</p>
+</footer>
+
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

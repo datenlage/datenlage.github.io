@@ -118,3 +118,25 @@ details summary { cursor: pointer; color: var(--akzent); font-size: .9rem; margi
 .hilfe { background: var(--flaeche); border-left: 4px solid var(--akzent); border-radius: 6px; padding: .8rem 1rem; font-size: .92rem; }
 .fuss { max-width: 1200px; margin: 2rem auto 0; padding: 1.5rem 1.2rem 3rem; color: var(--leise); font-size: .85rem; border-top: 1px solid var(--linie); }
 .leaflet-popup-content { font-size: .88rem; line-height: 1.45; }
+
+/* Hintergründe & Hilfe */
+.diagramm.hoch { height: 300px; }
+.zwischentitel { font-size: 1.25rem; margin: 2rem 0 .8rem; }
+.notiz { color: var(--leise); font-size: .9rem; margin: .7rem 0 0; }
+.tabelle td.zahl { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.quellenliste summary { margin: 0; font-weight: 600; }
+.quellenliste ul { font-size: .9rem; padding-left: 1.2rem; }
+.quellenliste li { margin: .4rem 0; }
+.punkte { padding-left: 1.1rem; margin: .4rem 0 0; }
+.punkte li { margin: .5rem 0; }
+.notfall { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: .8rem; margin: 1rem 0; }
+.notfall-nr { display: flex; flex-direction: column; gap: .2rem; background: var(--flaeche); border: 1px solid var(--linie);
+  border-left: 4px solid var(--rot); border-radius: 8px; padding: .8rem 1rem; text-decoration: none; color: var(--text); }
+.notfall-nr b { font-size: 1.8rem; line-height: 1; }
+.notfall-nr span { color: var(--leise); font-size: .85rem; }
+.zeitstrahl { list-style: none; padding: 0; margin: 0; }
+.zeitstrahl li { padding: .6rem 0 .6rem 1rem; border-left: 2px solid var(--linie); position: relative; }
+.zeitstrahl li::before { content: ""; position: absolute; left: -6px; top: 1rem; width: 10px; height: 10px; border-radius: 50%; background: var(--akzent); }
+.zeitstrahl b { display: inline-block; min-width: 6.5rem; }
+nav a[data-hilfe] { color: var(--rot); font-weight: 600; }
+.kachel-hilfe { border-left: 4px solid var(--rot); }

@@ -327,7 +327,7 @@ async function umwelt() {
 
 /* ============================== STATUS ============================== */
 const STATUS_NAMEN = {
-  suchtrends: "Suchtrends Schweiz", femizid_kandidaten: "Femizid-Suche (Medien)", welt_femizide: "Tötungsrate Frauen weltweit",
+  suchtrends: "Suchtrends Schweiz", femizid_kandidaten: "Femizid-Suche (Medien)", welt_femizide: "Tötungsrate Frauen weltweit", bfs_haeuslich: "Getötete im häuslichen Bereich (BFS)",
   co2: "CO₂-Konzentration", temperatur_global: "Globale Temperatur", temperatur_schweiz: "Temperatur Schweiz",
   strompreise: "Strompreise Schweiz", gletscher: "Gletscher Schweiz",
 };
@@ -339,6 +339,82 @@ async function statusTabelle() {
         <td>${e.letzter_erfolg ? zeitFmt.format(new Date(e.letzter_erfolg)) : "–"}</td>
         <td class="${e.ok ? "ok" : "fehler"}">${e.ok ? "in Ordnung" : `Fehler beim letzten Abruf${e.fehler ? `: ${esc(e.fehler).slice(0, 120)}` : ""}`}</td></tr>`).join("")
     : `<tr><td colspan="4" class="leer">Die Datensammlung ist noch nicht gelaufen.</td></tr>`;
+}
+
+/* ============================== FEMIZIDE: HINTERGRÜNDE ============================== */
+async function hintergruende() {
+  const bfs = await lade("femizide/bfs_haeuslich.json");
+  const pct = (v) => `${v.toFixed(1)} %`;
+  const tooltipPct = { plugins: { tooltip: { callbacks: { label: (c) => `${c.dataset.label ? c.dataset.label + ": " : ""}${pct(c.raw)}` } } } };
+
+  $("#hg-kennzahlen").innerHTML = [
+    ["33 %", "aller Tötungen in der Schweiz geschehen in einer (Ex-)Partnerschaft (1990–2014)"],
+    ["79 %", "der Opfer von Partnertötungen sind Frauen"],
+    ["43 Jahre", "Durchschnittsalter der Täter bei Partnertötungen"],
+    ["⅓", "der Tötungen geschehen in der Trennungsphase"],
+  ].map(([w, b]) => `<div class="kennzahl"><div class="wert">${w}</div><div class="bez">${esc(b)}</div></div>`).join("");
+
+  // Offizielle BFS-Zahlen (falls schon gesammelt)
+  stand("bfs", bfs?.aktualisiert);
+  if (bfs?.jahre?.length) {
+    const farben = [F.rot, F.orange, F.blau, F.akzent, F.gruen, F.leise];
+    diagramm("hg-bfs", {
+      type: "bar",
+      data: {
+        labels: bfs.jahre.map((j) => j.jahr),
+        datasets: bfs.serien.map((name, i) => ({ label: name, data: bfs.jahre.map((j) => j.werte[i]), backgroundColor: farben[i % farben.length], stack: "s" })),
+      },
+      options: { plugins: { legend: { display: true, position: "bottom" } }, scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, ticks: { precision: 0 }, title: { display: true, text: "Getötete Personen" } } } },
+    });
+    $("#hg-bfs-quelle").innerHTML = `<a href="${sichereUrl(bfs.link)}" target="_blank" rel="noopener">${esc(bfs.quelle)}</a>`;
+  } else {
+    document.querySelector("#hg-bfs").closest(".diagramm").outerHTML = `<p class="leer">Die Zeitreihe wird beim nächsten täglichen Datenlauf geladen.</p>`;
+  }
+
+  diagramm("hg-alter", {
+    type: "bar",
+    data: { labels: ["Partnertötung", "Verwandtschaft", "Auseinandersetzung", "Krimin. Milieu", "Andere", "Unklar"],
+      datasets: [{ data: [42.7, 33.2, 32.9, 30.0, 31.0, 29.0], backgroundColor: [F.rot, F.leise, F.leise, F.leise, F.leise, F.leise] }] },
+    options: { indexAxis: "y", scales: { x: { beginAtZero: true, title: { display: true, text: "Jahre" } }, y: { grid: { display: false } } },
+      plugins: { tooltip: { callbacks: { label: (c) => `${c.raw} Jahre` } } } },
+  });
+
+  diagramm("hg-erwerb", {
+    type: "bar",
+    data: { labels: ["Täter", "Opfer"], datasets: [
+      { label: "Erwerbstätig", data: [61, 58], backgroundColor: F.akzent },
+      { label: "Arbeitslos", data: [16, 8], backgroundColor: F.orange },
+      { label: "Anderes (Rente, IV, Ausbildung, Haushalt)", data: [23, 34], backgroundColor: F.leise },
+    ] },
+    options: { indexAxis: "y", ...tooltipPct, plugins: { ...tooltipPct.plugins, legend: { display: true, position: "bottom" } },
+      scales: { x: { stacked: true, max: 100, ticks: { callback: (v) => v + " %" } }, y: { stacked: true, grid: { display: false } } } },
+  });
+
+  const motive = [["Trennung", 33.7], ["Streit", 28.3], ["Eifersucht", 18.7], ["Psychische Störung des Täters", 17.6], ["Täter wollte sich selbst töten", 12.8], ["Mitleid", 6.4], ["Geld, Macht", 6.4], ["Sexuelles Motiv", 2.7], ["Bestrafung", 1.6], ["Rache/Ehre", 1.1]];
+  diagramm("hg-motive", {
+    type: "bar",
+    data: { labels: motive.map((m) => m[0]), datasets: [{ data: motive.map((m) => m[1]), backgroundColor: motive.map((m, i) => (i < 3 ? F.rot : F.leise)) }] },
+    options: { indexAxis: "y", ...tooltipPct, scales: { x: { ticks: { callback: (v) => v + " %" } }, y: { grid: { display: false } } } },
+  });
+
+  const altersklassen = ["unter 25", "25–34", "35–44", "45–54", "55–64", "über 64"];
+  diagramm("hg-trennung", {
+    type: "bar",
+    data: { labels: altersklassen, datasets: [
+      { label: "In der Trennungsphase", data: [37.0, 34.6, 35.2, 32.1, 18.5, 5.1], backgroundColor: F.rot },
+      { label: "Bereits getrennt", data: [23.9, 25.9, 25.2, 17.9, 11.1, 0], backgroundColor: F.orange },
+      { label: "Beziehung bestand", data: [39.1, 39.5, 39.6, 50.0, 70.4, 94.9], backgroundColor: F.leise },
+    ] },
+    options: { ...tooltipPct, plugins: { ...tooltipPct.plugins, legend: { display: true, position: "bottom" } },
+      scales: { x: { stacked: true, grid: { display: false }, title: { display: true, text: "Alter des Opfers" } }, y: { stacked: true, max: 100, ticks: { callback: (v) => v + " %" } } } },
+  });
+
+  const waffen = [["Schusswaffe", 38.9], ["Messer/Stichwaffe", 38.9], ["Würgen, Ersticken", 13.4], ["Stumpfer Gegenstand", 3.4], ["Schlagen, Treten", 2.0], ["Anderes", 3.4]];
+  diagramm("hg-waffe", {
+    type: "bar",
+    data: { labels: waffen.map((w) => w[0]), datasets: [{ data: waffen.map((w) => w[1]), backgroundColor: F.akzent }] },
+    options: { indexAxis: "y", ...tooltipPct, scales: { x: { ticks: { callback: (v) => v + " %" } }, y: { grid: { display: false } } } },
+  });
 }
 
 /* ============================== ÜBERSICHT (Startseite) ============================== */
@@ -373,7 +449,7 @@ async function uebersicht() {
 // Jede Seite enthält nur ihren Bereich – es läuft nur, was auf der Seite vorhanden ist.
 const bereiche = [
   ["#ue-trend", uebersicht], ["#trends-aktuell", suchtrends], ["#fem-karte", femizideSchweiz],
-  ["#welt-karte", femizideWelt], ["#co2-diagramm", umwelt], ["#status-tabelle", statusTabelle],
+  ["#welt-karte", femizideWelt], ["#co2-diagramm", umwelt], ["#hg-alter", hintergruende], ["#status-tabelle", statusTabelle],
 ];
 for (const [sel, f] of bereiche) {
   if (document.querySelector(sel)) f().catch((e) => console.error(f.name, e));

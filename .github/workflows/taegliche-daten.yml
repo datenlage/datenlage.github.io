@@ -19,6 +19,8 @@ jobs:
         with: { python-version: "3.12" }
       - name: Umweltdaten
         run: python scripts/collect_umwelt.py
+      - name: BFS häusliche Gewalt
+        run: python scripts/collect_bfs.py
       - name: Weltkarte
         run: python scripts/collect_welt.py
       - name: Femizid-Kandidaten suchen
