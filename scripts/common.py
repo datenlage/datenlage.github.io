@@ -1,6 +1,7 @@
 """Gemeinsame Hilfsfunktionen für alle Sammelskripte (nur Python-Standardbibliothek)."""
 import json
 import os
+import socket
 import time
 import traceback
 import urllib.request
@@ -16,8 +17,17 @@ def jetzt_iso():
     return datetime.now(timezone.utc).replace(microsecond=0).isoformat()
 
 
+def _nur_ipv4():
+    """Erzwingt IPv4 (manche Server sind von GitHub aus per IPv6 nicht erreichbar)."""
+    original = socket.getaddrinfo
+
+    def nur4(host, port, family=0, *a, **kw):
+        return original(host, port, socket.AF_INET, *a, **kw)
+    socket.getaddrinfo = nur4
+
+
 def hole(url, timeout=60, versuche=3, header=None):
-    """Lädt eine URL und gibt die Bytes zurück. Wiederholt bei Fehlern."""
+    """Lädt eine URL und gibt die Bytes zurück. Wiederholt bei Fehlern (ab dem 2. Versuch nur IPv4)."""
     h = {"User-Agent": USER_AGENT, "Accept": "*/*"}
     if header:
         h.update(header)
@@ -29,6 +39,8 @@ def hole(url, timeout=60, versuche=3, header=None):
                 return r.read()
         except Exception as e:  # noqa: BLE001
             letzter = e
+            if "unreachable" in str(e).lower() or "errno 101" in str(e).lower():
+                _nur_ipv4()
             time.sleep(3 * (i + 1))
     raise RuntimeError(f"Abruf fehlgeschlagen: {url} ({letzter})")
 
