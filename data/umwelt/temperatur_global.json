@@ -1,0 +1,736 @@
+{
+ "aktualisiert": "2026-12-19T21:02:01+00:00",
+ "quelle": "NASA GISS Surface Temperature Analysis (GISTEMP v4), Referenz 1951-1980",
+ "jahre": [
+  {
+   "jahr": 1880,
+   "abweichung": -0.17
+  },
+  {
+   "jahr": 1881,
+   "abweichung": -0.09
+  },
+  {
+   "jahr": 1882,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1883,
+   "abweichung": -0.17
+  },
+  {
+   "jahr": 1884,
+   "abweichung": -0.29
+  },
+  {
+   "jahr": 1885,
+   "abweichung": -0.34
+  },
+  {
+   "jahr": 1886,
+   "abweichung": -0.32
+  },
+  {
+   "jahr": 1887,
+   "abweichung": -0.36
+  },
+  {
+   "jahr": 1888,
+   "abweichung": -0.18
+  },
+  {
+   "jahr": 1889,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1890,
+   "abweichung": -0.36
+  },
+  {
+   "jahr": 1891,
+   "abweichung": -0.23
+  },
+  {
+   "jahr": 1892,
+   "abweichung": -0.28
+  },
+  {
+   "jahr": 1893,
+   "abweichung": -0.31
+  },
+  {
+   "jahr": 1894,
+   "abweichung": -0.31
+  },
+  {
+   "jahr": 1895,
+   "abweichung": -0.23
+  },
+  {
+   "jahr": 1896,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1897,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1898,
+   "abweichung": -0.28
+  },
+  {
+   "jahr": 1899,
+   "abweichung": -0.18
+  },
+  {
+   "jahr": 1900,
+   "abweichung": -0.09
+  },
+  {
+   "jahr": 1901,
+   "abweichung": -0.16
+  },
+  {
+   "jahr": 1902,
+   "abweichung": -0.29
+  },
+  {
+   "jahr": 1903,
+   "abweichung": -0.37
+  },
+  {
+   "jahr": 1904,
+   "abweichung": -0.47
+  },
+  {
+   "jahr": 1905,
+   "abweichung": -0.26
+  },
+  {
+   "jahr": 1906,
+   "abweichung": -0.22
+  },
+  {
+   "jahr": 1907,
+   "abweichung": -0.38
+  },
+  {
+   "jahr": 1908,
+   "abweichung": -0.42
+  },
+  {
+   "jahr": 1909,
+   "abweichung": -0.48
+  },
+  {
+   "jahr": 1910,
+   "abweichung": -0.43
+  },
+  {
+   "jahr": 1911,
+   "abweichung": -0.44
+  },
+  {
+   "jahr": 1912,
+   "abweichung": -0.37
+  },
+  {
+   "jahr": 1913,
+   "abweichung": -0.35
+  },
+  {
+   "jahr": 1914,
+   "abweichung": -0.16
+  },
+  {
+   "jahr": 1915,
+   "abweichung": -0.14
+  },
+  {
+   "jahr": 1916,
+   "abweichung": -0.36
+  },
+  {
+   "jahr": 1917,
+   "abweichung": -0.46
+  },
+  {
+   "jahr": 1918,
+   "abweichung": -0.3
+  },
+  {
+   "jahr": 1919,
+   "abweichung": -0.28
+  },
+  {
+   "jahr": 1920,
+   "abweichung": -0.27
+  },
+  {
+   "jahr": 1921,
+   "abweichung": -0.19
+  },
+  {
+   "jahr": 1922,
+   "abweichung": -0.29
+  },
+  {
+   "jahr": 1923,
+   "abweichung": -0.27
+  },
+  {
+   "jahr": 1924,
+   "abweichung": -0.27
+  },
+  {
+   "jahr": 1925,
+   "abweichung": -0.22
+  },
+  {
+   "jahr": 1926,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1927,
+   "abweichung": -0.22
+  },
+  {
+   "jahr": 1928,
+   "abweichung": -0.2
+  },
+  {
+   "jahr": 1929,
+   "abweichung": -0.36
+  },
+  {
+   "jahr": 1930,
+   "abweichung": -0.16
+  },
+  {
+   "jahr": 1931,
+   "abweichung": -0.09
+  },
+  {
+   "jahr": 1932,
+   "abweichung": -0.16
+  },
+  {
+   "jahr": 1933,
+   "abweichung": -0.29
+  },
+  {
+   "jahr": 1934,
+   "abweichung": -0.13
+  },
+  {
+   "jahr": 1935,
+   "abweichung": -0.2
+  },
+  {
+   "jahr": 1936,
+   "abweichung": -0.15
+  },
+  {
+   "jahr": 1937,
+   "abweichung": -0.03
+  },
+  {
+   "jahr": 1938,
+   "abweichung": 0.0
+  },
+  {
+   "jahr": 1939,
+   "abweichung": -0.02
+  },
+  {
+   "jahr": 1940,
+   "abweichung": 0.12
+  },
+  {
+   "jahr": 1941,
+   "abweichung": 0.18
+  },
+  {
+   "jahr": 1942,
+   "abweichung": 0.06
+  },
+  {
+   "jahr": 1943,
+   "abweichung": 0.09
+  },
+  {
+   "jahr": 1944,
+   "abweichung": 0.2
+  },
+  {
+   "jahr": 1945,
+   "abweichung": 0.09
+  },
+  {
+   "jahr": 1946,
+   "abweichung": -0.07
+  },
+  {
+   "jahr": 1947,
+   "abweichung": -0.03
+  },
+  {
+   "jahr": 1948,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1949,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1950,
+   "abweichung": -0.17
+  },
+  {
+   "jahr": 1951,
+   "abweichung": -0.07
+  },
+  {
+   "jahr": 1952,
+   "abweichung": 0.01
+  },
+  {
+   "jahr": 1953,
+   "abweichung": 0.08
+  },
+  {
+   "jahr": 1954,
+   "abweichung": -0.13
+  },
+  {
+   "jahr": 1955,
+   "abweichung": -0.14
+  },
+  {
+   "jahr": 1956,
+   "abweichung": -0.19
+  },
+  {
+   "jahr": 1957,
+   "abweichung": 0.05
+  },
+  {
+   "jahr": 1958,
+   "abweichung": 0.06
+  },
+  {
+   "jahr": 1959,
+   "abweichung": 0.03
+  },
+  {
+   "jahr": 1960,
+   "abweichung": -0.02
+  },
+  {
+   "jahr": 1961,
+   "abweichung": 0.06
+  },
+  {
+   "jahr": 1962,
+   "abweichung": 0.03
+  },
+  {
+   "jahr": 1963,
+   "abweichung": 0.05
+  },
+  {
+   "jahr": 1964,
+   "abweichung": -0.2
+  },
+  {
+   "jahr": 1965,
+   "abweichung": -0.11
+  },
+  {
+   "jahr": 1966,
+   "abweichung": -0.06
+  },
+  {
+   "jahr": 1967,
+   "abweichung": -0.02
+  },
+  {
+   "jahr": 1968,
+   "abweichung": -0.08
+  },
+  {
+   "jahr": 1969,
+   "abweichung": 0.05
+  },
+  {
+   "jahr": 1970,
+   "abweichung": 0.03
+  },
+  {
+   "jahr": 1971,
+   "abweichung": -0.08
+  },
+  {
+   "jahr": 1972,
+   "abweichung": 0.01
+  },
+  {
+   "jahr": 1973,
+   "abweichung": 0.16
+  },
+  {
+   "jahr": 1974,
+   "abweichung": -0.07
+  },
+  {
+   "jahr": 1975,
+   "abweichung": -0.01
+  },
+  {
+   "jahr": 1976,
+   "abweichung": -0.1
+  },
+  {
+   "jahr": 1977,
+   "abweichung": 0.18
+  },
+  {
+   "jahr": 1978,
+   "abweichung": 0.07
+  },
+  {
+   "jahr": 1979,
+   "abweichung": 0.16
+  },
+  {
+   "jahr": 1980,
+   "abweichung": 0.26
+  },
+  {
+   "jahr": 1981,
+   "abweichung": 0.32
+  },
+  {
+   "jahr": 1982,
+   "abweichung": 0.14
+  },
+  {
+   "jahr": 1983,
+   "abweichung": 0.31
+  },
+  {
+   "jahr": 1984,
+   "abweichung": 0.16
+  },
+  {
+   "jahr": 1985,
+   "abweichung": 0.12
+  },
+  {
+   "jahr": 1986,
+   "abweichung": 0.18
+  },
+  {
+   "jahr": 1987,
+   "abweichung": 0.32
+  },
+  {
+   "jahr": 1988,
+   "abweichung": 0.39
+  },
+  {
+   "jahr": 1989,
+   "abweichung": 0.27
+  },
+  {
+   "jahr": 1990,
+   "abweichung": 0.45
+  },
+  {
+   "jahr": 1991,
+   "abweichung": 0.41
+  },
+  {
+   "jahr": 1992,
+   "abweichung": 0.22
+  },
+  {
+   "jahr": 1993,
+   "abweichung": 0.23
+  },
+  {
+   "jahr": 1994,
+   "abweichung": 0.31
+  },
+  {
+   "jahr": 1995,
+   "abweichung": 0.45
+  },
+  {
+   "jahr": 1996,
+   "abweichung": 0.33
+  },
+  {
+   "jahr": 1997,
+   "abweichung": 0.47
+  },
+  {
+   "jahr": 1998,
+   "abweichung": 0.61
+  },
+  {
+   "jahr": 1999,
+   "abweichung": 0.38
+  },
+  {
+   "jahr": 2000,
+   "abweichung": 0.39
+  },
+  {
+   "jahr": 2001,
+   "abweichung": 0.54
+  },
+  {
+   "jahr": 2002,
+   "abweichung": 0.63
+  },
+  {
+   "jahr": 2003,
+   "abweichung": 0.62
+  },
+  {
+   "jahr": 2004,
+   "abweichung": 0.54
+  },
+  {
+   "jahr": 2005,
+   "abweichung": 0.68
+  },
+  {
+   "jahr": 2006,
+   "abweichung": 0.64
+  },
+  {
+   "jahr": 2007,
+   "abweichung": 0.67
+  },
+  {
+   "jahr": 2008,
+   "abweichung": 0.55
+  },
+  {
+   "jahr": 2009,
+   "abweichung": 0.66
+  },
+  {
+   "jahr": 2010,
+   "abweichung": 0.73
+  },
+  {
+   "jahr": 2011,
+   "abweichung": 0.61
+  },
+  {
+   "jahr": 2012,
+   "abweichung": 0.65
+  },
+  {
+   "jahr": 2013,
+   "abweichung": 0.68
+  },
+  {
+   "jahr": 2014,
+   "abweichung": 0.75
+  },
+  {
+   "jahr": 2015,
+   "abweichung": 0.9
+  },
+  {
+   "jahr": 2016,
+   "abweichung": 1.01
+  },
+  {
+   "jahr": 2017,
+   "abweichung": 0.92
+  },
+  {
+   "jahr": 2018,
+   "abweichung": 0.85
+  },
+  {
+   "jahr": 2019,
+   "abweichung": 0.98
+  },
+  {
+   "jahr": 2020,
+   "abweichung": 1.01
+  },
+  {
+   "jahr": 2021,
+   "abweichung": 0.85
+  },
+  {
+   "jahr": 2022,
+   "abweichung": 0.89
+  },
+  {
+   "jahr": 2023,
+   "abweichung": 1.17
+  },
+  {
+   "jahr": 2024,
+   "abweichung": 1.28
+  },
+  {
+   "jahr": 2025,
+   "abweichung": 1.19
+  }
+ ],
+ "monate": [
+  {
+   "monat": "2023-12",
+   "abweichung": 1.35
+  },
+  {
+   "monat": "2024-01",
+   "abweichung": 1.25
+  },
+  {
+   "monat": "2024-02",
+   "abweichung": 1.43
+  },
+  {
+   "monat": "2024-03",
+   "abweichung": 1.39
+  },
+  {
+   "monat": "2024-04",
+   "abweichung": 1.32
+  },
+  {
+   "monat": "2024-05",
+   "abweichung": 1.16
+  },
+  {
+   "monat": "2024-06",
+   "abweichung": 1.23
+  },
+  {
+   "monat": "2024-07",
+   "abweichung": 1.2
+  },
+  {
+   "monat": "2024-08",
+   "abweichung": 1.3
+  },
+  {
+   "monat": "2024-09",
+   "abweichung": 1.21
+  },
+  {
+   "monat": "2024-10",
+   "abweichung": 1.34
+  },
+  {
+   "monat": "2024-11",
+   "abweichung": 1.29
+  },
+  {
+   "monat": "2024-12",
+   "abweichung": 1.26
+  },
+  {
+   "monat": "2025-01",
+   "abweichung": 1.37
+  },
+  {
+   "monat": "2025-02",
+   "abweichung": 1.25
+  },
+  {
+   "monat": "2025-03",
+   "abweichung": 1.36
+  },
+  {
+   "monat": "2025-04",
+   "abweichung": 1.24
+  },
+  {
+   "monat": "2025-05",
+   "abweichung": 1.07
+  },
+  {
+   "monat": "2025-06",
+   "abweichung": 1.06
+  },
+  {
+   "monat": "2025-07",
+   "abweichung": 1.02
+  },
+  {
+   "monat": "2025-08",
+   "abweichung": 1.17
+  },
+  {
+   "monat": "2025-09",
+   "abweichung": 1.24
+  },
+  {
+   "monat": "2025-10",
+   "abweichung": 1.19
+  },
+  {
+   "monat": "2025-11",
+   "abweichung": 1.21
+  },
+  {
+   "monat": "2025-12",
+   "abweichung": 1.05
+  },
+  {
+   "monat": "2026-01",
+   "abweichung": 1.08
+  },
+  {
+   "monat": "2026-02",
+   "abweichung": 1.23
+  },
+  {
+   "monat": "2026-03",
+   "abweichung": 1.3
+  },
+  {
+   "monat": "2026-04",
+   "abweichung": 1.16
+  },
+  {
+   "monat": "2026-05",
+   "abweichung": 1.13
+  },
+  {
+   "monat": "2026-06",
+   "abweichung": 1.17
+  },
+  {
+   "monat": "2026-07",
+   "abweichung": 1.24
+  },
+  {
+   "monat": "2026-08",
+   "abweichung": 1.44
+  },
+  {
+   "monat": "2026-09",
+   "abweichung": 1.39
+  },
+  {
+   "monat": "2026-10",
+   "abweichung": 1.54
+  },
+  {
+   "monat": "2026-11",
+   "abweichung": 1.72
+  }
+ ]
+}

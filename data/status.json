@@ -4,5 +4,47 @@
   "ok": true,
   "letzter_erfolg": "2026-12-19T20:56:13+00:00",
   "quelle": "Google Trends (trends.google.com)"
+ },
+ "co2": {
+  "letzter_versuch": "2026-12-19T21:02:01+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:01+00:00",
+  "quelle": "NOAA Mauna Loa"
+ },
+ "temperatur_global": {
+  "letzter_versuch": "2026-12-19T21:02:01+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:01+00:00",
+  "quelle": "NASA GISTEMP"
+ },
+ "temperatur_schweiz": {
+  "letzter_versuch": "2026-12-19T21:02:02+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:02+00:00",
+  "quelle": "Open-Meteo"
+ },
+ "strompreise": {
+  "letzter_versuch": "2026-12-19T21:02:12+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:12+00:00",
+  "quelle": "Energy-Charts / Fraunhofer ISE"
+ },
+ "gletscher": {
+  "letzter_versuch": "2026-12-19T21:02:14+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:14+00:00",
+  "quelle": "GLAMOS"
+ },
+ "welt_femizide": {
+  "letzter_versuch": "2026-12-19T21:02:14+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:14+00:00",
+  "quelle": "UNODC / Weltbank"
+ },
+ "femizid_kandidaten": {
+  "letzter_versuch": "2026-12-19T21:02:20+00:00",
+  "ok": true,
+  "letzter_erfolg": "2026-12-19T21:02:20+00:00",
+  "quelle": "Google News (Schweizer Medien)"
  }
 }

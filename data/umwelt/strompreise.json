@@ -1,12 +1,8 @@
 {
- "aktualisiert": "2026-12-19T20:55:50+00:00",
+ "aktualisiert": "2026-12-19T21:02:12+00:00",
  "quelle": "CC BY 4.0 (creativecommons.org/licenses/by/4.0) from Bundesnetzagentur | SMARD.de",
  "einheit": "EUR / MWh",
  "stunden": [
-  {
-   "zeit": "2026-12-17T22:00:00+01:00",
-   "preis": 227.1
-  },
   {
    "zeit": "2026-12-17T22:15:00+01:00",
    "preis": 225.4
