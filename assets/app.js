@@ -53,7 +53,8 @@ async function suchtrends() {
   stand("trends", d?.aktualisiert);
   const liste = $("#trends-aktuell");
   if (!d?.aktuell?.length) { liste.innerHTML = `<li class="leer">Noch keine Daten – die erste Abfrage läuft innerhalb von zwei Stunden.</li>`; return; }
-  liste.innerHTML = d.aktuell.slice(0, 20).map((e) => {
+  const sortiert = d.aktuell.map((e, i) => ({ ...e, i })).sort((a, b) => (b.traffic || 0) - (a.traffic || 0) || a.i - b.i);
+  liste.innerHTML = sortiert.slice(0, 20).map((e) => {
     const n = e.news?.[0];
     return `<li><span class="begriff">${esc(e.begriff)}</span>
       <span class="menge">${e.traffic ? zahlFmt.format(e.traffic) + "+" : esc(e.traffic_text)}</span>
