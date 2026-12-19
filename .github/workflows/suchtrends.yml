@@ -1,0 +1,19 @@
+name: Suchtrends sammeln
+on:
+  schedule:
+    - cron: "17 */2 * * *"   # alle 2 Stunden
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: daten-speichern
+  cancel-in-progress: false
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/collect_trends.py
+      - run: bash .github/workflows/_commit.sh "Suchtrends aktualisiert"

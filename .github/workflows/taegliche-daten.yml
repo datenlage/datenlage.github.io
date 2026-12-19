@@ -1,0 +1,27 @@
+name: Tägliche Daten sammeln
+on:
+  schedule:
+    - cron: "43 5 * * *"   # täglich ca. 06:43/07:43 Schweizer Zeit
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daten-speichern
+  cancel-in-progress: false
+jobs:
+  sammeln:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Umweltdaten
+        run: python scripts/collect_umwelt.py
+      - name: Weltkarte
+        run: python scripts/collect_welt.py
+      - name: Femizid-Kandidaten suchen
+        run: python scripts/femizid_kandidaten.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: bash .github/workflows/_commit.sh "Tägliche Daten aktualisiert"

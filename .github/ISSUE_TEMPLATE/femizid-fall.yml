@@ -1,0 +1,101 @@
+name: Femizid-Fall erfassen
+description: Einen geprüften Fall für die Karte erfassen. Erscheint erst nach dem Label «bestätigt» auf der Website.
+title: "Fall: "
+labels: ["femizid-fall"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Keine Namen** von Opfer oder Täter eintragen. Nur das, was in seriösen Medienberichten oder Polizeimeldungen steht.
+        Nach dem Speichern dem Issue das Label **bestätigt** geben – erst dann erscheint der Fall auf der Website.
+        Später ändern (z. B. Stand des Verfahrens): Issue bearbeiten, die Website wird automatisch nachgeführt.
+  - type: input
+    id: datum
+    attributes:
+      label: Datum der Tat
+      description: "Format JJJJ-MM-TT, z. B. 2026-12-01. Wenn unbekannt: Datum der ersten Meldung."
+    validations:
+      required: true
+  - type: dropdown
+    id: art
+    attributes:
+      label: Art
+      options:
+        - Femizid
+        - Versuchter Femizid
+    validations:
+      required: true
+  - type: input
+    id: gemeinde
+    attributes:
+      label: Gemeinde
+      description: Leer lassen, wenn nicht bekannt – dann wird der Kantonsmittelpunkt verwendet.
+  - type: dropdown
+    id: kanton
+    attributes:
+      label: Kanton
+      options: [AG, AI, AR, BE, BL, BS, FR, GE, GL, GR, JU, LU, NE, NW, OW, SG, SH, SO, SZ, TG, TI, UR, VD, VS, ZG, ZH]
+    validations:
+      required: true
+  - type: input
+    id: alter_opfer
+    attributes:
+      label: Alter Opfer
+      description: Zahl oder leer lassen.
+  - type: input
+    id: alter_taeter
+    attributes:
+      label: Alter Täter
+      description: Zahl oder leer lassen.
+  - type: dropdown
+    id: beziehung
+    attributes:
+      label: Beziehung Täter zum Opfer
+      options:
+        - Partner / Ehemann
+        - Ex-Partner
+        - Sohn
+        - Vater
+        - Bruder
+        - anderer Verwandter
+        - Bekannter
+        - Unbekannter
+        - unklar
+    validations:
+      required: true
+  - type: input
+    id: tatwaffe
+    attributes:
+      label: Tatwaffe / Tathergang
+      description: Kurz, z. B. «Schusswaffe», «Messer». Leer lassen, wenn unbekannt.
+  - type: dropdown
+    id: verfahren
+    attributes:
+      label: Stand des Verfahrens
+      options:
+        - Ermittlung
+        - Anklage erhoben
+        - verurteilt (nicht rechtskräftig)
+        - verurteilt (rechtskräftig)
+        - freigesprochen
+        - Täter tot / kein Verfahren
+        - unbekannt
+    validations:
+      required: true
+  - type: input
+    id: weitere_opfer
+    attributes:
+      label: Weitere Opfer
+      description: Z. B. «2 Kinder getötet». Ohne Namen. Leer lassen, wenn keine.
+  - type: textarea
+    id: berichte
+    attributes:
+      label: Berichte
+      description: Ein Link pro Zeile (Medienberichte, Polizeimeldung).
+    validations:
+      required: true
+  - type: input
+    id: koordinaten
+    attributes:
+      label: Koordinaten (optional)
+      description: "Nur falls die Gemeinde falsch gefunden wird: «47.37, 8.54»"

@@ -1,0 +1,23 @@
+name: Femizid-Fall übernehmen
+on:
+  issues:
+    types: [labeled, unlabeled, edited]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: daten-speichern
+  cancel-in-progress: false
+jobs:
+  uebernehmen:
+    # Nur Fall-Formulare; wer bestätigen darf, prüft das Skript (Admin-/Maintain-Rechte)
+    if: contains(github.event.issue.labels.*.name, 'femizid-fall')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/femizid_bestaetigen.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: bash .github/workflows/_commit.sh "Femizid-Fälle aktualisiert (Issue #${{ github.event.issue.number }})"
