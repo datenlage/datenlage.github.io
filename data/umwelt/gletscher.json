@@ -1,0 +1,529 @@
+{
+ "aktualisiert": "2026-12-19T20:55:51+00:00",
+ "quelle": "GLAMOS – Glacier Monitoring Switzerland, Massenbilanz Release 2026 (CC BY 4.0)",
+ "jahre": [
+  {
+   "jahr": 1950,
+   "mittel_mm": -1577,
+   "anzahl": 5
+  },
+  {
+   "jahr": 1951,
+   "mittel_mm": 112,
+   "anzahl": 5
+  },
+  {
+   "jahr": 1952,
+   "mittel_mm": -907,
+   "anzahl": 5
+  },
+  {
+   "jahr": 1953,
+   "mittel_mm": -71,
+   "anzahl": 5
+  },
+  {
+   "jahr": 1954,
+   "mittel_mm": 63,
+   "anzahl": 5
+  },
+  {
+   "jahr": 1955,
+   "mittel_mm": 319,
+   "anzahl": 7
+  },
+  {
+   "jahr": 1956,
+   "mittel_mm": -193,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1957,
+   "mittel_mm": -38,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1958,
+   "mittel_mm": -626,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1959,
+   "mittel_mm": -697,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1960,
+   "mittel_mm": 276,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1961,
+   "mittel_mm": -235,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1962,
+   "mittel_mm": -160,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1963,
+   "mittel_mm": -270,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1964,
+   "mittel_mm": -715,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1965,
+   "mittel_mm": 300,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1966,
+   "mittel_mm": 272,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1967,
+   "mittel_mm": 216,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1968,
+   "mittel_mm": 287,
+   "anzahl": 13
+  },
+  {
+   "jahr": 1969,
+   "mittel_mm": 33,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1970,
+   "mittel_mm": -124,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1971,
+   "mittel_mm": -488,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1972,
+   "mittel_mm": -22,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1973,
+   "mittel_mm": -754,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1974,
+   "mittel_mm": 191,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1975,
+   "mittel_mm": 255,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1976,
+   "mittel_mm": -317,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1977,
+   "mittel_mm": 1112,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1978,
+   "mittel_mm": 1212,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1979,
+   "mittel_mm": -386,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1980,
+   "mittel_mm": 877,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1981,
+   "mittel_mm": 294,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1982,
+   "mittel_mm": -821,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1983,
+   "mittel_mm": -578,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1984,
+   "mittel_mm": 252,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1985,
+   "mittel_mm": -457,
+   "anzahl": 12
+  },
+  {
+   "jahr": 1986,
+   "mittel_mm": -661,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1987,
+   "mittel_mm": -847,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1988,
+   "mittel_mm": -567,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1989,
+   "mittel_mm": -543,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1990,
+   "mittel_mm": -1272,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1991,
+   "mittel_mm": -1021,
+   "anzahl": 10
+  },
+  {
+   "jahr": 1992,
+   "mittel_mm": -607,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1993,
+   "mittel_mm": 133,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1994,
+   "mittel_mm": -701,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1995,
+   "mittel_mm": 4,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1996,
+   "mittel_mm": -270,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1997,
+   "mittel_mm": -478,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1998,
+   "mittel_mm": -1333,
+   "anzahl": 11
+  },
+  {
+   "jahr": 1999,
+   "mittel_mm": -367,
+   "anzahl": 11
+  },
+  {
+   "jahr": 2000,
+   "mittel_mm": -392,
+   "anzahl": 11
+  },
+  {
+   "jahr": 2001,
+   "mittel_mm": 223,
+   "anzahl": 11
+  },
+  {
+   "jahr": 2002,
+   "mittel_mm": -450,
+   "anzahl": 12
+  },
+  {
+   "jahr": 2003,
+   "mittel_mm": -1958,
+   "anzahl": 12
+  },
+  {
+   "jahr": 2004,
+   "mittel_mm": -531,
+   "anzahl": 12
+  },
+  {
+   "jahr": 2005,
+   "mittel_mm": -946,
+   "anzahl": 13
+  },
+  {
+   "jahr": 2006,
+   "mittel_mm": -1251,
+   "anzahl": 14
+  },
+  {
+   "jahr": 2007,
+   "mittel_mm": -572,
+   "anzahl": 18
+  },
+  {
+   "jahr": 2008,
+   "mittel_mm": -820,
+   "anzahl": 18
+  },
+  {
+   "jahr": 2009,
+   "mittel_mm": -787,
+   "anzahl": 18
+  },
+  {
+   "jahr": 2010,
+   "mittel_mm": -652,
+   "anzahl": 20
+  },
+  {
+   "jahr": 2011,
+   "mittel_mm": -1436,
+   "anzahl": 20
+  },
+  {
+   "jahr": 2012,
+   "mittel_mm": -1079,
+   "anzahl": 24
+  },
+  {
+   "jahr": 2013,
+   "mittel_mm": -312,
+   "anzahl": 27
+  },
+  {
+   "jahr": 2014,
+   "mittel_mm": -433,
+   "anzahl": 29
+  },
+  {
+   "jahr": 2015,
+   "mittel_mm": -1364,
+   "anzahl": 30
+  },
+  {
+   "jahr": 2016,
+   "mittel_mm": -705,
+   "anzahl": 31
+  },
+  {
+   "jahr": 2017,
+   "mittel_mm": -1510,
+   "anzahl": 30
+  },
+  {
+   "jahr": 2018,
+   "mittel_mm": -1356,
+   "anzahl": 32
+  },
+  {
+   "jahr": 2019,
+   "mittel_mm": -1052,
+   "anzahl": 31
+  },
+  {
+   "jahr": 2020,
+   "mittel_mm": -838,
+   "anzahl": 31
+  },
+  {
+   "jahr": 2021,
+   "mittel_mm": -467,
+   "anzahl": 31
+  },
+  {
+   "jahr": 2022,
+   "mittel_mm": -3065,
+   "anzahl": 29
+  },
+  {
+   "jahr": 2023,
+   "mittel_mm": -2181,
+   "anzahl": 30
+  },
+  {
+   "jahr": 2024,
+   "mittel_mm": -1047,
+   "anzahl": 29
+  },
+  {
+   "jahr": 2025,
+   "mittel_mm": -1543,
+   "anzahl": 28
+  },
+  {
+   "jahr": 2026,
+   "mittel_mm": -2973,
+   "anzahl": 27
+  }
+ ],
+ "neuestes_jahr": 2026,
+ "gletscher": [
+  {
+   "gletscher": "Glacier de Tsanfleuron",
+   "jahr": 2026,
+   "bilanz_mm": -3981
+  },
+  {
+   "gletscher": "Griesgletscher",
+   "jahr": 2026,
+   "bilanz_mm": -3799
+  },
+  {
+   "gletscher": "Glacier d'Otemma",
+   "jahr": 2026,
+   "bilanz_mm": -3670
+  },
+  {
+   "gletscher": "Glacier du Sex Rouge",
+   "jahr": 2026,
+   "bilanz_mm": -3616
+  },
+  {
+   "gletscher": "Glacier d'Orny",
+   "jahr": 2026,
+   "bilanz_mm": -3613
+  },
+  {
+   "gletscher": "Hohsaasgletscher",
+   "jahr": 2026,
+   "bilanz_mm": -3495
+  },
+  {
+   "gletscher": "Ghiacciaio del Basòdino",
+   "jahr": 2026,
+   "bilanz_mm": -3384
+  },
+  {
+   "gletscher": "Silvrettagletscher",
+   "jahr": 2026,
+   "bilanz_mm": -3237
+  },
+  {
+   "gletscher": "Vadret dal Corvatsch",
+   "jahr": 2026,
+   "bilanz_mm": -3236
+  },
+  {
+   "gletscher": "Claridenfirn",
+   "jahr": 2026,
+   "bilanz_mm": -3216
+  },
+  {
+   "gletscher": "Glacier de la Plaine Morte",
+   "jahr": 2026,
+   "bilanz_mm": -3203
+  },
+  {
+   "gletscher": "Glatscher da Plattas / Glatscher da Medel",
+   "jahr": 2026,
+   "bilanz_mm": -3196
+  },
+  {
+   "gletscher": "Grosser Aletschgletscher",
+   "jahr": 2026,
+   "bilanz_mm": -3061
+  },
+  {
+   "gletscher": "Glacier de Tortin",
+   "jahr": 2026,
+   "bilanz_mm": -2995
+  },
+  {
+   "gletscher": "Schwarzberggletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2943
+  },
+  {
+   "gletscher": "Glacier du Giétro",
+   "jahr": 2026,
+   "bilanz_mm": -2889
+  },
+  {
+   "gletscher": "Vadret dal Murtèl",
+   "jahr": 2026,
+   "bilanz_mm": -2843
+  },
+  {
+   "gletscher": "Rhonegletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2828
+  },
+  {
+   "gletscher": "Oberaargletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2558
+  },
+  {
+   "gletscher": "Allalingletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2518
+  },
+  {
+   "gletscher": "Vadret Pers",
+   "jahr": 2026,
+   "bilanz_mm": -2510
+  },
+  {
+   "gletscher": "Alphubelgletscher N",
+   "jahr": 2026,
+   "bilanz_mm": -2463
+  },
+  {
+   "gletscher": "Chessjengletscher NW",
+   "jahr": 2026,
+   "bilanz_mm": -2397
+  },
+  {
+   "gletscher": "Glacier de Corbassière",
+   "jahr": 2026,
+   "bilanz_mm": -2353
+  },
+  {
+   "gletscher": "Findelgletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2314
+  },
+  {
+   "gletscher": "Hohlaubgletscher",
+   "jahr": 2026,
+   "bilanz_mm": -2222
+  },
+  {
+   "gletscher": "Vadret da Morteratsch",
+   "jahr": 2026,
+   "bilanz_mm": -1735
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "aktualisiert": "2026-12-19T20:55:47+00:00",
+ "quelle": "Open-Meteo (open-meteo.com), Modelldaten ERA5; Normwert 1991-2020",
+ "aktuell": [
+  {
+   "ort": "Zürich",
+   "temp": 6.5,
+   "zeit": "2026-12-19T21:45"
+  },
+  {
+   "ort": "Bern",
+   "temp": 5.8,
+   "zeit": "2026-12-19T21:45"
+  },
+  {
+   "ort": "Genf",
+   "temp": 6.2,
+   "zeit": "2026-12-19T21:45"
+  },
+  {
+   "ort": "Lugano",
+   "temp": 7.1,
+   "zeit": "2026-12-19T21:45"
+  },
+  {
+   "ort": "Davos",
+   "temp": 2.6,
+   "zeit": "2026-12-19T21:45"
+  },
+  {
+   "ort": "Jungfraujoch",
+   "temp": -12.6,
+   "zeit": "2026-12-19T21:45"
+  }
+ ],
+ "zuerich_monate": [
+  {
+   "monat": "2023-12",
+   "temp": 3.72,
+   "abweichung": 1.51
+  },
+  {
+   "monat": "2024-01",
+   "temp": 2.07,
+   "abweichung": 0.66
+  },
+  {
+   "monat": "2024-02",
+   "temp": 6.09,
+   "abweichung": 4.0
+  },
+  {
+   "monat": "2024-03",
+   "temp": 7.62,
+   "abweichung": 1.98
+  },
+  {
+   "monat": "2024-04",
+   "temp": 9.51,
+   "abweichung": 0.21
+  },
+  {
+   "monat": "2024-05",
+   "temp": 14.09,
+   "abweichung": 0.57
+  },
+  {
+   "monat": "2024-06",
+   "temp": 17.89,
+   "abweichung": 0.67
+  },
+  {
+   "monat": "2024-07",
+   "temp": 20.62,
+   "abweichung": 1.4
+  },
+  {
+   "monat": "2024-08",
+   "temp": 21.45,
+   "abweichung": 2.28
+  },
+  {
+   "monat": "2024-09",
+   "temp": 14.94,
+   "abweichung": -0.09
+  },
+  {
+   "monat": "2024-10",
+   "temp": 12.1,
+   "abweichung": 1.32
+  },
+  {
+   "monat": "2024-11",
+   "temp": 5.52,
+   "abweichung": 0.02
+  },
+  {
+   "monat": "2024-12",
+   "temp": 1.92,
+   "abweichung": -0.29
+  },
+  {
+   "monat": "2025-01",
+   "temp": 1.85,
+   "abweichung": 0.44
+  },
+  {
+   "monat": "2025-02",
+   "temp": 2.81,
+   "abweichung": 0.71
+  },
+  {
+   "monat": "2025-03",
+   "temp": 6.6,
+   "abweichung": 0.97
+  },
+  {
+   "monat": "2025-04",
+   "temp": 10.78,
+   "abweichung": 1.48
+  },
+  {
+   "monat": "2025-05",
+   "temp": 13.78,
+   "abweichung": 0.26
+  },
+  {
+   "monat": "2025-06",
+   "temp": 21.24,
+   "abweichung": 4.02
+  },
+  {
+   "monat": "2025-07",
+   "temp": 19.52,
+   "abweichung": 0.31
+  },
+  {
+   "monat": "2025-08",
+   "temp": 19.95,
+   "abweichung": 0.79
+  },
+  {
+   "monat": "2025-09",
+   "temp": 15.39,
+   "abweichung": 0.36
+  },
+  {
+   "monat": "2025-10",
+   "temp": 10.1,
+   "abweichung": -0.69
+  },
+  {
+   "monat": "2025-11",
+   "temp": 4.94,
+   "abweichung": -0.56
+  },
+  {
+   "monat": "2025-12",
+   "temp": 2.24,
+   "abweichung": 0.03
+  },
+  {
+   "monat": "2026-01",
+   "temp": 0.05,
+   "abweichung": -1.35
+  },
+  {
+   "monat": "2026-02",
+   "temp": 4.74,
+   "abweichung": 2.64
+  },
+  {
+   "monat": "2026-03",
+   "temp": 6.0,
+   "abweichung": 0.37
+  },
+  {
+   "monat": "2026-04",
+   "temp": 11.61,
+   "abweichung": 2.32
+  },
+  {
+   "monat": "2026-05",
+   "temp": 15.87,
+   "abweichung": 2.34
+  },
+  {
+   "monat": "2026-06",
+   "temp": 21.97,
+   "abweichung": 4.75
+  },
+  {
+   "monat": "2026-07",
+   "temp": 23.85,
+   "abweichung": 4.64
+  },
+  {
+   "monat": "2026-08",
+   "temp": 23.65,
+   "abweichung": 4.48
+  },
+  {
+   "monat": "2026-09",
+   "temp": 18.81,
+   "abweichung": 3.78
+  },
+  {
+   "monat": "2026-10",
+   "temp": 12.17,
+   "abweichung": 1.39
+  },
+  {
+   "monat": "2026-11",
+   "temp": 5.77,
+   "abweichung": 0.28
+  }
+ ],
+ "zuerich_jahre": [
+  {
+   "jahr": 1991,
+   "temp": 9.38
+  },
+  {
+   "jahr": 1992,
+   "temp": 10.1
+  },
+  {
+   "jahr": 1993,
+   "temp": 9.7
+  },
+  {
+   "jahr": 1994,
+   "temp": 10.82
+  },
+  {
+   "jahr": 1995,
+   "temp": 9.72
+  },
+  {
+   "jahr": 1996,
+   "temp": 8.76
+  },
+  {
+   "jahr": 1997,
+   "temp": 9.91
+  },
+  {
+   "jahr": 1998,
+   "temp": 9.75
+  },
+  {
+   "jahr": 1999,
+   "temp": 9.63
+  },
+  {
+   "jahr": 2000,
+   "temp": 10.38
+  },
+  {
+   "jahr": 2001,
+   "temp": 9.77
+  },
+  {
+   "jahr": 2002,
+   "temp": 10.32
+  },
+  {
+   "jahr": 2003,
+   "temp": 10.79
+  },
+  {
+   "jahr": 2004,
+   "temp": 9.56
+  },
+  {
+   "jahr": 2005,
+   "temp": 9.42
+  },
+  {
+   "jahr": 2006,
+   "temp": 10.26
+  },
+  {
+   "jahr": 2007,
+   "temp": 10.27
+  },
+  {
+   "jahr": 2008,
+   "temp": 9.8
+  },
+  {
+   "jahr": 2009,
+   "temp": 9.95
+  },
+  {
+   "jahr": 2010,
+   "temp": 8.96
+  },
+  {
+   "jahr": 2011,
+   "temp": 10.73
+  },
+  {
+   "jahr": 2012,
+   "temp": 9.89
+  },
+  {
+   "jahr": 2013,
+   "temp": 9.52
+  },
+  {
+   "jahr": 2014,
+   "temp": 10.85
+  },
+  {
+   "jahr": 2015,
+   "temp": 10.75
+  },
+  {
+   "jahr": 2016,
+   "temp": 10.2
+  },
+  {
+   "jahr": 2017,
+   "temp": 10.23
+  },
+  {
+   "jahr": 2018,
+   "temp": 11.46
+  },
+  {
+   "jahr": 2019,
+   "temp": 10.79
+  },
+  {
+   "jahr": 2020,
+   "temp": 11.05
+  },
+  {
+   "jahr": 2021,
+   "temp": 9.78
+  },
+  {
+   "jahr": 2022,
+   "temp": 11.59
+  },
+  {
+   "jahr": 2023,
+   "temp": 11.57
+  },
+  {
+   "jahr": 2024,
+   "temp": 11.15
+  },
+  {
+   "jahr": 2025,
+   "temp": 10.77
+  }
+ ]
+}
