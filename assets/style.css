@@ -34,9 +34,18 @@ h4 { font-size: .9rem; margin: 1rem 0 .4rem; color: var(--leise); font-weight: 6
 nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
 nav a { text-decoration: none; color: var(--leise); font-size: .95rem; }
 nav a:hover { color: var(--text); }
+nav a.aktiv { color: var(--text); font-weight: 600; box-shadow: inset 0 -2px 0 var(--akzent); }
+
+.kacheln { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
+.kachel { display: flex; flex-direction: column; gap: .3rem; background: var(--flaeche); border: 1px solid var(--linie);
+  border-radius: var(--radius); padding: 1.1rem 1.2rem; text-decoration: none; color: var(--text); transition: border-color .15s, transform .15s; }
+.kachel:hover { border-color: var(--akzent); transform: translateY(-2px); }
+.kachel-titel { color: var(--leise); font-size: .9rem; font-weight: 600; }
+.kachel-wert { font-size: 1.7rem; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.kachel-bez { color: var(--leise); font-size: .85rem; }
 
 main { max-width: 1200px; margin: auto; padding: 0 1.2rem; }
-.bereich { padding: 2.5rem 0 1rem; scroll-margin-top: 60px; }
+.bereich { padding: 2rem 0 1rem; }
 .bereich-kopf { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: .4rem; }
 .erklaerung { color: var(--leise); max-width: 75ch; margin: 0 0 1.2rem; }
 .stand { color: var(--leise); font-size: .85rem; margin: 0; }

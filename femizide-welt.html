@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femizide weltweit – Datenlage</title>
+<meta name="description" content="Gesammelte öffentliche Daten: Suchtrends Schweiz, Femizide in der Schweiz und weltweit, Klima- und Umweltdaten.">
+<link rel="stylesheet" href="assets/lib/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="logo" href="index.html">Datenlage</a>
+    <nav>
+      <a href="suchtrends.html">Suchtrends</a>
+      <a href="femizide-schweiz.html">Femizide Schweiz</a>
+      <a href="femizide-welt.html" class="aktiv" aria-current="page">Femizide weltweit</a>
+      <a href="umwelt.html">Klima & Umwelt</a>
+      <a href="quellen.html">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="femizide-welt" class="bereich">
+    <div class="bereich-kopf">
+      <h2>Tötungen von Frauen weltweit</h2>
+      <p class="stand" data-stand="welt"></p>
+    </div>
+    <p class="erklaerung">Vorsätzliche Tötungen von Frauen pro 100'000 Frauen, neuestes verfügbares Jahr pro Land (UNODC). Eine einheitliche Femizid-Statistik nach Land gibt es weltweit nicht – diese Zahl umfasst alle Tötungen von Frauen und ist der beste vergleichbare Näherungswert. Land anklicken für den Verlauf.</p>
+    <div class="raster karte-gross">
+      <div class="karte ohne-rand">
+        <div id="welt-karte" class="leaflet-karte"></div>
+        <div class="legende" id="welt-legende"></div>
+      </div>
+      <div class="karte">
+        <h3 id="welt-titel">Höchste Raten</h3>
+        <div id="welt-detail"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="fuss">
+  <p>Private, nicht-kommerzielle Datensammlung. Alle Daten stammen aus den genannten öffentlichen Quellen und werden automatisch abgerufen; Femizid-Fälle werden einzeln geprüft. Fehler oder Hinweise bitte melden.</p>
+</footer>
+
+<script src="assets/lib/leaflet/leaflet.js"></script>
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

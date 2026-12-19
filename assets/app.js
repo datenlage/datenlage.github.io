@@ -29,12 +29,14 @@ function stand(schluessel, iso, praefix = "Stand") {
   });
 }
 
-Chart.defaults.color = F.leise;
-Chart.defaults.borderColor = F.linie;
-Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
-Chart.defaults.plugins.legend.display = false;
-Chart.defaults.maintainAspectRatio = false;
-Chart.defaults.animation = false;
+if (window.Chart) {
+  Chart.defaults.color = F.leise;
+  Chart.defaults.borderColor = F.linie;
+  Chart.defaults.font.family = getComputedStyle(document.body).fontFamily;
+  Chart.defaults.plugins.legend.display = false;
+  Chart.defaults.maintainAspectRatio = false;
+  Chart.defaults.animation = false;
+}
 const diagramme = {};
 function diagramm(id, konfig) {
   if (diagramme[id]) diagramme[id].destroy();
@@ -339,7 +341,40 @@ async function statusTabelle() {
     : `<tr><td colspan="4" class="leer">Die Datensammlung ist noch nicht gelaufen.</td></tr>`;
 }
 
+/* ============================== ÜBERSICHT (Startseite) ============================== */
+async function uebersicht() {
+  const [tr, fem, welt, co2, tg, gl, strom] = await Promise.all([
+    lade("trends.json"), lade("femizide/faelle.json"), lade("welt/frauen_toetungsrate.json"),
+    lade("umwelt/co2.json"), lade("umwelt/temperatur_global.json"), lade("umwelt/gletscher.json"), lade("umwelt/strompreise.json"),
+  ]);
+  const setze = (id, text) => { const el = document.getElementById(id); if (el && text != null) el.textContent = text; };
+  const top = (tr?.aktuell || []).slice().sort((a, b) => (b.traffic || 0) - (a.traffic || 0))[0];
+  if (top) setze("ue-trend", top.begriff);
+  const jahr = String(new Date().getFullYear());
+  if (!fem?.faelle?.length) {
+    setze("ue-femizide-bez", "noch keine Fälle erfasst");
+  } else {
+    setze("ue-femizide", (fem.faelle || []).filter((f) => !f.versuch && f.datum.startsWith(jahr)).length);
+    setze("ue-femizide-bez", `erfasste Femizide ${jahr}`);
+  }
+  if (welt?.laender) setze("ue-welt", Object.keys(welt.laender).length);
+  const c = co2?.werte?.at(-1);
+  if (c) { setze("ue-co2", `${c.ppm.toFixed(1)} ppm`); setze("ue-co2-bez", `Mauna Loa, ${c.monat}`); }
+  const t = tg?.jahre?.at(-1);
+  if (t) { setze("ue-temp", `${t.abweichung >= 0 ? "+" : ""}${t.abweichung.toFixed(2)} °C`); setze("ue-temp-bez", `${t.jahr}, gegenüber 1951–1980`); }
+  const g = gl?.jahre?.at(-1);
+  if (g) { setze("ue-gletscher", `${zahlFmt.format(g.mittel_mm)} mm`); setze("ue-gletscher-bez", `Massenbilanz ${g.jahr}, Mittel ${g.anzahl} Gletscher`); }
+  const heute = new Date().toISOString().slice(0, 10);
+  const s = (strom?.tage || []).filter((x) => x.tag <= heute).at(-1);
+  if (s) { setze("ue-strom", `${s.mittel.toFixed(0)} ${strom.einheit.replace(/\s/g, "")}`); setze("ue-strom-bez", `Tagesmittel Börse, ${datumFmt.format(new Date(s.tag))}`); }
+}
+
 /* ============================== START ============================== */
-for (const [name, f] of Object.entries({ suchtrends, femizideSchweiz, femizideWelt, umwelt, statusTabelle })) {
-  f().catch((e) => console.error(name, e));
+// Jede Seite enthält nur ihren Bereich – es läuft nur, was auf der Seite vorhanden ist.
+const bereiche = [
+  ["#ue-trend", uebersicht], ["#trends-aktuell", suchtrends], ["#fem-karte", femizideSchweiz],
+  ["#welt-karte", femizideWelt], ["#co2-diagramm", umwelt], ["#status-tabelle", statusTabelle],
+];
+for (const [sel, f] of bereiche) {
+  if (document.querySelector(sel)) f().catch((e) => console.error(f.name, e));
 }

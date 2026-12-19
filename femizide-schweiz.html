@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Femizide Schweiz – Datenlage</title>
+<meta name="description" content="Gesammelte öffentliche Daten: Suchtrends Schweiz, Femizide in der Schweiz und weltweit, Klima- und Umweltdaten.">
+<link rel="stylesheet" href="assets/lib/leaflet/leaflet.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="kopf">
+  <div class="kopf-innen">
+    <a class="logo" href="index.html">Datenlage</a>
+    <nav>
+      <a href="suchtrends.html">Suchtrends</a>
+      <a href="femizide-schweiz.html" class="aktiv" aria-current="page">Femizide Schweiz</a>
+      <a href="femizide-welt.html">Femizide weltweit</a>
+      <a href="umwelt.html">Klima & Umwelt</a>
+      <a href="quellen.html">Quellen</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section id="femizide-ch" class="bereich">
+    <div class="bereich-kopf">
+      <h2>Femizide in der Schweiz</h2>
+      <p class="stand" data-stand="femizide"></p>
+    </div>
+    <p class="erklaerung">Tötungen von Frauen und Mädchen, weil sie Frauen sind – meist durch (Ex-)Partner oder Familienangehörige. Jeder Fall ist anhand von Medienberichten oder Polizeimeldungen geprüft und verlinkt. Namen von Opfern und Tätern werden nicht veröffentlicht.</p>
+
+    <div class="kennzahlen" id="fem-kennzahlen"></div>
+
+    <div class="raster karte-gross">
+      <div class="karte ohne-rand">
+        <div class="zeile-zwischen filter">
+          <label>Jahr <select id="fem-jahr"></select></label>
+          <label class="haken"><input type="checkbox" id="fem-versuche" checked> Versuche zeigen</label>
+        </div>
+        <div id="fem-karte" class="leaflet-karte"></div>
+        <p class="legende"><span class="punkt rot"></span> Femizid <span class="punkt orange"></span> Versuchter Femizid · Hohle Punkte: nur Kanton bekannt</p>
+      </div>
+      <div class="karte">
+        <h3>Fälle pro Jahr</h3>
+        <div class="diagramm"><canvas id="fem-jahre"></canvas></div>
+        <h3 class="abstand">Beziehung Täter – Opfer</h3>
+        <div class="diagramm"><canvas id="fem-beziehung"></canvas></div>
+      </div>
+    </div>
+
+    <div class="karte">
+      <h3>Alle erfassten Fälle</h3>
+      <div class="tabelle-huelle">
+        <table class="tabelle" id="fem-tabelle">
+          <thead><tr><th>Datum</th><th>Ort</th><th>Opfer</th><th>Täter</th><th>Beziehung</th><th>Tatwaffe</th><th>Verfahren</th><th>Berichte</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="leer" id="fem-leer" hidden>Noch keine Fälle erfasst.</p>
+    </div>
+
+    <aside class="hilfe">
+      <strong>Hilfe bei Gewalt:</strong> Notfall Polizei <a href="tel:117">117</a> ·
+      Opferhilfe Schweiz: <a href="https://www.opferhilfe-schweiz.ch" target="_blank" rel="noopener">opferhilfe-schweiz.ch</a> ·
+      Die Dargebotene Hand <a href="tel:143">143</a> (rund um die Uhr, anonym)
+    </aside>
+  </section>
+</main>
+
+<footer class="fuss">
+  <p>Private, nicht-kommerzielle Datensammlung. Alle Daten stammen aus den genannten öffentlichen Quellen und werden automatisch abgerufen; Femizid-Fälle werden einzeln geprüft. Fehler oder Hinweise bitte melden.</p>
+</footer>
+
+<script src="assets/lib/leaflet/leaflet.js"></script>
+<script src="assets/lib/chart.umd.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
