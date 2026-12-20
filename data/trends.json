@@ -1,126 +1,80 @@
 {
- "aktualisiert": "2026-12-20T17:17:13+00:00",
+ "aktualisiert": "2026-12-20T19:04:48+00:00",
  "aktuell": [
   {
-   "begriff": "al-nassr - al kholood",
+   "begriff": "ecuador",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 08:40:00 -0800",
+   "seit": "Sun, 20 Dec 2026 10:40:00 -0800",
    "news": [
     {
-     "titel": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
-     "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQVA0MDE",
-     "quelle": "Reuters Connect"
+     "titel": "Ecuador searches for the missing after heavy rains turbocharged by El Niño cause deadly flooding",
+     "url": "https://www.nbcnews.com/world/ecuador/ecuador-searches-missing-heavy-rains-turbocharged-el-nino-cause-deadly-rcna615542",
+     "quelle": "NBC News"
     },
     {
-     "titel": "Licensable picture: Santa SUP event in Thessaloniki",
-     "url": "https://www.reutersconnect.com/item/santa-sup-event-in-thessaloniki/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFQSE1GNQ",
-     "quelle": "Reuters Connect"
+     "titel": "Flash flooding fuelled by powerful El Nino kills 12 along Ecuador's coast",
+     "url": "https://news.sky.com/story/flash-flooding-fuelled-by-powerful-el-nino-kills-12-along-ecuadors-coast-13626015",
+     "quelle": "Sky News"
     },
     {
-     "titel": "Licensable picture: LaLiga - Celta Vigo v Atletico Madrid",
-     "url": "https://www.reutersconnect.com/item/laliga-celta-vigo-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxNzhQVVI",
-     "quelle": "Reuters Connect"
+     "titel": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+     "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino",
+     "quelle": "The Guardian"
     }
    ]
   },
   {
-   "begriff": "union berlin – hoffenheim",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 08:10:00 -0800",
+   "begriff": "schalke – mönchengladbach",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 10:30:00 -0800",
    "news": [
     {
-     "titel": "Bundesliga im Live-Ticker: Union gegen Hoffenheim",
-     "url": "https://www.gmx.ch/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-union-hoffenheim-41292002",
+     "titel": "Bundesliga im Live-Ticker: Schalke gegen Gladbach",
+     "url": "https://www.gmx.ch/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-schalke-gladbach-41292002",
      "quelle": "GMX"
     },
     {
-     "titel": "Gelingt Union gegen Hoffenheim der erste Sieg unter Trainer Thorup?",
-     "url": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-tsg-hoffenheim-audiostream-liveticker-spielbericht.html",
-     "quelle": "rbb24.de"
+     "titel": "Kleindienst in der Startelf",
+     "url": "https://www.borussia.de/news/kleindienst-in-der-startelf",
+     "quelle": "Borussia Mönchengladbach"
     },
     {
-     "titel": "Schalke 04 vs. Gladbach: TV-Sender, Livestream und Anstoßzeit in der Bundesliga | Goal.com Deutschland",
-     "url": "https://www.goal.com/de/meldungen/wer-zeigt-uebertraegt-schalke-04-vs-gladbach-heute-live-im-tv-und-livestream/bltd5aa9b456bd1c061",
-     "quelle": "Goal.com"
+     "titel": "Winamax Bonus: Boost x10 auf „Beide Teams treffen“ zu 15,50 für Schalke – Gladbach",
+     "url": "https://www.eurosport.de/wetten/prognosen/winamax-bonus-boost-x10-auf-beide-teams-treffen-zu-1550-fuer-schalke-gladbach/",
+     "quelle": "Eurosport"
     }
    ]
   },
   {
-   "begriff": "al-nassr fc – al-kholood club",
+   "begriff": "hacker",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 08:10:00 -0800",
+   "seit": "Sun, 20 Dec 2026 10:20:00 -0800",
    "news": [
     {
-     "titel": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
-     "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
-     "quelle": "VAVEL.com"
+     "titel": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+     "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+     "quelle": "WIRED"
     },
     {
-     "titel": "Al Nassr vs Al Kholood: Where to watch, TV channel, live stream and kick-off time",
-     "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-kholood/blt7c85c919c65a6181",
-     "quelle": "Goal.com"
+     "titel": "Pilot of missing plane last spotted in New Hampshire is \"no longer in the United States,\" police believe",
+     "url": "https://www.cbsnews.com/boston/news/missing-plane-new-hampshire-pilot-andrew-mahn/",
+     "quelle": "CBS News"
     },
     {
-     "titel": "Bento: Super Cup title just two wins away",
-     "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
-     "quelle": "YSscores"
+     "titel": "American hacker who may have escaped to Russia had struggled in jail, court documents say",
+     "url": "https://www.wcvb.com/article/american-hacker-who-may-have-escaped-to-russia-struggled-in-jail/74751268",
+     "quelle": "WCVB"
     }
    ]
   },
   {
-   "begriff": "arsenal – manunited",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
-   "news": [
-    {
-     "titel": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Arsenal v Manchester United: Premier League – live",
-     "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
-     "quelle": "The Guardian"
-    },
-    {
-     "titel": "Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
-     "url": "https://www.skysports.com/football/live-blog/13610661/arsenal-vs-manchester-united-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
-     "quelle": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "begriff": "beşiktaş – rizespor",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
-   "news": [
-    {
-     "titel": "Tüpraş Stadyumu Kapalı Gişe: Biletlere Taraftarlardan Büyük İlgi",
-     "url": "https://www.beyazbelgehaber.com/haber/tupras-stadyumu-kapali-gise-biletlere-taraftarlardan-buyuk-i-lgi",
-     "quelle": "www.beyazbelgehaber.com"
-    },
-    {
-     "titel": "Beşiktaş-Çaykur Rizespor maçında VAR’da Gustavo Fernandes Correia ve Bersan Duran",
-     "url": "https://etvturkiye.com/besiktascaykur-rizespor-macinda-varda-gustavo-fernandes-correia-ve-bersan-duran/13886",
-     "quelle": "etvturkiye.com"
-    },
-    {
-     "titel": "KARTAL’IN ŞAMPİYONLUK YOLUNDA SON VİRAJI!",
-     "url": "https://www.fotospor.com.tr/kose-yazilari/kartalin-sampiyonluk-yolunda-son-viraji-719710",
-     "quelle": "Fotospor"
-    }
-   ]
-  },
-  {
-   "begriff": "yb",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
+   "begriff": "samuel essende",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sun, 20 Dec 2026 10:10:00 -0800",
    "news": [
     {
      "titel": "Trainer Gourvennec kämpft gegen YB auch um seinen Job",
@@ -128,90 +82,152 @@
      "quelle": "Blick"
     },
     {
-     "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
-     "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
-     "quelle": "Blick"
+     "titel": "Servette vs Young Boys: Swiss Super League stats & head-to-head",
+     "url": "https://www.bbc.co.uk/sport/football/live/cm792px35xr3t",
+     "quelle": "BBC"
     },
     {
-     "titel": "QHL: Die Highlights der Partie St. Otmar – BSV Bern (23:26)",
-     "url": "https://www.blick.ch/sport/handball/qhl-die-highlights-der-partie-st-otmar-bsv-bern-2326/f8w8gv9",
-     "quelle": "Blick"
+     "titel": "Servette announce 19-man squad for BSC Young Boys clash",
+     "url": "https://www.tufutbolero.com/en/news/servette-announce-19-man-squad-for-bsc-young-boys-clash-d3af9f",
+     "quelle": "Tu Futbolero"
     }
    ]
   },
   {
-   "begriff": "multa",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 07:50:00 -0800",
+   "begriff": "avion",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 10:00:00 -0800",
    "news": [
     {
-     "titel": "Desconto em multa ambiental no Amazonas leva risco jurídico à UE",
-     "url": "https://conjur.com.br/2026-dez-20/desconto-em-multa-ambiental-no-amazonas-leva-risco-juridico-a-ue/",
-     "quelle": "Consultor Jurídico"
+     "titel": "Une alarme force un vol d'Air France vers Miami à finir en Islande",
+     "url": "https://www.blick.ch/fr/monde/voyage-une-alarme-force-un-vol-dair-france-a-finir-en-islande/erdt5m6",
+     "quelle": "Blick"
     },
     {
-     "titel": "Para docente da Ufam, comprovar a governança ambiental amplia o acesso da produção amazônica a novos mercados",
-     "url": "https://www.portalmarcossantos.com.br/2026/12/18/para-docente-da-ufam-comprovar-a-governanca-ambiental-amplia-o-acesso-da-producao-amazonica-a-novos-mercados/",
-     "quelle": "Portal do Marcos Santos"
+     "titel": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+     "quelle": "Le Monde.fr"
     },
     {
-     "titel": "Catedral de L'Aquila",
-     "url": "https://comunitaitaliana.com/tag/catedral-de-laquila/",
-     "quelle": "Comunità Italiana"
+     "titel": "Alerte à bord: Un vol Paris–Miami d’Air France dérouté vers l’Islande",
+     "url": "https://www.20min.ch/fr/story/alerte-a-bord-un-vol-parismiami-d-air-france-deroute-vers-l-islande-103688208",
+     "quelle": "20 Minuten"
     }
    ]
   },
   {
-   "begriff": "tatort murot und das gespenst",
+   "begriff": "handball em frauen",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 07:50:00 -0800",
+   "seit": "Sun, 20 Dec 2026 10:00:00 -0800",
    "news": [
     {
-     "titel": "Tatort Wiesbaden: Murot und das Gespenst mit Ulrich Tukur | Jetzt ansehen",
-     "url": "https://www.ardmediathek.de/video/tatort/murot-und-das-gespenst/hr/MDY2ZDFmODktNGQwYS00N2Y0LWJiYjItMjdlODA2OGY3MjE2",
-     "quelle": "ARD Mediathek"
+     "titel": "Handball EM Frauen: Frankreich gegen Deutschland - Liveticker - Finale - 2026 in CZE/POL/ROU/SVK/TUR",
+     "url": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000389/frankreich_deutschland/liveticker",
+     "quelle": "sportschau.de"
     },
     {
-     "titel": "»Tatort« heute mit Ulrich Tukur: »Murot und das Gespenst« im Schnellcheck",
-     "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a",
+     "titel": "Handball-EM - Finale Deutschland vs. Frankreich heute live im Ticker: DHB-Frauen brauchen ein Wunder - Liveticker",
+     "url": "https://www.eurosport.de/handball/em/2026/frankreich-deutschland_mtc21866748/live-commentary.shtml",
+     "quelle": "Eurosport"
+    },
+    {
+     "titel": "Handball-EM: Deutsche Handballerinnen erreichen das EM-Finale",
+     "url": "https://www.zeit.de/sport/2026-12/handball-em-frauen-2026-finale-deutschland-ungarn-dhb",
+     "quelle": "DIE ZEIT"
+    }
+   ]
+  },
+  {
+   "begriff": "marcel koller",
+   "traffic": 5000,
+   "traffic_text": "5000+",
+   "seit": "Sun, 20 Dec 2026 09:50:00 -0800",
+   "news": [
+    {
+     "titel": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
+     "url": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "FCB-Trainer Jokanovic zeigt bei seinem Abschiedsspiel Verständnis",
+     "url": "https://www.blick.ch/sport/fussball/superleague/fcb-trainer-jokanovic-zeigt-bei-seinem-abschiedsspiel-verstaendnis/reps65f",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "FCB - FCZ beim Stand von 1:0 abgebrochen",
+     "url": "https://fcb.ch/pages/news/matchbericht-fcb-fcz-platzhalter",
+     "quelle": "FC Basel"
+    }
+   ]
+  },
+  {
+   "begriff": "frédéric lopez",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 09:50:00 -0800",
+   "news": [
+    {
+     "titel": "\"J'ai 50% de mes capacités\" : Frédéric Lopez est atteint d'un phénomène qui touche 0,1 % à 0,3 % de la population générale",
+     "url": "https://www.purepeople.com/article/jai-50-de-mes-capacites-frederic-lopez-est-atteint-dun-phenomene-qui-touche-01-a-03-de-la-population-generale_a557032/1",
+     "quelle": "Purepeople"
+    },
+    {
+     "titel": "«Je porte un appareil auditif» : Frédéric Lopez se confie sur la maladie qui lui fait perdre l’ouïe",
+     "url": "https://tvmag.lefigaro.fr/programme-tv/ce-soir-tele/je-porte-un-appareil-auditif-frederic-lopez-se-confie-sur-la-maladie-qui-lui-fait-perdre-l-ouie-20261214",
+     "quelle": "TV Magazine"
+    },
+    {
+     "titel": "\"Ce n'est pas un sujet\" : Frédéric Lopez fait une mise au point sur sa maladie",
+     "url": "https://www.programme-tv.net/news/people/412455-la-mise-au-point-de-frederic-lopez-sur-ses-problemes-d-audition-ce-n-est-pas-un-sujet/",
+     "quelle": "Télé-Loisirs"
+    }
+   ]
+  },
+  {
+   "begriff": "hauptbahnhof",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "titel": "Leipziger Hauptbahnhof: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+     "url": "https://www.zeit.de/news/2026-12/20/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck",
+     "quelle": "DIE ZEIT"
+    },
+    {
+     "titel": "Leipzig: Deutsche Bahn kauft Hauptbahnhof zurück",
+     "url": "https://www.spiegel.de/wirtschaft/unternehmen/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck-a-5e92466e-33f0-416c-b73c-3401b416f759",
      "quelle": "Spiegel"
     },
     {
-     "titel": "Ein Gespenst im «Tatort»: Murot trifft auf eine sprechende Tote",
-     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/im-neuen-tatort-wird-murot-eine-vorlaute-tote-nicht-mehr-los-ld.10092130",
-     "quelle": "NZZ"
+     "titel": "DB InfraGO kauft Leipziger Bahnhof zurück",
+     "url": "https://www.mobilityblog.ch/db-infrago-kauft-leipziger/",
+     "quelle": "www.mobilityblog.ch"
     }
    ]
   },
   {
-   "begriff": "servette fc",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 07:40:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "landwirtschaft",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 07:40:00 -0800",
+   "begriff": "classement fc thoune – fc sion",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 09:40:00 -0800",
    "news": [
     {
-     "titel": "Das Seetal sitzt auf dem Trockenen – Folgen für Landwirtschaft",
-     "url": "https://www.schweizerbauer.ch/artikel/regionen/zentralschweiz/das-seetal-sitzt-auf-dem-trockenen--folgen-fuer-landwirtschaft",
-     "quelle": "Der Schweizer Bauer"
+     "titel": "Thun vs Sion Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
+     "url": "https://www.sportsgambler.com/betting-tips/football/thun-vs-sion-prediction-lineups-odds-2026-12-20/",
+     "quelle": "Sportsgambler"
     },
     {
-     "titel": "Timothee mag Kanada, Luzerne Italien – Saatgut wird deshalb weltweit vermehrt",
-     "url": "https://www.schweizerbauer.ch/artikel/pflanzen/futterbau/timothee-mag-kanada-luzerne-italien--saatgut-wird-deshalb-weltweit-vermehrt",
-     "quelle": "Der Schweizer Bauer"
+     "titel": "FC Thun 0-1 FC Sion: Donat Rrudhani scored in the 65th minute",
+     "url": "https://www.tufutbolero.com/en/news/fc-thun-0-1-fc-sion-donat-rrudhani-scored-in-the-65th-minute-2ab63c",
+     "quelle": "Tu Futbolero"
     },
     {
-     "titel": "Wie ein Landwirt das Wasser auf seinem Betrieb zurückhalten will",
-     "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/betriebsfuehrung/wie-ein-landwirt-das-wasser-auf-seinem-betrieb-zurueckhalten-will",
-     "quelle": "Der Schweizer Bauer"
+     "titel": "Thun v Sion Odds",
+     "url": "https://sportsbook.fanduel.com/soccer/swiss-super-league/thun-v-sion-36438160",
+     "quelle": "FanDuel Sportsbook"
     }
    ]
   }
@@ -1145,6 +1161,116 @@
       "titel": "Das Seetal sitzt auf dem Trockenen – Folgen für Landwirtschaft",
       "url": "https://www.schweizerbauer.ch/artikel/regionen/zentralschweiz/das-seetal-sitzt-auf-dem-trockenen--folgen-fuer-landwirtschaft",
       "quelle": "Der Schweizer Bauer"
+     }
+    ]
+   },
+   "ecuador": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ecuador searches for the missing after heavy rains turbocharged by El Niño cause deadly flooding",
+      "url": "https://www.nbcnews.com/world/ecuador/ecuador-searches-missing-heavy-rains-turbocharged-el-nino-cause-deadly-rcna615542",
+      "quelle": "NBC News"
+     }
+    ]
+   },
+   "schalke – mönchengladbach": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bundesliga im Live-Ticker: Schalke gegen Gladbach",
+      "url": "https://www.gmx.ch/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-schalke-gladbach-41292002",
+      "quelle": "GMX"
+     }
+    ]
+   },
+   "hacker": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him",
+      "url": "https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/",
+      "quelle": "WIRED"
+     }
+    ]
+   },
+   "samuel essende": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Trainer Gourvennec kämpft gegen YB auch um seinen Job",
+      "url": "https://www.blick.ch/sport/fussball/superleague/trainer-gourvennec-kaempft-gegen-yb-auch-um-seinen-job/q6m54h2",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "avion": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Une alarme force un vol d'Air France vers Miami à finir en Islande",
+      "url": "https://www.blick.ch/fr/monde/voyage-une-alarme-force-un-vol-dair-france-a-finir-en-islande/erdt5m6",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "handball em frauen": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Handball EM Frauen: Frankreich gegen Deutschland - Liveticker - Finale - 2026 in CZE/POL/ROU/SVK/TUR",
+      "url": "https://www.sportschau.de/live-und-ergebnisse/handball/ehf-em-frauen/ma12000389/frankreich_deutschland/liveticker",
+      "quelle": "sportschau.de"
+     }
+    ]
+   },
+   "marcel koller": {
+    "traffic": 5000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
+      "url": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "frédéric lopez": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "\"J'ai 50% de mes capacités\" : Frédéric Lopez est atteint d'un phénomène qui touche 0,1 % à 0,3 % de la population générale",
+      "url": "https://www.purepeople.com/article/jai-50-de-mes-capacites-frederic-lopez-est-atteint-dun-phenomene-qui-touche-01-a-03-de-la-population-generale_a557032/1",
+      "quelle": "Purepeople"
+     }
+    ]
+   },
+   "hauptbahnhof": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Leipziger Hauptbahnhof: Deutsche Bahn kauft Leipziger Hauptbahnhof zurück",
+      "url": "https://www.zeit.de/news/2026-12/20/deutsche-bahn-kauft-leipziger-hauptbahnhof-zurueck",
+      "quelle": "DIE ZEIT"
+     }
+    ]
+   },
+   "classement fc thoune – fc sion": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Thun vs Sion Prediction, Betting Tips, Lineups & Odds | 20 Dec 2026",
+      "url": "https://www.sportsgambler.com/betting-tips/football/thun-vs-sion-prediction-lineups-odds-2026-12-20/",
+      "quelle": "Sportsgambler"
      }
     ]
    }
