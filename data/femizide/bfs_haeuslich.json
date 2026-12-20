@@ -1,0 +1,166 @@
+{
+ "aktualisiert": "2026-12-20T06:13:40+00:00",
+ "quelle": "Bundesamt für Statistik (BFS), Polizeiliche Kriminalstatistik – Häusliche Gewalt: Opfer von vollendeten Tötungsdelikten nach Geschlecht und Alter",
+ "link": "https://statistik.admin.ch/de/asset/36388238",
+ "serien": [
+  "Total Opfer",
+  "Frauen",
+  "Männer",
+  "Minderjährige (Mädchen und Jungen)"
+ ],
+ "jahre": [
+  {
+   "jahr": 2009,
+   "werte": [
+    25.0,
+    11.0,
+    6.0,
+    8.0
+   ]
+  },
+  {
+   "jahr": 2010,
+   "werte": [
+    26.0,
+    17.0,
+    4.0,
+    5.0
+   ]
+  },
+  {
+   "jahr": 2011,
+   "werte": [
+    27.0,
+    18.0,
+    5.0,
+    4.0
+   ]
+  },
+  {
+   "jahr": 2012,
+   "werte": [
+    22.0,
+    11.0,
+    8.0,
+    3.0
+   ]
+  },
+  {
+   "jahr": 2013,
+   "werte": [
+    23.0,
+    16.0,
+    4.0,
+    3.0
+   ]
+  },
+  {
+   "jahr": 2014,
+   "werte": [
+    23.0,
+    15.0,
+    5.0,
+    3.0
+   ]
+  },
+  {
+   "jahr": 2015,
+   "werte": [
+    36.0,
+    19.0,
+    9.0,
+    8.0
+   ]
+  },
+  {
+   "jahr": 2016,
+   "werte": [
+    19.0,
+    17.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "jahr": 2017,
+   "werte": [
+    21.0,
+    17.0,
+    4.0,
+    0.0
+   ]
+  },
+  {
+   "jahr": 2018,
+   "werte": [
+    27.0,
+    22.0,
+    2.0,
+    3.0
+   ]
+  },
+  {
+   "jahr": 2019,
+   "werte": [
+    29.0,
+    17.0,
+    3.0,
+    9.0
+   ]
+  },
+  {
+   "jahr": 2020,
+   "werte": [
+    28.0,
+    14.0,
+    4.0,
+    10.0
+   ]
+  },
+  {
+   "jahr": 2021,
+   "werte": [
+    23.0,
+    17.0,
+    3.0,
+    3.0
+   ]
+  },
+  {
+   "jahr": 2022,
+   "werte": [
+    25.0,
+    17.0,
+    3.0,
+    5.0
+   ]
+  },
+  {
+   "jahr": 2023,
+   "werte": [
+    25.0,
+    16.0,
+    5.0,
+    4.0
+   ]
+  },
+  {
+   "jahr": 2024,
+   "werte": [
+    26.0,
+    18.0,
+    7.0,
+    1.0
+   ]
+  },
+  {
+   "jahr": 2025,
+   "werte": [
+    34.0,
+    23.0,
+    5.0,
+    6.0
+   ]
+  }
+ ]
+}
