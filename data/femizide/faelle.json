@@ -120,9 +120,9 @@
     "https://contre-les-feminicides.ch/de/2026/09/"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:34:43+00:00",
-   "einstufung": "moeglich",
-   "begruendung": "Medien berichten von einem möglichen Kontaktverbot gegen den Tatverdächtigen, was auf eine frühere Beziehung hindeuten könnte. Bestätigt ist das nicht."
+   "aktualisiert": "2026-12-20T00:55:29+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   },
   {
    "id": "r2026-26",
@@ -447,5 +447,5 @@
    "begruendung": null
   }
  ],
- "aktualisiert": "2026-12-20T00:36:16+00:00"
+ "aktualisiert": "2026-12-20T00:55:29+00:00"
 }
