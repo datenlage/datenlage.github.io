@@ -1,21 +1,182 @@
 {
- "aktualisiert": "2026-12-20T10:50:45+00:00",
+ "aktualisiert": "2026-12-20T13:11:58+00:00",
  "aktuell": [
   {
-   "begriff": "hans leutenegger",
+   "begriff": "edelweiss streicht flüge",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 02:20:00 -0800",
+   "seit": "Sun, 20 Dec 2026 04:40:00 -0800",
    "news": [
+    {
+     "titel": "Edelweiss streicht Flüge im Sommer 2027: Rund 1'100 Passagiere betroffen",
+     "url": "https://www.20min.ch/story/reisebueros-veraergert-edelweiss-streicht-sommerfluege-rund-1100-reisende-betroffen-103688111",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Darum zoffen sich jetzt Reisebüros mit der Edelweiss",
+     "url": "https://www.blick.ch/wirtschaft/edelweiss-flugplan-reisebueros-aergern-sich-ueber-streichungen/e08et96",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Edelweiss fliegt neu nach Karpathos und stockt Ferienflüge auf",
+     "url": "https://www.aerotelegraph.com/ticker/edelweiss-fliegt-neu-nach-karpathos-und-stockt-ferienfluege-auf/kqe0ngj",
+     "quelle": "aeroTELEGRAPH"
+    }
+   ]
+  },
+  {
+   "begriff": "simone reiländer",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "titel": "Lugner-Witwe räumt Villa – und kassiert Millionen",
+     "url": "https://www.blick.ch/people-tv/international/simone-lugner-millionensegen-fuer-witwe-von-richard-lugner-91/66sqht5",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Simone Lugner muss Villa verlassen – Witwe kassiert Millionen nach 72 Tagen Ehe",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/simone-lugner-muss-villa-verlassen-abfindung-bleibt-geheim-6b250e7bc696b5361dcb3bb7",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Nach nur 72 Tagen Ehe: Richard-Lugner-Witwe Simone erbt Millionen",
+     "url": "https://www.20min.ch/story/wien-nach-nur-72-tagen-ehe-richard-lugner-witwe-simone-erbt-millionen-103688196",
+     "quelle": "20 Minuten"
+    }
+   ]
+  },
+  {
+   "begriff": "lukas feurstein",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "titel": "Nach Sturz: Sorgen um ÖSV-Läufer Lukas Feurstein",
+     "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/news/nach-sturz--sorgen-um-oesv-laeufer-lukas-feurstein/",
+     "quelle": "LAOLA1"
+    },
+    {
+     "titel": "Lukas Feurstein stürzt in Alta Badia: Sorge um Hüfte",
+     "url": "https://www.vol.at/sorge-um-lukas-feurstein-nach-sturz-im-riesentorlauf-von-alta-badia/11685779",
+     "quelle": "VOL.AT"
+    },
+    {
+     "titel": "Erstes Schneeregen-Opfer – ÖSV-Ass verletzt: \"Man hat ihn schreien gehört!\"",
+     "url": "https://www.heute.at/s/oesv-ass-verletzt-man-hat-ihn-schreien-gehoert-120299358",
+     "quelle": "Heute"
+    }
+   ]
+  },
+  {
+   "begriff": "stéphane charlin",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 04:10:00 -0800",
+   "news": [
+    {
+     "titel": "National League : Genève-Servette bat le leader Zurich 3-1",
+     "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-geneve-servette-bat-le-leader-zurich-3-1-29450427.html",
+     "quelle": "rts.ch"
+    },
+    {
+     "titel": "ZSC LIONS – Claude Julien: «Nous avons un petit coussin qui nous aide à ne pas paniquer»",
+     "url": "https://planetehockey.com/zsc-lions-claude-julien-nous-avons-un-petit-coussin-qui-nous-aide-a-ne-pas-paniquer/",
+     "quelle": "Planète Hockey"
+    },
+    {
+     "titel": "L’avant-match : GSHC vs ZSC",
+     "url": "https://www.gshc.ch/actualites/detail/article/lavant-match-gshc-vs-zsc-3",
+     "quelle": "Genève-Servette Hockey"
+    }
+   ]
+  },
+  {
+   "begriff": "betrug",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sun, 20 Dec 2026 03:50:00 -0800",
+   "news": [
+    {
+     "titel": "Bernerin gibt sich als Sozialarbeiterin aus und betrügt ihren Vater",
+     "url": "https://www.bernerzeitung.ch/betrug-in-bern-tochter-gibt-sich-als-sozialarbeiterin-aus-784914440989",
+     "quelle": "Berner Zeitung"
+    },
+    {
+     "titel": "Amazon-Zusteller in NRW: Am ersten Arbeitstag mit 123 Paketen verschwunden",
+     "url": "https://www.20min.ch/story/deutschland-am-ersten-arbeitstag-amazon-fahrer-klaut-123-paeckli-103688121",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Amazon-Bote klaut 123 Pakete – am ersten Tag",
+     "url": "https://www.nau.ch/news/europa/amazon-bote-klaut-123-pakete-am-ersten-tag-67217547",
+     "quelle": "Nau"
+    }
+   ]
+  },
+  {
+   "begriff": "fiorentina - bologna",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 03:50:00 -0800",
+   "news": [
+    {
+     "titel": "LIVE Fiorentina-Bologna 1-1: Darmian firma il pari sotto il diluvio. Rosso a Oulai, viola in 10",
+     "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/20-12-2026/fiorentina-bologna-live-risultato-e-gol-in-diretta-serie-a.shtml",
+     "quelle": "La Gazzetta dello Sport"
+    },
+    {
+     "titel": "Fiorentina-Bologna in diretta, cronaca e tabellino | ACF",
+     "url": "https://www.acffiorentina.com/news/fiorentina-bologna-serie-a-201226",
+     "quelle": "ACF Fiorentina"
+    },
+    {
+     "titel": "La Fiorentina perde Goncalves ma la sblocca con Pellegrino: Bologna sotto 1-0 al Franchi",
+     "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-perde-goncalves-sblocca-pellegrino-bologna-1-0-franchi-2305635",
+     "quelle": "TUTTOmercatoWEB"
+    }
+   ]
+  },
+  {
+   "begriff": "stadtpolizei chur",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sun, 20 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "titel": "Chur: Polizeifahrzeug kollidiert während Einsatzfahrt mit Personenwagen",
+     "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612201.aspx",
+     "quelle": "Kanton Graubünden"
+    },
+    {
+     "titel": "Einsatzfahrt endet mit Crash: Autofahrerin kommt in Chur ins Spital",
+     "url": "https://www.20min.ch/story/unfall-in-chur-polizeiauto-kollidiert-auf-einsatzfahrt-103688681",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Unfall in Graubünden: Streifenwagen der Stadtpolizei Chur kracht während Einsatz in Personenwagen",
+     "url": "https://www.tagesanzeiger.ch/chur-streifenwagen-kollidiert-mit-auto-auf-kreuzung-225547129848",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "hausi leutenegger",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sun, 20 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "titel": "«Es ist alles gut gegangen»: Hausi Leutenegger meldet sich nach dem Herz-Notfall",
+     "url": "https://www.20min.ch/story/hausi-leutenegger-nach-herz-notfall-wieder-zu-hause-103688574",
+     "quelle": "20 Minuten"
+    },
     {
      "titel": "Herz-OP bei Hausi Leutenegger",
      "url": "https://www.blick.ch/schweiz/hausi-leutenegger-herz-op/trb0jzr",
      "quelle": "Blick"
-    },
-    {
-     "titel": "Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert",
-     "url": "https://www.20min.ch/story/herz-probleme-hausi-leutenegger-86-musste-notfallmaessig-operiert-werden-103688574",
-     "quelle": "20 Minuten"
     },
     {
      "titel": "Hausi Leutenegger über den Tod und die Sünde: «Ich bin bereit»",
@@ -25,199 +186,48 @@
    ]
   },
   {
-   "begriff": "flugzeug",
+   "begriff": "antti niemi",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 02:10:00 -0800",
+   "seit": "Sun, 20 Dec 2026 03:10:00 -0800",
    "news": [
     {
-     "titel": "Verletzter Schweizer Fischadler reist per Flugzeug nach Afrika",
-     "url": "https://www.srf.ch/news/schweiz/nachwuchs-nach-ueber-100-jahren-fischadler-verpasst-abflug-gen-sueden-und-reist-im-flugzeug-nach",
-     "quelle": "SRF"
+     "titel": "Antti Niemi on kuollut",
+     "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+     "quelle": "Iltalehti"
     },
     {
-     "titel": "Erster Schweizer Fischadler seit 1914 reist im Flugzeug nach Afrika",
-     "url": "https://www.schweizerbauer.ch/artikel/vermischtes/allerlei/erster-schweizer-fischadler-seit-1914-reist-im-flugzeug-nach-afrika",
-     "quelle": "Der Schweizer Bauer"
+     "titel": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
+     "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
+     "quelle": "Kiekko-Vantaa"
     },
     {
-     "titel": "Erster Schweizer Fischadler seit 1914 reist im Flugzeug nach Afrika",
-     "url": "https://www.bluewin.ch/de/lifestyle/wissen/erster-schweizer-fischadler-seit-1914-reist-im-flugzeug-nach-afrika-li.3720105",
-     "quelle": "blue News"
+     "titel": "Influenssa A-virus jyllää Suomessa – THL: ”Korkean epidemiakynnyksen raja on nyt ylitetty”",
+     "url": "https://yle.fi/a/74-20263311",
+     "quelle": "Yle"
     }
    ]
   },
   {
-   "begriff": "biathlon",
+   "begriff": "aktuelle grippewelle",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 02:10:00 -0800",
+   "seit": "Sun, 20 Dec 2026 02:50:00 -0800",
    "news": [
     {
-     "titel": "Biathlon | “Hearing the spectators chanting my name was incredible”: how Lucinda Anderson experienced her first World Cup mass start amidst the frenzy at Le Grand-Bornand",
-     "url": "https://www.nordicmag.info/en/biathlon-hearing-the-spectators-chanting-my-name-was-incredible-how-lucinda-anderson-experienced-her-first-world-cup-mass-start-amidst-the-frenzy-at-le-grand-bornand-1220/",
-     "quelle": "Nordic Mag"
+     "titel": "Abwassermonitoring Grippe und Corona: Was kursiert in Bayern?",
+     "url": "https://www.br.de/nachrichten/wissen/abwassermonitoring-corona-und-grippe-was-kursiert-in-bayern,VdldcQd",
+     "quelle": "BR"
     },
     {
-     "titel": "The Biathlon World Cup event in France drew a record number of spectators",
-     "url": "https://ua.news/en/sport/etap-kubka-svitu-z-biatlonu-u-frantsiyi-zibrav-rekordnu-kilkist-gliadachiv",
-     "quelle": "UA.NEWS"
+     "titel": "Virenbelastung in Bayreuth: Keine guten Aussichten im Abwasser",
+     "url": "https://www.kurier.de/inhalt.virenbelastung-in-bayreuth-keine-guten-aussichten-im-abwasser.97bf5387-1d84-4665-8f03-278a8fd73254.html",
+     "quelle": "Nordbayerischer Kurier"
     },
     {
-     "titel": "Biathlon | “The atmosphere was absolutely mad”: after staging a stunning comeback in the pursuit race at Le Grand-Bornand, Anne Bunemann de Besche enjoyed another memorable moment",
-     "url": "https://www.nordicmag.info/en/biathlon-the-atmosphere-was-absolutely-mad-after-staging-a-stunning-comeback-in-the-pursuit-race-at-le-grand-bornand-anne-bunemann-de-besche-enjoyed-another-memorable-moment-1213/",
-     "quelle": "Nordic Mag"
-    }
-   ]
-  },
-  {
-   "begriff": "kampfflugzeug",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 01:30:00 -0800",
-   "news": [
-    {
-     "titel": "Kampfjets steigen auf: Nato-Staat schießt verdächtiges Flugobjekt ab",
-     "url": "https://www.t-online.de/nachrichten/ukraine/id_101575738/ukraine-news-aktuell-kampfjets-steigen-auf-nato-staat-schiesst-objekt-ab.html",
-     "quelle": "T-Online"
-    },
-    {
-     "titel": "Eine rumänische F-16 schießt eine Drohne über dem Schwarzen Meer ab.",
-     "url": "https://www.unionesarda.it/de/welt/eine-rumanische-f-16-schiest-eine-drohne-uber-dem-schwarzen-meer-ab-sopn3dw2",
-     "quelle": "L'Unione Sarda"
-    },
-    {
-     "titel": "Radu Oprea kündigt vier Luftalarme an, nachdem sieben Drohnen in der Nähe des rumänischen Luftraums oder im rumänischen Luftraum gesichtet wurden",
-     "url": "https://informat.ro/de/international/radu-oprea-vier-luftalarme-nachdem-sieben-drohnen-rumanien-ins-visier-genommen-hatten-152907",
-     "quelle": "Informat.ro"
-    }
-   ]
-  },
-  {
-   "begriff": "riesenslalom männer heute",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 01:10:00 -0800",
-   "news": [
-    {
-     "titel": "Was zeigen Odermatt und Co im Riesenslalom von Alta Badia?",
-     "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "SBB-Chef Ducrot: 15 Minuten Stehen im Zug sind zumutbar (B+)",
-     "url": "https://www.blick.ch/politik/sbb-chef-ducrot-eine-viertelstunde-stehen-im-zug-ist-zumutbar/s687xqz",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Nächstes ZSC-Drama – Davos gelingt kleiner Befreiungssschlag",
-     "url": "https://www.blick.ch/sport/eishockey/nl/national-league-heutige-resultate-und-aktuelle-tabelle/byevby2",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "tadej pogačar",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 01:00:00 -0800",
-   "news": [
-    {
-     "titel": "Smoke, mirrors, and how to be a 'good boy' – Reading the room at a perplexing UAE Team Emirates-XRG media day",
-     "url": "https://www.cyclingnews.com/pro-cycling/training-camps/smoke-mirrors-and-how-to-be-a-good-boy-reading-the-room-at-a-bewildering-uae-team-emirates-xrg-media-day/",
-     "quelle": "Cyclingnews"
-    },
-    {
-     "titel": "Del Toro will take on the Giro with Pogačar leading UAE at the Tour",
-     "url": "https://escapecollective.com/del-toro-will-take-on-the-giro-with-pogacar-leading-uae-at-the-tour/",
-     "quelle": "Escape Collective"
-    },
-    {
-     "titel": "Tadej Pogačar Has Unfinished Business in 2027",
-     "url": "https://velo.outsideonline.com/news/tadej-pogacar-2027-schedule/",
-     "quelle": "Outside Magazine"
-    }
-   ]
-  },
-  {
-   "begriff": "notizia",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "L'attrice Song Hye Kyo riceve una lieta notizia all'età di 44 anni.",
-     "url": "https://www.vietnam.vn/it/dien-vien-song-hye-kyo-don-tin-vui-o-tuoi-44",
-     "quelle": "Vietnam.vn"
-    },
-    {
-     "titel": "Grave incidente sulla A4 a Brescia, coinvolta auto con targhe svizzere, tre morti e nove feriti",
-     "url": "https://www.bluewin.ch/it/attualita/mondo/italia-grave-incidente-in-a4-coinvolta-auto-con-targhe-svizzere-li.3721074",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "Tre morti e 11 feriti di cui uno gravissimo e un bambino: maxi incidente in A4 tra un pulmino e 5 auto",
-     "url": "https://www.fanpage.it/milano/tre-morti-e-nove-feriti-di-cui-uno-gravissimo-maxi-incidente-in-a4-tra-un-camion-e-5-auto-tragedia-nella-notte/",
-     "quelle": "Fanpage"
-    }
-   ]
-  },
-  {
-   "begriff": "vorname",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "Seltene Jungennamen mit F: Diese 5 klingen süß und funktionieren auch später im Berufsleben gut",
-     "url": "https://www.familie.de/schwangerschaft/seltene-jungennamen-mit-f-diese-5-klingen-suess-und-funktionieren-auch-spaeter-im-berufsleben-gut--01M86P552KYK8W26G5XD3TWTSV",
-     "quelle": "familie.de"
-    },
-    {
-     "titel": "Ella und Noah - beliebteste Vornamen 2026 in Hoyerswerda",
-     "url": "https://www.radiolausitz.de/beitrag/ella-und-noah-beliebteste-vornamen-2026-in-hoyerswerda-896919/",
-     "quelle": "Radio Lausitz"
-    }
-   ]
-  },
-  {
-   "begriff": "alta badia",
-   "traffic": 5000,
-   "traffic_text": "5000+",
-   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
-     "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "QHL: Die Highlights der Partie St. Otmar – BSV Bern (23:26)",
-     "url": "https://www.blick.ch/sport/handball/qhl-die-highlights-der-partie-st-otmar-bsv-bern-2326/f8w8gv9",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "hameçonnage",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "titel": "Que faire face à un appel que vous pourriez juger suspect ? Le conseil de cet expert en cybersécurité tient en un mot",
-     "url": "https://www.rtl.be/actu/belgique/societe/que-faire-face-un-appel-que-vous-pourriez-juger-suspect-le-conseil-de-cet-expert/2026-12-18/article/810317",
-     "quelle": "RTL Info"
-    },
-    {
-     "titel": "Cybercriminalité pendant la période festive : CERT-MU met en garde contre la recrudescence des arnaques",
-     "url": "https://lexpress.mu/s/cert-mu-met-en-garde-contre-la-recrudescence-des-arnaques-565916",
-     "quelle": "lexpress.mu"
-    },
-    {
-     "titel": "Face à la recrudescence des tentatives d’hameçonnage : précaution et vigilance doivent primer",
-     "url": "https://letemps.news/2026/12/19/face-a-la-recrudescence-des-tentatives-dhameconnage-precaution-et-vigilance-doivent-primer/",
-     "quelle": "Le Temps News"
+     "titel": "Regensburg ist plötzlich Bayerns Grippe-Hotspot: „Ungewöhnlich viele Kranke“, schwere Verläufe",
+     "url": "https://www.mittelbayerische.de/lokales/stadt-regensburg/regensburg-ist-ploetzlich-bayerns-grippe-hotspot-ungewoehnlich-viele-kranke-schwere-verlaeufe-22645250",
+     "quelle": "Mittelbayerische Zeitung"
     }
    ]
   }
@@ -833,6 +843,116 @@
       "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
       "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
       "quelle": "Blick"
+     }
+    ]
+   },
+   "edelweiss streicht flüge": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Edelweiss streicht Flüge im Sommer 2027: Rund 1'100 Passagiere betroffen",
+      "url": "https://www.20min.ch/story/reisebueros-veraergert-edelweiss-streicht-sommerfluege-rund-1100-reisende-betroffen-103688111",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "simone reiländer": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lugner-Witwe räumt Villa – und kassiert Millionen",
+      "url": "https://www.blick.ch/people-tv/international/simone-lugner-millionensegen-fuer-witwe-von-richard-lugner-91/66sqht5",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "lukas feurstein": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nach Sturz: Sorgen um ÖSV-Läufer Lukas Feurstein",
+      "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/news/nach-sturz--sorgen-um-oesv-laeufer-lukas-feurstein/",
+      "quelle": "LAOLA1"
+     }
+    ]
+   },
+   "stéphane charlin": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "National League : Genève-Servette bat le leader Zurich 3-1",
+      "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-geneve-servette-bat-le-leader-zurich-3-1-29450427.html",
+      "quelle": "rts.ch"
+     }
+    ]
+   },
+   "betrug": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bernerin gibt sich als Sozialarbeiterin aus und betrügt ihren Vater",
+      "url": "https://www.bernerzeitung.ch/betrug-in-bern-tochter-gibt-sich-als-sozialarbeiterin-aus-784914440989",
+      "quelle": "Berner Zeitung"
+     }
+    ]
+   },
+   "fiorentina - bologna": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "LIVE Fiorentina-Bologna 1-1: Darmian firma il pari sotto il diluvio. Rosso a Oulai, viola in 10",
+      "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/20-12-2026/fiorentina-bologna-live-risultato-e-gol-in-diretta-serie-a.shtml",
+      "quelle": "La Gazzetta dello Sport"
+     }
+    ]
+   },
+   "stadtpolizei chur": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Chur: Polizeifahrzeug kollidiert während Einsatzfahrt mit Personenwagen",
+      "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612201.aspx",
+      "quelle": "Kanton Graubünden"
+     }
+    ]
+   },
+   "hausi leutenegger": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«Es ist alles gut gegangen»: Hausi Leutenegger meldet sich nach dem Herz-Notfall",
+      "url": "https://www.20min.ch/story/hausi-leutenegger-nach-herz-notfall-wieder-zu-hause-103688574",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "antti niemi": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Antti Niemi on kuollut",
+      "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
+      "quelle": "Iltalehti"
+     }
+    ]
+   },
+   "aktuelle grippewelle": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Abwassermonitoring Grippe und Corona: Was kursiert in Bayern?",
+      "url": "https://www.br.de/nachrichten/wissen/abwassermonitoring-corona-und-grippe-was-kursiert-in-bayern,VdldcQd",
+      "quelle": "BR"
      }
     ]
    }
