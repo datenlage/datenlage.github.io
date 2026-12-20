@@ -1,1 +1,186 @@
-{"faelle": []}
+{
+ "faelle": [
+  {
+   "id": "r2026-08",
+   "datum": "2026-12-06",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Wangen-Brüttisellen",
+   "kanton": "ZH",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 82,
+   "alter_taeter": 86,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261206j_wangen_bruettisellen_toetvers.html",
+    "https://www.bluewin.ch/en/news/husband-to-be-held-in-pretrial-detention-following-a-homicide-in-wangen-bruttisellen-canton-of-zurich-li.3702092"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-07",
+   "datum": "2026-07-09",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Faido",
+   "kanton": "TI",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 56,
+   "alter_taeter": 59,
+   "beziehung": "Ex-Partner",
+   "tatwaffe": "Schusswaffe",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.laregione.ch/cantone/bellinzonese/1937472/caccia-all-uomo-per-un-femminicidio-a-faido",
+    "https://contre-les-feminicides.ch/de/2026/09/"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-06",
+   "datum": "2026-06-03",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Birr",
+   "kanton": "AG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 36,
+   "alter_taeter": 44,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.bluewin.ch/de/news/schweiz/mutmasslicher-femizid-in-birr-ag-mann-festgenommen-li.3262958",
+    "https://www.blick.ch/schweiz/mutmasslicher-taeter-verhaftet-mann-toetet-partnerin-in-birr-ag-id21998397.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-05",
+   "datum": "2026-04-26",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Baden",
+   "kanton": "AG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 81,
+   "alter_taeter": 82,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.blick.ch/schweiz/toetungsdelikt-in-baden-ag-frau-81-in-pflegeheim-verstorben-ehemann-82-verhaftet-id21911493.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-04",
+   "datum": "2026-02-14",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "Bubendorf",
+   "kanton": "BL",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 34,
+   "alter_taeter": null,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.baselland.ch/politik-und-behorden/direktionen/sicherheitsdirektion/polizei/polizeimeldungen/beziehungsdelikt-weibliche-person-verletzt-mutmasslicher-taeter-angehalten"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-03",
+   "datum": "2026-02-13",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Gnosca",
+   "kanton": "TI",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 47,
+   "alter_taeter": 57,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Würgen",
+   "verfahren": "Täter tot / kein Verfahren",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.tio.ch/ticino/cronaca/1914929/fatto-di-sangue-a-gnosca-la-donna-e-stata-strangolata",
+    "https://www.laregione.ch/cantone/bellinzonese/1905223/dramma-di-gnosca-prima-lui-l-ha-uccisa-poi-si-e-suicidato"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-01",
+   "datum": "2026-01-24",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Carouge",
+   "kanton": "GE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 52,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Schläge",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.radiolac.ch/actualite/geneve/une-femme-retrouvee-morte-a-carouge-ge-son-compagnon-suspecte/",
+    "https://latele.ch/articles/une-femme-retrouvee-morte-a-carouge-ge-son-compagnon-suspecte"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  },
+  {
+   "id": "r2026-02",
+   "datum": "2026-01-15",
+   "datum_ungefaehr": true,
+   "versuch": false,
+   "gemeinde": "Engwang",
+   "kanton": "TG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 51,
+   "alter_taeter": 50,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.bluewin.ch/de/news/schweiz/frau-seit-januar-vermisst-polizei-verhaftet-mann-li.3210159"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:29:05+00:00"
+  }
+ ],
+ "aktualisiert": "2026-12-20T00:29:05+00:00"
+}

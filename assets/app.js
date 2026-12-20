@@ -122,7 +122,7 @@ async function femizideSchweiz() {
     const auswahl = faelle.filter((f) => (jahr === "alle" || f.datum.startsWith(jahr)) && (versuche || !f.versuch))
       .sort((a, b) => b.datum.localeCompare(a.datum));
     femEbene.clearLayers();
-    for (const f of auswahl) {
+    for (const f of auswahl.filter((x) => x.lat != null && x.lon != null)) {
       const c = f.versuch ? F.orange : F.rot;
       const nurKanton = f.ortsgenauigkeit === "kanton";
       L.circleMarker([f.lat, f.lon], {
@@ -162,9 +162,10 @@ function berichteHtml(f) {
     return `<a href="${sichereUrl(u)}" target="_blank" rel="noopener">${esc(host)}</a>`;
   }).join(", ");
 }
+function datumText(f) { return (f.datum_ungefaehr ? "ca. " : "") + (f.datum_ungefaehr ? new Intl.DateTimeFormat("de-CH", { month: "long", year: "numeric" }).format(new Date(f.datum)) : datumFmt.format(new Date(f.datum))); }
 function popup(f) {
   return `<strong>${f.versuch ? "Versuchter Femizid" : "Femizid"}</strong><br>
-    ${datumFmt.format(new Date(f.datum))} · ${ortText(f)}<br>
+    ${datumText(f)} · ${ortText(f)}<br>
     Opfer: ${alterText(f.alter_opfer)} · Täter: ${alterText(f.alter_taeter)}<br>
     Beziehung: ${esc(f.beziehung)}${f.tatwaffe ? `<br>Tatwaffe: ${esc(f.tatwaffe)}` : ""}
     ${f.weitere_opfer ? `<br>Weitere Opfer: ${esc(f.weitere_opfer)}` : ""}
@@ -173,7 +174,7 @@ function popup(f) {
 function tabelle(auswahl) {
   $("#fem-leer").hidden = auswahl.length > 0;
   $("#fem-tabelle tbody").innerHTML = auswahl.map((f) => `<tr class="${f.versuch ? "versuch" : "vollendet"}">
-    <td>${datumFmt.format(new Date(f.datum))}${f.versuch ? "<br><small>Versuch</small>" : ""}</td>
+    <td>${datumText(f)}${f.versuch ? "<br><small>Versuch</small>" : ""}</td>
     <td>${ortText(f)}</td><td>${alterText(f.alter_opfer)}</td><td>${alterText(f.alter_taeter)}</td>
     <td>${esc(f.beziehung)}</td><td>${esc(f.tatwaffe || "–")}</td><td>${esc(f.verfahren)}</td><td>${berichteHtml(f)}</td></tr>`).join("");
 }
