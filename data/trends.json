@@ -1,228 +1,228 @@
 {
- "aktualisiert": "2026-12-20T07:17:38+00:00",
+ "aktualisiert": "2026-12-20T08:57:25+00:00",
  "aktuell": [
   {
-   "begriff": "marco odermatt",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sat, 19 Dec 2026 23:00:00 -0800",
+   "begriff": "notizia",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "Ski Alpin: Odermatts Eltern mussten Schokoladenpulver an Paris liefern",
-     "url": "https://sport.ch/abfahrt-der-herren/1683121/eine-bitte-von-paris-bringt-odermatts-eltern-ins-spiel",
+     "titel": "Violenza e scene di nudo, l'Iran vieta Gta 6",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
+     "quelle": "ANSA"
+    },
+    {
+     "titel": "GTA 6: dirette streaming vietate su Bilibili e Douyin",
+     "url": "https://games.gg/it/news/gta-6-dirette-vietate-su-bilibili-e-douyin/",
+     "quelle": "games.gg"
+    },
+    {
+     "titel": "Tra blackout e sanzioni, GTA VI diventa un lusso per i giocatori iraniani",
+     "url": "https://www.lavocedivenezia.it/tra-blackout-e-sanzioni-gta-vi-diventa-un-lusso-per-i-giocatori-iraniani/",
+     "quelle": "La Voce di Venezia"
+    }
+   ]
+  },
+  {
+   "begriff": "vorname",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "titel": "Wie alt sind die Leute mit deinem Vornamen? Mach den Check!",
+     "url": "https://www.20min.ch/story/vornamen-check-schweiz-wie-alt-sind-menschen-mit-deinem-vornamen-103687571",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Seltene Jungennamen mit F: Diese 5 klingen süß und funktionieren auch später im Berufsleben gut",
+     "url": "https://www.familie.de/schwangerschaft/seltene-jungennamen-mit-f-diese-5-klingen-suess-und-funktionieren-auch-spaeter-im-berufsleben-gut--01M86P552KYK8W26G5XD3TWTSV",
+     "quelle": "familie.de"
+    }
+   ]
+  },
+  {
+   "begriff": "hameçonnage",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "titel": "Que faire face à un appel que vous pourriez juger suspect ? Le conseil de cet expert en cybersécurité tient en un mot",
+     "url": "https://www.rtl.be/actu/belgique/societe/que-faire-face-un-appel-que-vous-pourriez-juger-suspect-le-conseil-de-cet-expert/2026-12-18/article/810317",
+     "quelle": "RTL Info"
+    },
+    {
+     "titel": "Cybercriminalité pendant la période festive : CERT-MU met en garde contre la recrudescence des arnaques",
+     "url": "https://lexpress.mu/s/cert-mu-met-en-garde-contre-la-recrudescence-des-arnaques-565916",
+     "quelle": "lexpress.mu"
+    },
+    {
+     "titel": "Face à la recrudescence des tentatives d’hameçonnage : précaution et vigilance doivent primer",
+     "url": "https://letemps.news/2026/12/19/face-a-la-recrudescence-des-tentatives-dhameconnage-precaution-et-vigilance-doivent-primer/",
+     "quelle": "Le Temps News"
+    }
+   ]
+  },
+  {
+   "begriff": "beobachter",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "titel": "Von Geldsegen bis Geldfallen: Jetzt quizzen!",
+     "url": "https://www.beobachter.ch/ratsel/von-geldsegen-bis-geldfallen-raten-sie-sich-durch-die-nachrichten-993370",
+     "quelle": "Beobachter"
+    },
+    {
+     "titel": "Abo-Abzocke: Letterdata rechnete nicht mit diesem Walliser",
+     "url": "https://www.beobachter.ch/gesellschaft/ich-wollte-letterdata-klarmachen-das-geht-nicht-988314",
+     "quelle": "Beobachter"
+    },
+    {
+     "titel": "QR-Codes und SMS – wie Betrüger dich abzocken",
+     "url": "https://www.beobachter.ch/geld/mit-diesen-7-tipps-schutzen-sie-ihr-twint-konto-992935",
+     "quelle": "Beobachter"
+    }
+   ]
+  },
+  {
+   "begriff": "skirennen heute",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sun, 20 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "titel": "Ski Alpin, Alta Badia: Die Startliste für den Riesenslalom.",
+     "url": "https://sport.ch/skialpin/1683923/odermatt-startet-mit-der-nummer-3-und-guten-erinnerungen",
      "quelle": "sport.ch"
     },
     {
-     "titel": "Paris garniert Sieg mit süssem Schweizer Geschenk",
-     "url": "https://www.blick.ch/sport/ski/paris-garniert-sieg-mit-suessem-schweizer-geschenk/y02egh3",
+     "titel": "Meillard bei Alta-Badia-Premiere auf Mission Wiedergutmachung",
+     "url": "https://www.blick.ch/sport/ski/meillard-bei-alta-badia-novum-auf-mission-wiedergutmachung/el9y9g1",
      "quelle": "Blick"
     },
     {
-     "titel": "Resultate – Sport",
-     "url": "https://www.srf.ch/sport/resultcenter/live/ski/1854228",
-     "quelle": "SRF"
-    }
-   ]
-  },
-  {
-   "begriff": "name",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 19 Dec 2026 23:00:00 -0800",
-   "news": [
-    {
-     "titel": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-     "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-     "quelle": "CNBC"
-    },
-    {
-     "titel": "Rochester, Monroe County sue over Trump's renaming of Lake Ontario",
-     "url": "https://13wham.com/news/local/city-of-rochester-monroe-county-suing-over-trump-renaming-of-lake-ontario",
-     "quelle": "13WHAM-TV"
-    },
-    {
-     "titel": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
-     "url": "https://www.nytimes.com/2026/12/18/nyregion/rochester-trump-lawsuit-lake-ontario.html",
-     "quelle": "The New York Times"
-    }
-   ]
-  },
-  {
-   "begriff": "arbeitsunfall gossau sg",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 19 Dec 2026 23:00:00 -0800",
-   "news": [
-    {
-     "titel": "Gossau: Bei Arbeitsunfall tödlich verletzt",
-     "url": "https://www.sg.ch/news/sgch_kantonspolizei/2026/12/gossau--bei-arbeitsunfall-toedlich-verletzt.html",
-     "quelle": "Kanton St. Gallen"
-    },
-    {
-     "titel": "Tragödie in St. Gallen: Chauffeur (22) stirbt zwischen Bagger und Lastwagen",
-     "url": "https://www.tagesanzeiger.ch/st-gallen-22-jaehriger-chauffeur-stirbt-auf-baustelle-281295642934",
+     "titel": "Riesenslalom Alta Badia: Kann Odermatt in Alta Badia die Dominanz von Pinheiro Braathen brechen?",
+     "url": "https://www.tagesanzeiger.ch/riesenslalom-alta-badia-odermatt-gegen-pinheiro-braathen-337892645314",
      "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "luka gaugein disparition",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "titel": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne",
+     "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
+     "quelle": "franceinfo"
     },
     {
-     "titel": "Gossau SG: Chauffeur (22) zwischen Bagger und Lastwagen eingeklemmt – tot",
-     "url": "https://www.20min.ch/story/gossau-sg-chauffeur-22-zwischen-bagger-und-lastwagen-eingeklemmt-tot-103688194",
+     "titel": "Disparition de Luka Gaugein : les parents critiquent les autorités allemandes",
+     "url": "https://www.20min.ch/fr/story/disparition-de-luka-ses-amis-ne-sont-pas-venus-le-chercher-je-ne-comprends-pas-103687629",
      "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Disparition de Luka Gaugein à Kehl : plus de 750 personnes mobilisées pour retrouver l’étudiant alsacien",
+     "url": "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219",
+     "quelle": "Le Figaro"
     }
    ]
   },
   {
-   "begriff": "séchage",
+   "begriff": "serbien",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sat, 19 Dec 2026 23:00:00 -0800",
+   "seit": "Sat, 19 Dec 2026 23:50:00 -0800",
    "news": [
     {
-     "titel": "Au Japon, cette astuce des « bras levés » permet de faire sécher les vêtements épais plus rapidement en hiver, sans chauffage supplémentaire",
-     "url": "https://www.maison-travaux.fr/sequiper/conseils-pratiques/japon-astuce-bras-leves-faire-secher-vetements-epais-rapidement-hiver-sans-chauffage-671020.html",
-     "quelle": "Maison & Travaux"
+     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+     "quelle": "tagesschau.de"
     },
     {
-     "titel": "Algérie : un atelier de séchage de fruits et légumes installé à Bordj Bou Arreridj avec le soutien de la Turquie",
-     "url": "https://algerie-eco.com/2026/12/17/algerie-un-atelier-de-sechage-de-fruits-et-legumes-installe-a-bordj-bou-arreridj-avec-le-soutien-de-la-turquie/",
-     "quelle": "Algerie Eco"
+     "titel": "US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
+     "url": "https://www.swissinfo.ch/ger/us-bericht%3A-moskau-nach-explosion-in-serbien-verd%C3%A4chtigt/92573694",
+     "quelle": "SWI swissinfo.ch"
+    },
+    {
+     "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
+     "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
+     "quelle": "NZZ"
     }
    ]
   },
   {
-   "begriff": "swisscom",
+   "begriff": "dominik paris",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sat, 19 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "titel": "Paris Becomes Oldest Downhill Winner – Odermatt Finishes Second, von Allmen Misses the Podium",
+     "url": "https://www.bluewin.ch/en/sport/ski/paris-becomes-oldest-downhill-winner-odermatt-finishes-second-von-allmen-misses-the-podium-li.3715204",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "'It means more than anything’: record-breaker Paris pips Odermatt in Val Gardena",
+     "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/paris-pips-odermatt-in-thrilling-val-gardena-downhill",
+     "quelle": "International Ski and Snowboard Federation (FIS)"
+    },
+    {
+     "titel": "Licensable picture: Audi FIS Ski World Cup Val Gardena SÃ¼Dtirol 2026/2027 - Downhill - Men",
+     "url": "https://www.reutersconnect.com/item/audi-fis-ski-world-cup-val-gardena-sadtirol-20262027-downhill-men/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOEVTQUU",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "scl tigers",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sat, 19 Dec 2026 22:40:00 -0800",
+   "seit": "Sat, 19 Dec 2026 23:30:00 -0800",
    "news": [
     {
-     "titel": "Swisscom siegt vor Bundesgericht im Glasfaserstreit gegen Init7",
-     "url": "https://www.watson.ch/schweiz/swisscom/831867244-swisscom-siegt-vor-bundesgericht-im-glasfaserstreit-gegen-init7",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "Swisscom-Aktie: Bundesgericht weist Init7-Beschwerde im Glasfaserstreit ab",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/swisscom-aktie-bundesgericht-weist-init7-beschwerde-im-glasfaserstreit-ab-1036848097",
-     "quelle": "finanzen.ch"
-    },
-    {
-     "titel": "Swisscom siegt im Glasfaserstreit: Bundesgericht weist Beschwerde von Init7 ab",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/swisscom-siegt-im-glasfaserstreit-bundesgericht-weist-beschwerde-von-init7-ab-1036848097",
-     "quelle": "finanzen.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "riesenslalom",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sat, 19 Dec 2026 22:30:00 -0800",
-   "news": [
-    {
-     "titel": "Wetterkapriolen in St. Moritz - Zu viel Neuschnee: Auch der Riesenslalom findet nicht statt",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/wetterkapriolen-in-st-moritz-zu-viel-neuschnee-auch-der-riesenslalom-findet-nicht-statt",
+     "titel": "National League am Samstag - Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
+     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-zug-stoppt-die-tigers-zsc-gibt-5-2-vorsprung-preis",
      "quelle": "SRF"
     },
     {
-     "titel": "Auch Riesenslalom der Frauen in St. Moritz abgesagt",
-     "url": "https://www.watson.ch/sport/ski/641186594-riesenslalom-der-frauen-in-st-moritz-abgesagt",
-     "quelle": "Watson"
+     "titel": "EVZ-Star Diaz im 1000er-Klub – Ambri-Wahnsinn im HCD-Look",
+     "url": "https://www.blick.ch/sport/eishockey/nl/liga-inside-evz-diaz-im-1000er-klub-ambri-im-hcd-look/pnc527v",
+     "quelle": "Blick"
     },
     {
-     "titel": "Musste dieser Super-G wirklich abgesagt werden?",
-     "url": "https://www.blick.ch/sport/ski/super-g-in-st-moritz-abgesagt-war-das-rennen-fahrbar/22n3jq8",
-     "quelle": "Blick"
+     "titel": "1000 NL-Spiele für Raphael Diaz!",
+     "url": "https://www.evz.ch/news/teams/men/2026/12/1000-nl-spiele-fuer-raphael-diaz/",
+     "quelle": "EVZ"
     }
    ]
   },
   {
-   "begriff": "manifestation 19 décembre",
+   "begriff": "radio télévision suisse",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sat, 19 Dec 2026 22:10:00 -0800",
+   "seit": "Sat, 19 Dec 2026 23:10:00 -0800",
    "news": [
     {
-     "titel": "Mobilisations du 19 décembre : entre 73 000 et 100 000 personnes rassemblées malgré les interdictions de manifester, Laurent Nuñez estime que les forces de sécurité ont rempli leur mission",
-     "url": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html",
-     "quelle": "Le Monde.fr"
-    },
-    {
-     "titel": "Vie chère en France : 73'000 manifestants, la mobilisation faiblit",
-     "url": "https://www.rts.ch/info/monde/2026/article/france-3-600-personnes-manifestent-contre-la-vie-chere-29453550.html",
+     "titel": "Veilleuse dans la nuit: \"La Ligne de cœur\" réchauffe les solitudes",
+     "url": "https://www.rts.ch/info/societe/2026/article/la-ligne-de-c-ur-rechauffer-les-solitudes-de-la-nuit-29442637.html",
      "quelle": "rts.ch"
     },
     {
-     "titel": "Paris: La colère contre la vie chère en France dégénère",
-     "url": "https://www.blick.ch/fr/monde/france/paris-la-colere-contre-la-vie-chere-en-france-degenere/7w7mwn1",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "ski alpin abfahrt gröden",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 19 Dec 2026 22:00:00 -0800",
-   "news": [
-    {
-     "titel": "Gröden-Abfahrt wird wohl in Bormio, Wengen oder Kitz nachgeholt",
-     "url": "https://www.blick.ch/sport/ski/groeden-abfahrt-wird-wohl-in-bormio-wengen-oder-kitz-nachgeholt/jwpdq27",
-     "quelle": "Blick"
+     "titel": "Sur le fil",
+     "url": "https://www.rts.ch/play/tv/documentaires/video/sur-le-fil?urn=urn:rts:video:e90da41e-6095-39af-ab63-5d86a5f67f87",
+     "quelle": "rts.ch"
     },
     {
-     "titel": "Weltcup der Männer in Gröden - Nach dem Super-G kann auch die zweite Abfahrt nicht stattfinden",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/weltcup-der-maenner-in-groeden-nach-dem-super-g-kann-auch-die-zweite-abfahrt-nicht-stattfinden",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Nachteil für Odermatt wird grösser: Auch die Abfahrt muss in Gröden abgesagt werden",
-     "url": "https://www.watson.ch/sport/wintersport/467865963-ski-alpin-die-abfahrt-von-groeden-muss-abgesagt-werden",
-     "quelle": "Watson"
-    }
-   ]
-  },
-  {
-   "begriff": "wetter",
-   "traffic": 5000,
-   "traffic_text": "5000+",
-   "seit": "Sat, 19 Dec 2026 21:50:00 -0800",
-   "news": [
-    {
-     "titel": "Weihnachts-Orakel 2026 - Die letzte Hoffnung stirbt zuletzt",
-     "url": "https://www.srf.ch/meteo/meteo-stories/weihnachts-orakel-2026-die-letzte-hoffnung-stirbt-zuletzt",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Alle Jahre wieder: Wo Weihnachten weiß werden könnte",
-     "url": "https://orf.at/stories/3451426/",
-     "quelle": "ORF"
-    },
-    {
-     "titel": "Definitive Prognose: So wird das Wetter an Weihnachten",
-     "url": "https://www.20min.ch/story/definitive-prognose-so-wird-das-wetter-an-weihnachten-103688193",
-     "quelle": "20 Minuten"
-    }
-   ]
-  },
-  {
-   "begriff": "météo",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 19 Dec 2026 21:50:00 -0800",
-   "news": [
-    {
-     "titel": "Poutine serait dans le viseur d'un mystérieux réseau secret",
-     "url": "https://www.blick.ch/fr/monde/ukraine-poutine-serait-dans-le-viseur-dun-reseau-secret/x4n0jlp",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Europe • Comment Paris est branché sur Legoland, le proto-Five Eyes européen",
-     "url": "https://www.intelligenceonline.fr/europe-russie/2026/12/18/comment-paris-est-branche-sur-legoland-le-proto-five-eyes-europeen,110989646-eve",
-     "quelle": "Intelligence Online"
-    },
-    {
-     "titel": "Le Kremlin accuse les Européens de mener \"depuis longtemps\" une \"guerre hybride\" contre la Russie",
-     "url": "https://www.bfmtv.com/international/asie/russie/le-kremlin-accuse-les-europeens-de-mener-depuis-longtemps-une-guerre-hybride-contre-la-russie_AD-202612170655.html",
-     "quelle": "BFM"
+     "titel": "\"Most favoured nation policy\"",
+     "url": "https://www.rts.ch/info/economie/2026/article/la-most-favoured-nation-policy-des-usa-secoue-la-pharma-suisse-29450407.html",
+     "quelle": "rts.ch"
     }
    ]
   }
@@ -651,6 +651,116 @@
       "titel": "Poutine serait dans le viseur d'un mystérieux réseau secret",
       "url": "https://www.blick.ch/fr/monde/ukraine-poutine-serait-dans-le-viseur-dun-reseau-secret/x4n0jlp",
       "quelle": "Blick"
+     }
+    ]
+   },
+   "notizia": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Violenza e scene di nudo, l'Iran vieta Gta 6",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
+      "quelle": "ANSA"
+     }
+    ]
+   },
+   "vorname": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wie alt sind die Leute mit deinem Vornamen? Mach den Check!",
+      "url": "https://www.20min.ch/story/vornamen-check-schweiz-wie-alt-sind-menschen-mit-deinem-vornamen-103687571",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "hameçonnage": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Que faire face à un appel que vous pourriez juger suspect ? Le conseil de cet expert en cybersécurité tient en un mot",
+      "url": "https://www.rtl.be/actu/belgique/societe/que-faire-face-un-appel-que-vous-pourriez-juger-suspect-le-conseil-de-cet-expert/2026-12-18/article/810317",
+      "quelle": "RTL Info"
+     }
+    ]
+   },
+   "beobachter": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Von Geldsegen bis Geldfallen: Jetzt quizzen!",
+      "url": "https://www.beobachter.ch/ratsel/von-geldsegen-bis-geldfallen-raten-sie-sich-durch-die-nachrichten-993370",
+      "quelle": "Beobachter"
+     }
+    ]
+   },
+   "skirennen heute": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ski Alpin, Alta Badia: Die Startliste für den Riesenslalom.",
+      "url": "https://sport.ch/skialpin/1683923/odermatt-startet-mit-der-nummer-3-und-guten-erinnerungen",
+      "quelle": "sport.ch"
+     }
+    ]
+   },
+   "luka gaugein disparition": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne",
+      "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
+      "quelle": "franceinfo"
+     }
+    ]
+   },
+   "serbien": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
+      "quelle": "tagesschau.de"
+     }
+    ]
+   },
+   "dominik paris": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Paris Becomes Oldest Downhill Winner – Odermatt Finishes Second, von Allmen Misses the Podium",
+      "url": "https://www.bluewin.ch/en/sport/ski/paris-becomes-oldest-downhill-winner-odermatt-finishes-second-von-allmen-misses-the-podium-li.3715204",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "scl tigers": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "National League am Samstag - Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
+      "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-zug-stoppt-die-tigers-zsc-gibt-5-2-vorsprung-preis",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "radio télévision suisse": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Veilleuse dans la nuit: \"La Ligne de cœur\" réchauffe les solitudes",
+      "url": "https://www.rts.ch/info/societe/2026/article/la-ligne-de-c-ur-rechauffer-les-solitudes-de-la-nuit-29442637.html",
+      "quelle": "rts.ch"
      }
     ]
    }
