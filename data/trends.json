@@ -1,212 +1,217 @@
 {
- "aktualisiert": "2026-12-20T15:00:18+00:00",
+ "aktualisiert": "2026-12-20T17:17:13+00:00",
  "aktuell": [
   {
-   "begriff": "fc thun – fc sion",
+   "begriff": "al-nassr - al kholood",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 08:40:00 -0800",
+   "news": [
+    {
+     "titel": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
+     "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQVA0MDE",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "Licensable picture: Santa SUP event in Thessaloniki",
+     "url": "https://www.reutersconnect.com/item/santa-sup-event-in-thessaloniki/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkxCUEFQSE1GNQ",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "Licensable picture: LaLiga - Celta Vigo v Atletico Madrid",
+     "url": "https://www.reutersconnect.com/item/laliga-celta-vigo-v-atletico-madrid/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxNzhQVVI",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "union berlin – hoffenheim",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "titel": "Bundesliga im Live-Ticker: Union gegen Hoffenheim",
+     "url": "https://www.gmx.ch/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-union-hoffenheim-41292002",
+     "quelle": "GMX"
+    },
+    {
+     "titel": "Gelingt Union gegen Hoffenheim der erste Sieg unter Trainer Thorup?",
+     "url": "https://www.rbb24.de/sport/beitrag/2026/12/fussball-bundesliga-union-berlin-tsg-hoffenheim-audiostream-liveticker-spielbericht.html",
+     "quelle": "rbb24.de"
+    },
+    {
+     "titel": "Schalke 04 vs. Gladbach: TV-Sender, Livestream und Anstoßzeit in der Bundesliga | Goal.com Deutschland",
+     "url": "https://www.goal.com/de/meldungen/wer-zeigt-uebertraegt-schalke-04-vs-gladbach-heute-live-im-tv-und-livestream/bltd5aa9b456bd1c061",
+     "quelle": "Goal.com"
+    }
+   ]
+  },
+  {
+   "begriff": "al-nassr fc – al-kholood club",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "titel": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
+     "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
+     "quelle": "VAVEL.com"
+    },
+    {
+     "titel": "Al Nassr vs Al Kholood: Where to watch, TV channel, live stream and kick-off time",
+     "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-al-nassr-fc-v-al-kholood/blt7c85c919c65a6181",
+     "quelle": "Goal.com"
+    },
+    {
+     "titel": "Bento: Super Cup title just two wins away",
+     "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away",
+     "quelle": "YSscores"
+    }
+   ]
+  },
+  {
+   "begriff": "arsenal – manunited",
    "traffic": 2000,
    "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
+   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
    "news": [
     {
-     "titel": "Meillard bejubelt nach Regenschlacht nächsten Podestplatz",
-     "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Fussball: Oben-ohne-Aktivistinnen crashen den «Doppelpass»",
-     "url": "https://www.blick.ch/sport/fussball/fussball-oben-ohne-aktivistinnen-crashen-den-doppelpass/dz3w0ng",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Super League: FC Thun - FC Sion",
-     "url": "https://www.blick.ch/sport/fussball/superleague/super-league-fc-thun-fc-sion/bnmjy6b",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "thoune – sion",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "torino - cagliari",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
-   "news": [
-    {
-     "titel": "LIVE Torino-Cagliari 1-0 Serie A 2026/2027: Il Torino regge, Cagliari in difficoltà",
-     "url": "https://www.virgilio.it/sport/dirette/live/serie-a/20-12-2026/torino-cagliari/2638280/",
-     "quelle": "Virgilio"
-    },
-    {
-     "titel": "Torino-Cagliari, le formazioni ufficiali",
-     "url": "https://www.unionesarda.it/sport/calcio/torino-cagliari-le-formazioni-ufficiali-gioca-nzola-in-difesa-ce-mina-sbg0ian9",
-     "quelle": "L'Unione Sarda"
-    },
-    {
-     "titel": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
-     "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
-     "quelle": "SOS Fanta"
-    }
-   ]
-  },
-  {
-   "begriff": "lausanne hockey club",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 06:40:00 -0800",
-   "news": [
-    {
-     "titel": "Former Red Wings Player Staying in Switzerland",
-     "url": "https://sports.yahoo.com/nhl/articles/former-red-wings-player-staying-120000856.html",
-     "quelle": "Yahoo Sports"
-    },
-    {
-     "titel": "Czarnik Extends Contract with Lausanne",
-     "url": "https://www.bluewin.ch/en/sport/czarnik-extends-contract-with-lausanne-li.3718116",
-     "quelle": "blue News"
-    }
-   ]
-  },
-  {
-   "begriff": "mutter",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
-   "news": [
-    {
-     "titel": "Brasilien: Mädchen (3) lebt drei Tage neben seiner toten Mutter",
-     "url": "https://www.bild.de/news/ausland/brasilien-maedchen-3-lebt-drei-tage-neben-seiner-toten-mutter-6b265e4a7609bcda37716a5b",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "Bauru: Mädchen (3) sitzt tagelang neben toter Mutter",
-     "url": "https://www.20min.ch/story/bauru-brasilien-maedchen-3-sitzt-tagelang-neben-leiche-seiner-mutter-103688413",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Brasilien: Kind (3) versucht tagelang, tote Mutter (†39) zu wecken",
-     "url": "https://www.nau.ch/news/ausland/brasilien-kind-3-versucht-tagelang-tote-mutter-39-zu-wecken-67217816",
-     "quelle": "Nau.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "freiburg – vfb stuttgart",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
-   "news": [
-    {
-     "titel": "Bundesliga - SC Freiburg vs. VfB Stuttgart heute live im Ticker: Breisgauer haben Schwaben zu Gast - Liveticker",
-     "url": "https://www.eurosport.de/fussball/bundesliga/2026-2027/sc-freiburg-vfb-stuttgart_mtc21893418/live-commentary.shtml",
-     "quelle": "Eurosport"
-    },
-    {
-     "titel": "Verkehrte Rollen im Südwest-Derby – Freiburg empfängt Stuttgart als Favorit",
-     "url": "https://www.bluewin.ch/de/sport/fussball/bundesliga/verkehrte-rollen-im-suedwest-derby-freiburg-empfaengt-stuttgart-als-favorit-li.3721148",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "Aktuelle Anreiseinfos zum Stuttgart-Spiel",
-     "url": "https://www.scfreiburg.com/aktuell/nachrichten/verein/2026/27/aktuelle-anreiseinfos-stuttgart/",
-     "quelle": "SC Freiburg"
-    }
-   ]
-  },
-  {
-   "begriff": "castanet – marseille",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
-   "news": [
-    {
-     "titel": "Après Flavien, au tour de Matis et Loris d'entrer dans la lumière chez les Tait avec Castanet contre l'OM",
-     "url": "https://www.lequipe.fr/Football/Article/Apres-flavien-au-tour-de-matis-et-loris-d-entrer-dans-la-lumiere-chez-les-tait-avec-castanet-contre-l-om/1752055",
-     "quelle": "L'Équipe"
-    },
-    {
-     "titel": "OM : le groupe pour le match de Coupe de France contre Castanet avec Emerson",
-     "url": "https://www.footmercato.net/a3281136772002128565-om-le-groupe-pour-le-match-de-coupe-de-france-contre-castanet-avec-emerson",
-     "quelle": "Foot Mercato"
-    },
-    {
-     "titel": "« Respecter l’adversaire et la compétition » : l'OM veut éviter le piège face à une équipe de cinquième division",
-     "url": "https://www.ledauphine.com/sport/2026/12/19/l-embellie-apres-une-semaine-d-enfer",
-     "quelle": "Le Dauphiné Libéré"
-    }
-   ]
-  },
-  {
-   "begriff": "genf",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 06:10:00 -0800",
-   "news": [
-    {
-     "titel": "Er hält zum Helfen an – der Fussgänger steigt ein und fährt davon",
-     "url": "https://www.20min.ch/story/genf-autofahrer-haelt-an-um-zu-helfen-und-verliert-sein-auto-103688672",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Störung an Fahrleitung bremst Züge zwischen Lausanne und Genf",
-     "url": "https://www.watson.ch/schweiz/oev/837494218-stoerung-an-fahrleitung-bremst-zuege-zwischen-lausanne-und-genf",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "Störung an Fahrleitung bremst Züge zwischen Lausanne und Genf",
-     "url": "https://www.nau.ch/news/schweiz/storung-an-fahrleitung-bremst-zuge-zwischen-lausanne-und-genf-67217814",
-     "quelle": "Nau.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "focus",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 06:00:00 -0800",
-   "news": [
-    {
-     "titel": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus",
-     "url": "https://www.tradingview.com/news/seekingalpha:fc465bba9094b:0-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in-focus/",
-     "quelle": "TradingView"
-    },
-    {
-     "titel": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
-     "url": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
-     "quelle": "ESPN"
-    },
-    {
-     "titel": "Cory's Corner: Time To Trade LaFleur?",
-     "url": "https://cheeseheadtv.com/blog/corys-corner-time-to-trade-lafleur-529",
-     "quelle": "Cheesehead TV"
-    }
-   ]
-  },
-  {
-   "begriff": "sunderland – crystal palace",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 05:50:00 -0800",
-   "news": [
-    {
-     "titel": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+     "titel": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
      "quelle": "BBC"
     },
     {
-     "titel": "5 notes-inspired press conference manager rants as Thomas Frank joins the list",
-     "url": "https://www.planetfootball.com/lists-and-rankings/notes-press-conference-manager-rants-thomas-frank",
-     "quelle": "Planet Football"
+     "titel": "Arsenal v Manchester United: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/20/arsenal-v-manchester-united-premier-league-live-score-updates",
+     "quelle": "The Guardian"
     },
     {
-     "titel": "EPL: Frank angry at Palace’s packed schedule",
-     "url": "https://egyptian-gazette.com/sports/epl-frank-angry-at-palaces-packed-schedule/",
-     "quelle": "Egyptian Gazette"
+     "titel": "Arsenal vs Manchester United LIVE! Premier League match updates, news, score and how to watch and stream",
+     "url": "https://www.skysports.com/football/live-blog/13610661/arsenal-vs-manchester-united-live-premier-league-match-updates-news-score-and-how-to-watch-and-stream",
+     "quelle": "Sky Sports"
+    }
+   ]
+  },
+  {
+   "begriff": "beşiktaş – rizespor",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "titel": "Tüpraş Stadyumu Kapalı Gişe: Biletlere Taraftarlardan Büyük İlgi",
+     "url": "https://www.beyazbelgehaber.com/haber/tupras-stadyumu-kapali-gise-biletlere-taraftarlardan-buyuk-i-lgi",
+     "quelle": "www.beyazbelgehaber.com"
+    },
+    {
+     "titel": "Beşiktaş-Çaykur Rizespor maçında VAR’da Gustavo Fernandes Correia ve Bersan Duran",
+     "url": "https://etvturkiye.com/besiktascaykur-rizespor-macinda-varda-gustavo-fernandes-correia-ve-bersan-duran/13886",
+     "quelle": "etvturkiye.com"
+    },
+    {
+     "titel": "KARTAL’IN ŞAMPİYONLUK YOLUNDA SON VİRAJI!",
+     "url": "https://www.fotospor.com.tr/kose-yazilari/kartalin-sampiyonluk-yolunda-son-viraji-719710",
+     "quelle": "Fotospor"
+    }
+   ]
+  },
+  {
+   "begriff": "yb",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "titel": "Trainer Gourvennec kämpft gegen YB auch um seinen Job",
+     "url": "https://www.blick.ch/sport/fussball/superleague/trainer-gourvennec-kaempft-gegen-yb-auch-um-seinen-job/q6m54h2",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
+     "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "QHL: Die Highlights der Partie St. Otmar – BSV Bern (23:26)",
+     "url": "https://www.blick.ch/sport/handball/qhl-die-highlights-der-partie-st-otmar-bsv-bern-2326/f8w8gv9",
+     "quelle": "Blick"
+    }
+   ]
+  },
+  {
+   "begriff": "multa",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "Desconto em multa ambiental no Amazonas leva risco jurídico à UE",
+     "url": "https://conjur.com.br/2026-dez-20/desconto-em-multa-ambiental-no-amazonas-leva-risco-juridico-a-ue/",
+     "quelle": "Consultor Jurídico"
+    },
+    {
+     "titel": "Para docente da Ufam, comprovar a governança ambiental amplia o acesso da produção amazônica a novos mercados",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/18/para-docente-da-ufam-comprovar-a-governanca-ambiental-amplia-o-acesso-da-producao-amazonica-a-novos-mercados/",
+     "quelle": "Portal do Marcos Santos"
+    },
+    {
+     "titel": "Catedral de L'Aquila",
+     "url": "https://comunitaitaliana.com/tag/catedral-de-laquila/",
+     "quelle": "Comunità Italiana"
+    }
+   ]
+  },
+  {
+   "begriff": "tatort murot und das gespenst",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "Tatort Wiesbaden: Murot und das Gespenst mit Ulrich Tukur | Jetzt ansehen",
+     "url": "https://www.ardmediathek.de/video/tatort/murot-und-das-gespenst/hr/MDY2ZDFmODktNGQwYS00N2Y0LWJiYjItMjdlODA2OGY3MjE2",
+     "quelle": "ARD Mediathek"
+    },
+    {
+     "titel": "»Tatort« heute mit Ulrich Tukur: »Murot und das Gespenst« im Schnellcheck",
+     "url": "https://www.spiegel.de/kultur/tv/tatort-heute-mit-ulrich-tukur-murot-und-das-gespenst-im-schnellcheck-a-aee4b6c9-5f21-4886-b8ff-43812d8e795a",
+     "quelle": "Spiegel"
+    },
+    {
+     "titel": "Ein Gespenst im «Tatort»: Murot trifft auf eine sprechende Tote",
+     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/im-neuen-tatort-wird-murot-eine-vorlaute-tote-nicht-mehr-los-ld.10092130",
+     "quelle": "NZZ"
+    }
+   ]
+  },
+  {
+   "begriff": "servette fc",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 07:40:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "landwirtschaft",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Das Seetal sitzt auf dem Trockenen – Folgen für Landwirtschaft",
+     "url": "https://www.schweizerbauer.ch/artikel/regionen/zentralschweiz/das-seetal-sitzt-auf-dem-trockenen--folgen-fuer-landwirtschaft",
+     "quelle": "Der Schweizer Bauer"
+    },
+    {
+     "titel": "Timothee mag Kanada, Luzerne Italien – Saatgut wird deshalb weltweit vermehrt",
+     "url": "https://www.schweizerbauer.ch/artikel/pflanzen/futterbau/timothee-mag-kanada-luzerne-italien--saatgut-wird-deshalb-weltweit-vermehrt",
+     "quelle": "Der Schweizer Bauer"
+    },
+    {
+     "titel": "Wie ein Landwirt das Wasser auf seinem Betrieb zurückhalten will",
+     "url": "https://www.schweizerbauer.ch/artikel/politik-wirtschaft/betriebsfuehrung/wie-ein-landwirt-das-wasser-auf-seinem-betrieb-zurueckhalten-will",
+     "quelle": "Der Schweizer Bauer"
     }
    ]
   }
@@ -1036,6 +1041,110 @@
       "titel": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
       "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
       "quelle": "BBC"
+     }
+    ]
+   },
+   "al-nassr - al kholood": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Licensable picture: Bundesliga - 1. FC Union Berlin v TSG 1899 Hoffenheim",
+      "url": "https://www.reutersconnect.com/item/bundesliga-1-fc-union-berlin-v-tsg-1899-hoffenheim/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0sxQVA0MDE",
+      "quelle": "Reuters Connect"
+     }
+    ]
+   },
+   "union berlin – hoffenheim": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bundesliga im Live-Ticker: Union gegen Hoffenheim",
+      "url": "https://www.gmx.ch/magazine/sport/fussball/bundesliga/bundesliga-live-ticker-union-hoffenheim-41292002",
+      "quelle": "GMX"
+     }
+    ]
+   },
+   "al-nassr fc – al-kholood club": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Al-Nassr vs Al-Kholood LIVE, Score, Goals and Saudi Super Cup Updates (2-0)",
+      "url": "https://www.vavel.com/en-us/soccer/2026/12/20/1284594-al-nassr-vs-al-kholood-live-score-saudi-pro-league.html",
+      "quelle": "VAVEL.com"
+     }
+    ]
+   },
+   "arsenal – manunited": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "beşiktaş – rizespor": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Tüpraş Stadyumu Kapalı Gişe: Biletlere Taraftarlardan Büyük İlgi",
+      "url": "https://www.beyazbelgehaber.com/haber/tupras-stadyumu-kapali-gise-biletlere-taraftarlardan-buyuk-i-lgi",
+      "quelle": "www.beyazbelgehaber.com"
+     }
+    ]
+   },
+   "yb": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Trainer Gourvennec kämpft gegen YB auch um seinen Job",
+      "url": "https://www.blick.ch/sport/fussball/superleague/trainer-gourvennec-kaempft-gegen-yb-auch-um-seinen-job/q6m54h2",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "multa": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Desconto em multa ambiental no Amazonas leva risco jurídico à UE",
+      "url": "https://conjur.com.br/2026-dez-20/desconto-em-multa-ambiental-no-amazonas-leva-risco-juridico-a-ue/",
+      "quelle": "Consultor Jurídico"
+     }
+    ]
+   },
+   "tatort murot und das gespenst": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Tatort Wiesbaden: Murot und das Gespenst mit Ulrich Tukur | Jetzt ansehen",
+      "url": "https://www.ardmediathek.de/video/tatort/murot-und-das-gespenst/hr/MDY2ZDFmODktNGQwYS00N2Y0LWJiYjItMjdlODA2OGY3MjE2",
+      "quelle": "ARD Mediathek"
+     }
+    ]
+   },
+   "servette fc": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": []
+   },
+   "landwirtschaft": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Das Seetal sitzt auf dem Trockenen – Folgen für Landwirtschaft",
+      "url": "https://www.schweizerbauer.ch/artikel/regionen/zentralschweiz/das-seetal-sitzt-auf-dem-trockenen--folgen-fuer-landwirtschaft",
+      "quelle": "Der Schweizer Bauer"
      }
     ]
    }
