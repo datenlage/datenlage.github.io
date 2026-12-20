@@ -25,6 +25,21 @@ body:
         - Versuchter Femizid
     validations:
       required: true
+  - type: dropdown
+    id: einstufung
+    attributes:
+      label: Einstufung
+      description: «Möglicher Femizid», wenn Beziehung oder Motiv nicht geklärt sind.
+      options:
+        - Femizid
+        - Möglicher Femizid
+    validations:
+      required: true
+  - type: textarea
+    id: begruendung
+    attributes:
+      label: Warum nicht gesichert?
+      description: Nur bei «Möglicher Femizid» – kurz begründen, warum es nicht zwingend ein Femizid ist.
   - type: input
     id: gemeinde
     attributes:

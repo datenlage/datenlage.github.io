@@ -87,11 +87,14 @@ async function suchtrends() {
 }
 
 /* ============================== FEMIZIDE SCHWEIZ ============================== */
+const LILA = "#7b5ea7";
+const istMoeglich = (f) => f.einstufung === "moeglich";
+const artText = (f) => (istMoeglich(f) ? (f.versuch ? "Möglicher versuchter Femizid" : "Möglicher Femizid") : (f.versuch ? "Versuchter Femizid" : "Femizid"));
 let femKarte, femEbene;
 async function femizideSchweiz() {
   const d = await lade("femizide/faelle.json");
   stand("femizide", d?.aktualisiert, "Zuletzt geändert");
-  const faelle = d?.faelle || [];
+  const faelle = (d?.faelle || []).map((f) => ({ einstufung: "femizid", ...f }));
 
   femKarte = L.map("fem-karte", { scrollWheelZoom: false }).setView([46.82, 8.23], 7);
   L.tileLayer("https://wmts.geo.admin.ch/1.0.0/ch.swisstopo.pixelkarte-grau/default/current/3857/{z}/{x}/{y}.jpeg", {
@@ -105,34 +108,39 @@ async function femizideSchweiz() {
   $("#fem-jahr").innerHTML = `<option value="alle">Alle Jahre</option>` + jahre.map((j) => `<option ${j === aktJahr ? "selected" : ""}>${j}</option>`).join("");
 
   // Kennzahlen
-  const vollendet = faelle.filter((f) => !f.versuch);
-  const proJahr = (j) => vollendet.filter((f) => f.datum.startsWith(j)).length;
+  const gesichert = faelle.filter((f) => !f.versuch && !istMoeglich(f));
+  const moeglich = faelle.filter((f) => !f.versuch && istMoeglich(f));
+  const imJahr = (liste, j) => liste.filter((f) => f.datum.startsWith(j)).length;
   const vorjahr = String(Number(aktJahr) - 1);
-  const mitPartner = vollendet.filter((f) => /Partner|Ehemann/.test(f.beziehung)).length;
+  const mitPartner = gesichert.filter((f) => /Partner|Ehemann/.test(f.beziehung)).length;
   $("#fem-kennzahlen").innerHTML = [
-    [proJahr(aktJahr), `Femizide ${aktJahr}`],
-    [proJahr(vorjahr), `Femizide ${vorjahr}`],
+    [imJahr(gesichert, aktJahr), `Femizide ${aktJahr}`],
+    [imJahr(moeglich, aktJahr), `mögliche Femizide ${aktJahr} – Motiv oder Beziehung ungeklärt`],
     [faelle.filter((f) => f.versuch && f.datum.startsWith(aktJahr)).length, `Versuchte Femizide ${aktJahr}`],
-    [vollendet.length ? Math.round((100 * mitPartner) / vollendet.length) + " %" : "–", "durch (Ex-)Partner, alle erfassten Fälle"],
+    [imJahr(gesichert, vorjahr), `Femizide ${vorjahr}`],
+    [gesichert.length ? Math.round((100 * mitPartner) / gesichert.length) + " %" : "–", "der Femizide durch (Ex-)Partner, alle Jahre"],
   ].map(([w, b]) => `<div class="kennzahl"><div class="wert">${w}</div><div class="bez">${esc(b)}</div></div>`).join("");
 
   const zeichne = () => {
     const jahr = $("#fem-jahr").value;
     const versuche = $("#fem-versuche").checked;
-    const auswahl = faelle.filter((f) => (jahr === "alle" || f.datum.startsWith(jahr)) && (versuche || !f.versuch))
+    const moegl = $("#fem-moeglich").checked;
+    const auswahl = faelle.filter((f) => (jahr === "alle" || f.datum.startsWith(jahr)) && (versuche || !f.versuch) && (moegl || !istMoeglich(f)))
       .sort((a, b) => b.datum.localeCompare(a.datum));
     femEbene.clearLayers();
     for (const f of auswahl.filter((x) => x.lat != null && x.lon != null)) {
-      const c = f.versuch ? F.orange : F.rot;
+      const c = istMoeglich(f) ? LILA : f.versuch ? F.orange : F.rot;
       const nurKanton = f.ortsgenauigkeit === "kanton";
       L.circleMarker([f.lat, f.lon], {
-        radius: 8, color: c, weight: 2, fillColor: c, fillOpacity: nurKanton ? 0.15 : 0.75,
-      }).bindPopup(popup(f)).addTo(femEbene);
+        radius: 8, color: c, weight: istMoeglich(f) ? 2.5 : 2, dashArray: istMoeglich(f) ? "3 3" : null,
+        fillColor: c, fillOpacity: istMoeglich(f) || nurKanton ? 0.2 : 0.75,
+      }).bindPopup(popup(f), { maxWidth: 320 }).addTo(femEbene);
     }
     tabelle(auswahl);
   };
   $("#fem-jahr").onchange = zeichne;
   $("#fem-versuche").onchange = zeichne;
+  $("#fem-moeglich").onchange = zeichne;
   zeichne();
 
   // Diagramm pro Jahr
@@ -140,13 +148,14 @@ async function femizideSchweiz() {
   diagramm("fem-jahre", {
     type: "bar",
     data: { labels: alleJahre, datasets: [
-      { label: "Femizide", data: alleJahre.map((j) => vollendet.filter((f) => f.datum.startsWith(j)).length), backgroundColor: F.rot, stack: "s" },
+      { label: "Femizide", data: alleJahre.map((j) => imJahr(gesichert, j)), backgroundColor: F.rot, stack: "s" },
+      { label: "Mögliche Femizide", data: alleJahre.map((j) => imJahr(moeglich, j)), backgroundColor: LILA, stack: "s" },
       { label: "Versuche", data: alleJahre.map((j) => faelle.filter((f) => f.versuch && f.datum.startsWith(j)).length), backgroundColor: F.orange, stack: "s" },
     ] },
-    options: { plugins: { legend: { display: true, position: "bottom" } }, scales: { ...achsen(""), x: { stacked: true, grid: { display: false } }, y: { stacked: true, ticks: { precision: 0 }, grid: { color: F.linie } } } },
+    options: { plugins: { legend: { display: true, position: "bottom" } }, scales: { x: { stacked: true, grid: { display: false } }, y: { stacked: true, ticks: { precision: 0 }, grid: { color: F.linie } } } },
   });
   const bez = {};
-  vollendet.forEach((f) => (bez[f.beziehung] = (bez[f.beziehung] || 0) + 1));
+  gesichert.forEach((f) => (bez[f.beziehung] = (bez[f.beziehung] || 0) + 1));
   const bezSort = Object.entries(bez).sort((a, b) => b[1] - a[1]);
   diagramm("fem-beziehung", {
     type: "bar",
@@ -164,19 +173,22 @@ function berichteHtml(f) {
 }
 function datumText(f) { return (f.datum_ungefaehr ? "ca. " : "") + (f.datum_ungefaehr ? new Intl.DateTimeFormat("de-CH", { month: "long", year: "numeric" }).format(new Date(f.datum)) : datumFmt.format(new Date(f.datum))); }
 function popup(f) {
-  return `<strong>${f.versuch ? "Versuchter Femizid" : "Femizid"}</strong><br>
+  return `<strong>${artText(f)}</strong><br>
     ${datumText(f)} · ${ortText(f)}<br>
-    Opfer: ${alterText(f.alter_opfer)} · Täter: ${alterText(f.alter_taeter)}<br>
+    Opfer: ${alterText(f.alter_opfer)} · Tatverdächtiger: ${alterText(f.alter_taeter)}<br>
     Beziehung: ${esc(f.beziehung)}${f.tatwaffe ? `<br>Tatwaffe: ${esc(f.tatwaffe)}` : ""}
     ${f.weitere_opfer ? `<br>Weitere Opfer: ${esc(f.weitere_opfer)}` : ""}
-    <br>Verfahren: ${esc(f.verfahren)}<br>Berichte: ${berichteHtml(f)}`;
+    <br>Verfahren: ${esc(f.verfahren)}
+    ${istMoeglich(f) && f.begruendung ? `<div class="warum"><b>Warum nicht gesichert:</b> ${esc(f.begruendung)}</div>` : ""}
+    Berichte: ${berichteHtml(f)}`;
 }
 function tabelle(auswahl) {
   $("#fem-leer").hidden = auswahl.length > 0;
-  $("#fem-tabelle tbody").innerHTML = auswahl.map((f) => `<tr class="${f.versuch ? "versuch" : "vollendet"}">
-    <td>${datumText(f)}${f.versuch ? "<br><small>Versuch</small>" : ""}</td>
+  $("#fem-tabelle tbody").innerHTML = auswahl.map((f) => `<tr class="${istMoeglich(f) ? "moeglich" : f.versuch ? "versuch" : "vollendet"}">
+    <td>${datumText(f)}<br><small>${artText(f)}</small></td>
     <td>${ortText(f)}</td><td>${alterText(f.alter_opfer)}</td><td>${alterText(f.alter_taeter)}</td>
-    <td>${esc(f.beziehung)}</td><td>${esc(f.tatwaffe || "–")}</td><td>${esc(f.verfahren)}</td><td>${berichteHtml(f)}</td></tr>`).join("");
+    <td>${esc(f.beziehung)}</td><td>${esc(f.tatwaffe || "–")}</td><td>${esc(f.verfahren)}</td><td>${berichteHtml(f)}</td></tr>
+    ${istMoeglich(f) && f.begruendung ? `<tr class="moeglich begruendung"><td colspan="8"><b>Warum nicht gesichert:</b> ${esc(f.begruendung)}</td></tr>` : ""}`).join("");
 }
 
 /* ============================== FEMIZIDE WELT ============================== */

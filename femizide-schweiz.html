@@ -32,16 +32,24 @@
     </div>
     <p class="erklaerung">Tötungen von Frauen und Mädchen, weil sie Frauen sind – meist durch (Ex-)Partner oder Familienangehörige. Jeder Fall ist anhand von Medienberichten oder Polizeimeldungen geprüft und verlinkt. Namen von Opfern und Tätern werden nicht veröffentlicht. Die Fallliste wird mit dem Rechercheprojekt <a href="https://www.stopfemizid.ch" target="_blank" rel="noopener">Stop Femizid</a> abgeglichen; aufgenommen werden Fälle, bei denen Polizei, Staatsanwaltschaft oder Medien einen (Ex-)Partner oder Familienangehörigen als mutmasslichen Täter nennen. Für alle Beschuldigten gilt bis zu einem rechtskräftigen Urteil die Unschuldsvermutung.</p>
 
+    <div class="karte einstufung">
+      <h3>Wann ist es ein Femizid?</h3>
+      <p><b class="rot-text">Femizid</b> – Eine Frau wurde mutmasslich von ihrem Partner, Ex-Partner oder einem Familienangehörigen getötet, oder ein geschlechtsbezogenes Motiv (z. B. Trennung, Eifersucht, Kontrolle) ist bekannt.</p>
+      <p><b class="lila-text">Möglicher Femizid</b> – Eine Frau wurde mutmasslich von einem Mann getötet, aber Beziehung oder Motiv sind nicht geklärt, oder es gibt Hinweise auf andere Ursachen (z. B. psychische Krise, Raub). Bei jedem dieser Fälle steht, <b>warum er nicht zwingend ein Femizid ist</b>. Die Einstufung wird angepasst, sobald ein Urteil oder neue Informationen vorliegen.</p>
+      <p class="notiz">Nicht aufgenommen werden Tötungen durch Frauen (z. B. eine Mutter, die ihr Kind tötet) und Fälle ohne öffentlich auffindbare Quelle.</p>
+    </div>
+
     <div class="kennzahlen" id="fem-kennzahlen"></div>
 
     <div class="raster karte-gross">
       <div class="karte ohne-rand">
         <div class="zeile-zwischen filter">
           <label>Jahr <select id="fem-jahr"></select></label>
-          <label class="haken"><input type="checkbox" id="fem-versuche" checked> Versuche zeigen</label>
+          <span><label class="haken"><input type="checkbox" id="fem-versuche" checked> Versuche</label>
+          <label class="haken"><input type="checkbox" id="fem-moeglich" checked> Mögliche Femizide</label></span>
         </div>
         <div id="fem-karte" class="leaflet-karte"></div>
-        <p class="legende"><span class="punkt rot"></span> Femizid <span class="punkt orange"></span> Versuchter Femizid · Hohle Punkte: nur Kanton bekannt</p>
+        <p class="legende"><span class="punkt rot"></span> Femizid <span class="punkt orange"></span> Versuchter Femizid <span class="punkt lila"></span> Möglicher Femizid (gestrichelt) · Hohle Punkte: nur Kanton bekannt</p>
       </div>
       <div class="karte">
         <h3>Fälle pro Jahr</h3>

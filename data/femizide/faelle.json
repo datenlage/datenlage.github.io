@@ -1,6 +1,31 @@
 {
  "faelle": [
   {
+   "id": "r2026-29",
+   "datum": "2026-12-17",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Walterswil",
+   "kanton": "SO",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 35,
+   "alter_taeter": 52,
+   "beziehung": "Bekannter",
+   "tatwaffe": "Schusswaffe",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://so.ch/verwaltung/departement-des-innern/polizei/medienmitteilungen/medienmitteilungen/news/walterswil-frau-nach-schussabgaben-verstorben-mutmasslicher-taeter-vor-ort-festgenommen/",
+    "https://www.bluewin.ch/en/news/woman-dies-after-being-shot-in-walterswil-so-man-arrested-li.3715155"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Tatverdächtige war laut Medien ein Arbeitskollege; eine Paarbeziehung ist nicht bekannt und das Motiv offen."
+  },
+  {
    "id": "r2026-08",
    "datum": "2026-12-06",
    "datum_ungefaehr": false,
@@ -21,7 +46,34 @@
     "https://www.bluewin.ch/en/news/husband-to-be-held-in-pretrial-detention-following-a-homicide-in-wangen-bruttisellen-canton-of-zurich-li.3702092"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2026-28",
+   "datum": "2026-09-27",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Schmitten",
+   "kanton": "GR",
+   "lat": 46.689,
+   "lon": 9.674,
+   "ortsgenauigkeit": "manuell",
+   "alter_opfer": null,
+   "alter_taeter": 36,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.srf.ch/news/schweiz/mann-verhaftet-polizei-findet-tote-frau-in-auto-in-graubuenden",
+    "https://www.bluewin.ch/en/news/switzerland/elderly-woman-found-dead-in-car-police-arrest-man-36-li.3619129"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Persönliche Gegenstände der Seniorin wurden in der Wohnung des Tatverdächtigen gefunden – das deutet eher auf ein Vermögensdelikt hin. Ein geschlechtsbezogenes Motiv ist nicht erkennbar; Stop Femizid führt den Fall dennoch."
   },
   {
    "id": "r2026-07",
@@ -44,7 +96,83 @@
     "https://contre-les-feminicides.ch/de/2026/09/"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2026-27",
+   "datum": "2026-07-08",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Erlen",
+   "kanton": "TG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 40,
+   "alter_taeter": null,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://contre-les-feminicides.ch/de/2026/09/"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Medien berichten von einem möglichen Kontaktverbot gegen den Tatverdächtigen, was auf eine frühere Beziehung hindeuten könnte. Bestätigt ist das nicht."
+  },
+  {
+   "id": "r2026-26",
+   "datum": "2026-06-26",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Bern",
+   "kanton": "BE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 20,
+   "alter_taeter": 35,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.nau.ch/news/schweiz/tote-frau-vor-haus-in-bern-aufgefunden-67143286",
+    "https://plattformj.ch/artikel/248720/"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Die DNA des Inhaftierten wurde bei der Frau gefunden, Todesursache und Beziehung zwischen den beiden sind aber nicht öffentlich bekannt."
+  },
+  {
+   "id": "r2026-25",
+   "datum": "2026-06-22",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Escholzmatt",
+   "kanton": "LU",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 37,
+   "alter_taeter": 35,
+   "beziehung": "unklar",
+   "tatwaffe": "Schusswaffe (laut Zeugen)",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.bluewin.ch/de/news/schweiz/37-jaehrige-tote-frau-in-bach-bei-escholzmatt-gefunden-li.3294300",
+    "https://contre-les-feminicides.ch/de/2026/06/"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Tatverdächtige wurde schwer verletzt neben der Frau gefunden. In welcher Beziehung die beiden standen, ist nicht bekannt."
   },
   {
    "id": "r2026-06",
@@ -67,7 +195,34 @@
     "https://www.blick.ch/schweiz/mutmasslicher-taeter-verhaftet-mann-toetet-partnerin-in-birr-ag-id21998397.html"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2026-24",
+   "datum": "2026-05-05",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Vernier",
+   "kanton": "GE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 67,
+   "alter_taeter": 56,
+   "beziehung": "unklar",
+   "tatwaffe": "Schläge an den Kopf",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.bluewin.ch/fr/infos/femme-tu-e-son-domicile-au-lignon-un-suspect-a-t-interpell-li.3268716",
+    "https://latele.ch/articles/une-femme-decede-de-plusieurs-coups-a-la-tete-au-lignon-ge"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Tatverdächtige wird wegen Mordes verfolgt, seine Beziehung zum Opfer wurde aber nicht bekannt gegeben. Das Motiv ist offen."
   },
   {
    "id": "r2026-05",
@@ -89,7 +244,58 @@
     "https://www.blick.ch/schweiz/toetungsdelikt-in-baden-ag-frau-81-in-pflegeheim-verstorben-ehemann-82-verhaftet-id21911493.html"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2026-23",
+   "datum": "2026-04-26",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Grabs",
+   "kanton": "SG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 71,
+   "alter_taeter": 67,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "unbekannt",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.swisscommunity.org/de/news-medien/schweizer-revue/artikel/femizide-in-der-schweiz-gewalt-hinter-verschlossenen-tueren"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Die Beziehung zwischen Opfer und Tatverdächtigem konnte in öffentlichen Quellen nicht bestätigt werden; eine Polizeimeldung mit Details wurde nicht gefunden."
+  },
+  {
+   "id": "r2026-22",
+   "datum": "2026-04-16",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Urnäsch",
+   "kanton": "AR",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 48,
+   "alter_taeter": null,
+   "beziehung": "Bekannter",
+   "tatwaffe": "Messer",
+   "verfahren": "Ermittlung",
+   "weitere_opfer": "Mutter des Opfers getötet, 7-jähriges Kind verletzt",
+   "berichte": [
+    "https://www.bluewin.ch/de/news/schweiz/gewaltdelikt-in-wohnung-zwei-personen-tot-zwei-verletzt-li.3192681",
+    "https://www.bluewin.ch/fr/infos/une-seconde-victime-identifiee-a-urnaesch-li.3194275"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Tatverdächtige wohnte in der Nachbarschaft; eine Paar- oder Familienbeziehung ist nicht bekannt. Das Motiv ist offen."
   },
   {
    "id": "r2026-04",
@@ -111,7 +317,9 @@
     "https://www.baselland.ch/politik-und-behorden/direktionen/sicherheitsdirektion/polizei/polizeimeldungen/beziehungsdelikt-weibliche-person-verletzt-mutmasslicher-taeter-angehalten"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   },
   {
    "id": "r2026-03",
@@ -134,7 +342,60 @@
     "https://www.laregione.ch/cantone/bellinzonese/1905223/dramma-di-gnosca-prima-lui-l-ha-uccisa-poi-si-e-suicidato"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2026-21",
+   "datum": "2026-01-30",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "St. Gallen",
+   "kanton": "SG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 26,
+   "alter_taeter": 28,
+   "beziehung": "unklar",
+   "tatwaffe": null,
+   "verfahren": "Ermittlung",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.blick.ch/schweiz/ostschweiz/st-gallen/raetseltod-in-st-gallen-schweizerin-26-tot-aufgefunden-eritreer-28-verhaftet-id21649996.html",
+    "https://www.blick.ch/schweiz/ostschweiz/st-gallen/todesfall-im-apartment-hotel-wo-es-offenbar-auch-drogen-und-prostitution-gibt-warum-musste-die-junge-frau-26-in-st-gallen-sterben-id21653566.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Laut Polizei waren Opfer und Festgenommener kein Ehepaar. Todesursache, Beziehung und Motiv sind nicht öffentlich geklärt."
+  },
+  {
+   "id": "r2026-20",
+   "datum": "2026-01-28",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Bellinzona",
+   "kanton": "TI",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 46,
+   "alter_taeter": 24,
+   "beziehung": "Sohn",
+   "tatwaffe": "Messer",
+   "verfahren": "Anklage erhoben",
+   "weitere_opfer": "Partner der Frau (61) schwer verletzt",
+   "berichte": [
+    "https://www.laregione.ch/cantone/bellinzonese/1900200/bellinzona-donna-stato-via-61enne",
+    "https://www.rsi.ch/info/ticino-grigioni-e-insubria/La-tossicodipendenza-dietro-il-delitto-di-Bellinzona--3491833.html",
+    "https://www.laregione.ch/cantone/bellinzonese/1968392/matricida-a-processo-presto-scarcerato-e-in-cura-a-lungo-termine"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-20T00:34:43+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Sohn handelte laut Ermittlungen in einer schweren psychischen Krise mit Suchtproblemen; die Anklage beantragt eine therapeutische Massnahme statt einer Haftstrafe. Ein geschlechtsbezogenes Motiv ist nicht bekannt. Nach der UNO-Statistik gelten Tötungen von Frauen durch Familienangehörige trotzdem als geschlechtsbezogene Tötungen."
   },
   {
    "id": "r2026-01",
@@ -157,7 +418,9 @@
     "https://latele.ch/articles/une-femme-retrouvee-morte-a-carouge-ge-son-compagnon-suspecte"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   },
   {
    "id": "r2026-02",
@@ -179,8 +442,10 @@
     "https://www.bluewin.ch/de/news/schweiz/frau-seit-januar-vermisst-polizei-verhaftet-mann-li.3210159"
    ],
    "erfasst": "Recherche",
-   "aktualisiert": "2026-12-20T00:29:05+00:00"
+   "aktualisiert": "2026-12-20T00:29:05+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   }
  ],
- "aktualisiert": "2026-12-20T00:29:39+00:00"
+ "aktualisiert": "2026-12-20T00:34:43+00:00"
 }

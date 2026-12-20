@@ -22,6 +22,8 @@ DATEI = "femizide/faelle.json"
 FELDER = {
     "Datum der Tat": "datum",
     "Art": "art",
+    "Einstufung": "einstufung",
+    "Warum nicht gesichert?": "begruendung",
     "Gemeinde": "gemeinde",
     "Kanton": "kanton",
     "Alter Opfer": "alter_opfer",
@@ -114,6 +116,8 @@ def fall_bauen(issue):
         "verfahren": f.get("verfahren") or "unbekannt",
         "weitere_opfer": f.get("weitere_opfer") or None,
         "berichte": links,
+        "einstufung": "moeglich" if f.get("einstufung", "").startswith("Möglich") else "femizid",
+        "begruendung": f.get("begruendung") or None,
         "aktualisiert": jetzt_iso(),
     }
 
