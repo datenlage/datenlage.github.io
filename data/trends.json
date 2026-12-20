@@ -1,6 +1,52 @@
 {
- "aktualisiert": "2026-12-20T02:57:34+00:00",
+ "aktualisiert": "2026-12-20T04:56:29+00:00",
  "aktuell": [
+  {
+   "begriff": "bahnhof",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 19 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "titel": "DB InfraGO setzt barrierefreien Ausbau am Bahnhof Nersingen fort",
+     "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/DB-InfraGO-setzt-barrierefreien-Ausbau-am-Bahnhof-Nersingen-fort--14119476",
+     "quelle": "DB Konzern"
+    },
+    {
+     "titel": "Bahnhof Nersingen: P+R-Flächen ab 11. Januar für den Bau",
+     "url": "https://www.netz-trends.de/bahnhof-nersingen-parkplaetze-januar-2027/",
+     "quelle": "Netz Trends"
+    },
+    {
+     "titel": "Bahnhof Nersingen: Der ärgerliche Fußgängersteg kommt weg und wird durch einen Neubau ersetzt",
+     "url": "https://www.augsburger-allgemeine.de/neu-ulm/bahnhof-nersingen-bauarbeiten-fuer-neue-bruecke-und-bahnsteige-angekuendigt-2-115919841",
+     "quelle": "Augsburger Allgemeine"
+    }
+   ]
+  },
+  {
+   "begriff": "ballando con le stelle",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 19 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "titel": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti",
+     "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/",
+     "quelle": "la Repubblica"
+    },
+    {
+     "titel": "Noemi Bocchi e Giovanni Pernice vincono Ballando con le stelle 2026",
+     "url": "https://www.raiplay.it/video/2026/12/Noemi-Bocchi-e-Giovanni-Pernice-vincono-Ballando-con-le-stelle-2026--19122026-3f84036a-2587-461a-bc64-265ee8c4370d.html",
+     "quelle": "RaiPlay"
+    },
+    {
+     "titel": "La classifica finale di \"Ballando con le stelle 2026\": polemica per Guerritore fuori dal podio",
+     "url": "https://www.today.it/tv/news/ballando-stelle/ballando-stelle-2026-classifica.html",
+     "quelle": "Today"
+    }
+   ]
+  },
   {
    "begriff": "nfl",
    "traffic": 200,
@@ -8,19 +54,19 @@
    "seit": "Sat, 19 Dec 2026 16:00:00 -0800",
    "news": [
     {
-     "titel": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
-     "url": "https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention",
-     "quelle": "Fox News"
-    },
-    {
-     "titel": "Sam Darnold overcomes shaky start to down Eagles",
-     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/sam-darnold-overcomes-shaky-start-to-down-eagles",
+     "titel": "There’s an easy fix for the annual NFL vs. CFP Saturday showdown",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
      "quelle": "NBC Sports"
     },
     {
-     "titel": "Polymarket Promo Code FOX Unlocks $25 Bonus for the NFL Doubleheader, Eagles vs. Seahawks, Bills vs. Bears",
-     "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-unlocks-25-bonus-nfl-doubleheader-eagles-vs-seahawks-bills-vs-bears",
-     "quelle": "FOX Sports"
+     "titel": "Support college football. Boycott the NFL on Saturday | Opinion",
+     "url": "https://sports.yahoo.com/college-football/articles/support-college-football-boycott-nfl-184425626.html",
+     "quelle": "Yahoo Sports"
+    },
+    {
+     "titel": "What NFL might look like on a college football schedule",
+     "url": "https://www.miningjournal.net/sports/sports-columns/2026/12/what-nfl-might-look-like-on-a-college-football-schedule/",
+     "quelle": "The Mining Journal"
     }
    ]
   },
@@ -41,9 +87,32 @@
      "quelle": "Eurosport"
     },
     {
-     "titel": "Barça : le groupe contre la Real Sociedad, avec deux gros retours",
-     "url": "https://www.footmercato.net/a6892018025289030690-barca-le-groupe-contre-la-real-sociedad-avec-deux-gros-retours",
+     "titel": "Liga : le FC Barcelone déroule en infériorité numérique face à la Real Sociedad",
+     "url": "https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad",
      "quelle": "Foot Mercato"
+    }
+   ]
+  },
+  {
+   "begriff": "eagles – seahawks",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sat, 19 Dec 2026 14:40:00 -0800",
+   "news": [
+    {
+     "titel": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+     "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
+     "quelle": "CBS Sports"
+    },
+    {
+     "titel": "Tom Brady's noises got even weirder on big Eagles TD vs. Seahawks",
+     "url": "https://ftw.usatoday.com/story/sports/nfl/2026/12/19/tom-brady-broadcast-noises-even-weirder-devonta-smith-eagles-td-seahawks/93314846007/",
+     "quelle": "USA Today"
+    },
+    {
+     "titel": "Fox producer isn’t discouraging Tom Brady from making noises",
+     "url": "https://awfulannouncing.com/fox/richie-zyontz-tom-brady-noises.html",
+     "quelle": "Awful Announcing"
     }
    ]
   },
@@ -54,19 +123,19 @@
    "seit": "Sat, 19 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "titel": "Who Dies in ‘Avengers: Doomsday’? See the List of Fallen Characters",
-     "url": "https://people.com/who-dies-in-avengers-doomsday-12393485",
-     "quelle": "People.com"
+     "titel": "AVENGERS: DOOMSDAY’s Ending May Have Just Unleashed the Fantastic Four’s Most Dangerous Member",
+     "url": "https://geektyrant.com/news/avengers-doomsdays-ending-may-have-just-unleashed-the-fantastic-fours-most-dangerous-member",
+     "quelle": "GeekTyrant"
     },
     {
-     "titel": "How Avengers: Secret Wars Could Bring Back The Marvel Characters Who Died In Doomsday",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-could-bring-021800441.html",
-     "quelle": "Yahoo"
+     "titel": "Vanessa Kirby Says Sue Storm’s MCU Journey Has Just Begun",
+     "url": "https://thedirect.com/article/vanessa-kirby-sue-storm-mcu-journey",
+     "quelle": "The Direct"
     },
     {
-     "titel": "Avengers: Doomsday's biggest death will reportedly be undone in future MCU projects",
-     "url": "https://bamsmackpow.com/avengers-doomsday-biggest-death-reportedly-be-undone-future-mcu-projects",
-     "quelle": "Bam Smack Pow"
+     "titel": "Vanessa Kirby’s Doom Confession Makes Avengers: Doomsday Worthy of a Rewatch",
+     "url": "https://fandomwire.com/vanessa-kirby-sue-storm-doctor-doom-dynamic-avengers-doomsday-rewatch/",
+     "quelle": "FandomWire"
     }
    ]
   },
@@ -94,29 +163,6 @@
    ]
   },
   {
-   "begriff": "fc basel fc zürich",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 19 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "FCB - FCZ beim Stand von 1:0 abgebrochen",
-     "url": "https://fcb.ch/pages/news/matchbericht-fcb-fcz-platzhalter",
-     "quelle": "FC Basel"
-    },
-    {
-     "titel": "Beim Stand von 1:0 - FC Basel – FC Zürich wegen Starkregens abgebrochen",
-     "url": "https://www.srf.ch/sport/fussball/super-league/beim-stand-von-1-0-fc-basel-fc-zuerich-wegen-starkregens-abgebrochen",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "FCB-Trainer Jokanovic zeigt bei seinem Abschiedsspiel Verständnis",
-     "url": "https://www.blick.ch/sport/fussball/superleague/fcb-trainer-jokanovic-zeigt-bei-seinem-abschiedsspiel-verstaendnis/reps65f",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
    "begriff": "kev adams",
    "traffic": 200,
    "traffic_text": "200+",
@@ -128,14 +174,37 @@
      "quelle": "Closer"
     },
     {
-     "titel": "Audiences : Quel score pour le documentaire \"Premières traces\" d'Inoxtag sur M6 face à un nouveau numéro de \"Stars à domicile\" ?",
-     "url": "https://www.ozap.com/actu/audiences-quel-score-pour-le-documentaire-premieres-traces-dinoxtag-sur-m6-face-a-un-nouveau-numero-de-stars-a-domicile/658428",
-     "quelle": "Ozap"
+     "titel": "Audiences Prime : Le retour de \"Stars à domicile\" sur TF1, avec Kendji Girac, Jenifer, Amir, Soprano ou Kev Adams a-t-il fait mieux que \"Premières traces d'Inoxtag\" sur M6 avec Mike Horn",
+     "url": "https://www.jeanmarcmorandini.com/article-660411-audiences-prime-le-retour-de-stars-a-domicile-sur-tf1-avec-kendji-girac-jenifer-amir-soprano-ou-kev-adams-a-t-il-fait-mieux-que-premieres-traces-d-inoxtag-sur-m6-avec-mike-horn.html",
+     "quelle": "Jean-Marc Morandini"
     },
     {
      "titel": "Audiences TV : \"Astrid et Raphaëlle\" brille en tête des audiences",
      "url": "https://ecran-total.fr/2026/12/19/audiences-tv-astrid-et-raphaelle-brille-en-tete-des-audiences/",
      "quelle": "Ecran total"
+    }
+   ]
+  },
+  {
+   "begriff": "barca",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sat, 19 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "titel": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+     "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
+     "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549",
+     "quelle": "Tu Futbolero"
+    },
+    {
+     "titel": "Hansi Flick: 'Culers can be very proud of their team'",
+     "url": "https://www.fcbarcelona.com/en/football/first-team/news/4626338/hansi-flick-culers-can-be-very-proud-of-their-team/featured",
+     "quelle": "FC Barcelona"
     }
    ]
   },
@@ -146,6 +215,11 @@
    "seit": "Sat, 19 Dec 2026 12:20:00 -0800",
    "news": [
     {
+     "titel": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
+     "url": "https://www.espn.com/soccer/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot",
+     "quelle": "ESPN"
+    },
+    {
      "titel": "Women's Champions League: Bayern beats Barcelona to join Chelsea in sealing quarterfinal spot",
      "url": "https://www.clickorlando.com/gallery/sports/2026/12/16/womens-champions-league-bayern-beats-barcelona-to-join-chelsea-in-sealing-quarterfinal-spot/",
      "quelle": "WKMG"
@@ -154,66 +228,8 @@
      "titel": "Bayern 4-2 Barça: Tough night in Munich",
      "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich",
      "quelle": "FC Barcelona"
-    },
-    {
-     "titel": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
-     "url": "https://www.espn.com/soccer/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot",
-     "quelle": "ESPN"
     }
    ]
-  },
-  {
-   "begriff": "weather tomorrow",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sat, 19 Dec 2026 12:20:00 -0800",
-   "news": [
-    {
-     "titel": "Licensable picture: Hot Weather in Adelaide",
-     "url": "https://www.reutersconnect.com/item/hot-weather-in-adelaide/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUNWTUQ1NjI1NTQ0Ng",
-     "quelle": "Reuters Connect"
-    },
-    {
-     "titel": "Weather tomorrow, Sunday 20 December: Adelaide 35C, Brisbane showers, then 40C heat in the south-east",
-     "url": "https://www.nacionale.com/en/articles/weather-tomorrow-australia-sunday-20-december-forecast-capitals-heatwave-warnings",
-     "quelle": "Nacionale"
-    },
-    {
-     "titel": "Weather report for Kensington Gardens",
-     "url": "https://www.adelaidenow.com.au/messenger/east-hills/hyperlocal/heres-what-you-can-expect-with-todays-kensington-gardens-weather/news-story/91ed9b3d0c553c4a4ebecb08753dc1c2",
-     "quelle": "Adelaide Now"
-    }
-   ]
-  },
-  {
-   "begriff": "meteo di domani",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sat, 19 Dec 2026 12:10:00 -0800",
-   "news": [
-    {
-     "titel": "Annullato il FOSSON CROSS 2026",
-     "url": "https://www.fidal.it/content/Annullato-il-FOSSON-CROSS-2026/188175",
-     "quelle": "www.fidal.it"
-    },
-    {
-     "titel": "ALLERTA METEO, ANNULLATA LA GARA CICLOCAMPESTRE DI DOMANI A CINQUALE",
-     "url": "https://www.tuttobiciweb.it/article/2026/12/19/1797695781/ciclocross-annullamento-montignoso-allerta-meteo-ciclismo",
-     "quelle": "tuttobiciweb"
-    },
-    {
-     "titel": "Meteo MOLISE Video: previsioni aggiornate",
-     "url": "https://www.3bmeteo.com/giornale-meteo/meteo-molise-video-previsioni-aggiornate-1000136610",
-     "quelle": "3BMeteo"
-    }
-   ]
-  },
-  {
-   "begriff": "météo demain",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 19 Dec 2026 12:00:00 -0800",
-   "news": []
   }
  ],
  "tage": {
@@ -387,18 +403,18 @@
   "2026-12-20": {
    "nfl": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
-      "titel": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
-      "url": "https://www.foxnews.com/outkick-sports/seahawks-rally-critical-win-remain-playoff-position-officially-eliminate-eagles-contention",
-      "quelle": "Fox News"
+      "titel": "There’s an easy fix for the annual NFL vs. CFP Saturday showdown",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/theres-an-easy-fix-for-the-annual-nfl-vs-cfp-saturday-showdown",
+      "quelle": "NBC Sports"
      }
     ]
    },
    "classement fc barcelone – real sociedad": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "Barcelone - Real Sociedad en direct : tous les buts et temps forts",
@@ -409,29 +425,29 @@
    },
    "eagles – seahawks": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Zach Charbonnet ruled out due to a concussion",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zach-charbonnet-ruled-out-due-to-a-concussion",
-      "quelle": "NBC Sports"
+      "titel": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+      "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
+      "quelle": "CBS Sports"
      }
     ]
    },
    "avengers secret wars": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
-      "titel": "Who Dies in ‘Avengers: Doomsday’? See the List of Fallen Characters",
-      "url": "https://people.com/who-dies-in-avengers-doomsday-12393485",
-      "quelle": "People.com"
+      "titel": "AVENGERS: DOOMSDAY’s Ending May Have Just Unleashed the Fantastic Four’s Most Dangerous Member",
+      "url": "https://geektyrant.com/news/avengers-doomsdays-ending-may-have-just-unleashed-the-fantastic-fours-most-dangerous-member",
+      "quelle": "GeekTyrant"
      }
     ]
    },
    "classifica di as roma - juventus football club": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "Roma vs Juventus LIVE: Italian Serie A - watch live coverage and follow stats",
@@ -442,7 +458,7 @@
    },
    "kev adams": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "Comme Patrick Sébastien avec Chez Patoche, Kev Adams possède son propre établissement : combien coûte une soirée du réveillon du Nouvel An au Fridge Comedy Club ?",
@@ -453,12 +469,12 @@
    },
    "fcb match": {
     "traffic": 100,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
-      "titel": "Women's Champions League: Bayern beats Barcelona to join Chelsea in sealing quarterfinal spot",
-      "url": "https://www.clickorlando.com/gallery/sports/2026/12/16/womens-champions-league-bayern-beats-barcelona-to-join-chelsea-in-sealing-quarterfinal-spot/",
-      "quelle": "WKMG"
+      "titel": "Bayern rout Barça in League Phase finale; Yohannes helps Lyonnes seal top spot",
+      "url": "https://www.espn.com/soccer/story/_/id/50802814/bayern-munich-barcelona-league-phase-lyonnes-top-spot",
+      "quelle": "ESPN"
      }
     ]
    },
@@ -497,6 +513,39 @@
       "titel": "FCB - FCZ beim Stand von 1:0 abgebrochen",
       "url": "https://fcb.ch/pages/news/matchbericht-fcb-fcz-platzhalter",
       "quelle": "FC Basel"
+     }
+    ]
+   },
+   "bahnhof": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "DB InfraGO setzt barrierefreien Ausbau am Bahnhof Nersingen fort",
+      "url": "https://www.deutschebahn.com/de/presse/presse-regional/pr-muenchen-de/aktuell/presseinformationen/DB-InfraGO-setzt-barrierefreien-Ausbau-am-Bahnhof-Nersingen-fort--14119476",
+      "quelle": "DB Konzern"
+     }
+    ]
+   },
+   "ballando con le stelle": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ballando con le stelle, vince Noemi Bocchi: dopo l’infortunio, il trionfo. Seconda Aurora Ramazzotti",
+      "url": "https://www.repubblica.it/spettacoli/tv-radio/2026/12/20/news/noemi_bocchi_vinto_ballando_con_le_stelle_infortunio-425812017/",
+      "quelle": "la Repubblica"
+     }
+    ]
+   },
+   "barca": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+      "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et",
+      "quelle": "BBC"
      }
     ]
    }
