@@ -1,9 +1,17 @@
 {
- "naechstes_jahr": 2025,
+ "naechstes_jahr": 2024,
  "untergrenze": 2000,
  "offene_nachrecherche": [
-  "Staufen AG, 6. Februar 2026 (laut Stop Femizid) – keine Quelle gefunden",
-  "Faoug VD, 15. Mai 2026 (laut Stop Femizid) – keine Quelle gefunden"
+  "Staufen AG, 6. Februar 2026 (laut Stop Femizid) – keine Quelle gefunden (erneut gesucht 20.12.2026)",
+  "Faoug VD, 15. Mai 2026 (laut Stop Femizid) – keine Quelle gefunden (erneut gesucht 20.12.2026)",
+  "Gümligen (Muri bei Bern) BE, ca. 17. Januar 2025: versuchter Femizid laut contre-les-feminicides.ch – keine Polizei-/Medienquelle gefunden",
+  "2025: contre-les-feminicides.ch zählt einen Fall Nr. 26 (zwischen Mitte September und Anfang November 2025), der nicht identifiziert werden konnte",
+  "2025: Versuchte Femizide nur lückenhaft recherchiert (v. a. Februar–März und August–Dezember sowie Kantone TI, GR, GE, NE, JU, VS) – Suchbudget aufgebraucht",
+  "2025: Verfahrensstand prüfen – Bülach ZH 17.02.2025 (Gerichtsverhandlung 19.08.2026, Urteil nicht gefunden), Obermumpf AG, Emmen LU, Egerkingen/Hägendorf SO, Brittnau AG",
+  "2025: Grenzfälle Biel BE, Feldbrunnen SO, Bellinzona TI, Winterthur ZH – siehe Issue #3"
  ],
- "erledigt": [2026]
+ "erledigt": [
+  2026,
+  2025
+ ]
 }
