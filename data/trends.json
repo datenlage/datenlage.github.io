@@ -1,51 +1,207 @@
 {
- "aktualisiert": "2026-12-20T08:57:25+00:00",
+ "aktualisiert": "2026-12-20T10:50:45+00:00",
  "aktuell": [
   {
-   "begriff": "notizia",
+   "begriff": "hans leutenegger",
    "traffic": 200,
    "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "titel": "Herz-OP bei Hausi Leutenegger",
+     "url": "https://www.blick.ch/schweiz/hausi-leutenegger-herz-op/trb0jzr",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Herzkrankheit Amyloidose: Hausi Leutenegger (86) wurde notoperiert",
+     "url": "https://www.20min.ch/story/herz-probleme-hausi-leutenegger-86-musste-notfallmaessig-operiert-werden-103688574",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Hausi Leutenegger über den Tod und die Sünde: «Ich bin bereit»",
+     "url": "https://www.tagesanzeiger.ch/hausi-leutenegger-ueber-den-tod-ich-bin-bereit-399805287045",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "flugzeug",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 02:10:00 -0800",
+   "news": [
+    {
+     "titel": "Verletzter Schweizer Fischadler reist per Flugzeug nach Afrika",
+     "url": "https://www.srf.ch/news/schweiz/nachwuchs-nach-ueber-100-jahren-fischadler-verpasst-abflug-gen-sueden-und-reist-im-flugzeug-nach",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Erster Schweizer Fischadler seit 1914 reist im Flugzeug nach Afrika",
+     "url": "https://www.schweizerbauer.ch/artikel/vermischtes/allerlei/erster-schweizer-fischadler-seit-1914-reist-im-flugzeug-nach-afrika",
+     "quelle": "Der Schweizer Bauer"
+    },
+    {
+     "titel": "Erster Schweizer Fischadler seit 1914 reist im Flugzeug nach Afrika",
+     "url": "https://www.bluewin.ch/de/lifestyle/wissen/erster-schweizer-fischadler-seit-1914-reist-im-flugzeug-nach-afrika-li.3720105",
+     "quelle": "blue News"
+    }
+   ]
+  },
+  {
+   "begriff": "biathlon",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 02:10:00 -0800",
+   "news": [
+    {
+     "titel": "Biathlon | “Hearing the spectators chanting my name was incredible”: how Lucinda Anderson experienced her first World Cup mass start amidst the frenzy at Le Grand-Bornand",
+     "url": "https://www.nordicmag.info/en/biathlon-hearing-the-spectators-chanting-my-name-was-incredible-how-lucinda-anderson-experienced-her-first-world-cup-mass-start-amidst-the-frenzy-at-le-grand-bornand-1220/",
+     "quelle": "Nordic Mag"
+    },
+    {
+     "titel": "The Biathlon World Cup event in France drew a record number of spectators",
+     "url": "https://ua.news/en/sport/etap-kubka-svitu-z-biatlonu-u-frantsiyi-zibrav-rekordnu-kilkist-gliadachiv",
+     "quelle": "UA.NEWS"
+    },
+    {
+     "titel": "Biathlon | “The atmosphere was absolutely mad”: after staging a stunning comeback in the pursuit race at Le Grand-Bornand, Anne Bunemann de Besche enjoyed another memorable moment",
+     "url": "https://www.nordicmag.info/en/biathlon-the-atmosphere-was-absolutely-mad-after-staging-a-stunning-comeback-in-the-pursuit-race-at-le-grand-bornand-anne-bunemann-de-besche-enjoyed-another-memorable-moment-1213/",
+     "quelle": "Nordic Mag"
+    }
+   ]
+  },
+  {
+   "begriff": "kampfflugzeug",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "titel": "Kampfjets steigen auf: Nato-Staat schießt verdächtiges Flugobjekt ab",
+     "url": "https://www.t-online.de/nachrichten/ukraine/id_101575738/ukraine-news-aktuell-kampfjets-steigen-auf-nato-staat-schiesst-objekt-ab.html",
+     "quelle": "T-Online"
+    },
+    {
+     "titel": "Eine rumänische F-16 schießt eine Drohne über dem Schwarzen Meer ab.",
+     "url": "https://www.unionesarda.it/de/welt/eine-rumanische-f-16-schiest-eine-drohne-uber-dem-schwarzen-meer-ab-sopn3dw2",
+     "quelle": "L'Unione Sarda"
+    },
+    {
+     "titel": "Radu Oprea kündigt vier Luftalarme an, nachdem sieben Drohnen in der Nähe des rumänischen Luftraums oder im rumänischen Luftraum gesichtet wurden",
+     "url": "https://informat.ro/de/international/radu-oprea-vier-luftalarme-nachdem-sieben-drohnen-rumanien-ins-visier-genommen-hatten-152907",
+     "quelle": "Informat.ro"
+    }
+   ]
+  },
+  {
+   "begriff": "riesenslalom männer heute",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sun, 20 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "titel": "Was zeigen Odermatt und Co im Riesenslalom von Alta Badia?",
+     "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "SBB-Chef Ducrot: 15 Minuten Stehen im Zug sind zumutbar (B+)",
+     "url": "https://www.blick.ch/politik/sbb-chef-ducrot-eine-viertelstunde-stehen-im-zug-ist-zumutbar/s687xqz",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Nächstes ZSC-Drama – Davos gelingt kleiner Befreiungssschlag",
+     "url": "https://www.blick.ch/sport/eishockey/nl/national-league-heutige-resultate-und-aktuelle-tabelle/byevby2",
+     "quelle": "Blick"
+    }
+   ]
+  },
+  {
+   "begriff": "tadej pogačar",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "titel": "Smoke, mirrors, and how to be a 'good boy' – Reading the room at a perplexing UAE Team Emirates-XRG media day",
+     "url": "https://www.cyclingnews.com/pro-cycling/training-camps/smoke-mirrors-and-how-to-be-a-good-boy-reading-the-room-at-a-bewildering-uae-team-emirates-xrg-media-day/",
+     "quelle": "Cyclingnews"
+    },
+    {
+     "titel": "Del Toro will take on the Giro with Pogačar leading UAE at the Tour",
+     "url": "https://escapecollective.com/del-toro-will-take-on-the-giro-with-pogacar-leading-uae-at-the-tour/",
+     "quelle": "Escape Collective"
+    },
+    {
+     "titel": "Tadej Pogačar Has Unfinished Business in 2027",
+     "url": "https://velo.outsideonline.com/news/tadej-pogacar-2027-schedule/",
+     "quelle": "Outside Magazine"
+    }
+   ]
+  },
+  {
+   "begriff": "notizia",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "Violenza e scene di nudo, l'Iran vieta Gta 6",
-     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
-     "quelle": "ANSA"
+     "titel": "L'attrice Song Hye Kyo riceve una lieta notizia all'età di 44 anni.",
+     "url": "https://www.vietnam.vn/it/dien-vien-song-hye-kyo-don-tin-vui-o-tuoi-44",
+     "quelle": "Vietnam.vn"
     },
     {
-     "titel": "GTA 6: dirette streaming vietate su Bilibili e Douyin",
-     "url": "https://games.gg/it/news/gta-6-dirette-vietate-su-bilibili-e-douyin/",
-     "quelle": "games.gg"
+     "titel": "Grave incidente sulla A4 a Brescia, coinvolta auto con targhe svizzere, tre morti e nove feriti",
+     "url": "https://www.bluewin.ch/it/attualita/mondo/italia-grave-incidente-in-a4-coinvolta-auto-con-targhe-svizzere-li.3721074",
+     "quelle": "blue News"
     },
     {
-     "titel": "Tra blackout e sanzioni, GTA VI diventa un lusso per i giocatori iraniani",
-     "url": "https://www.lavocedivenezia.it/tra-blackout-e-sanzioni-gta-vi-diventa-un-lusso-per-i-giocatori-iraniani/",
-     "quelle": "La Voce di Venezia"
+     "titel": "Tre morti e 11 feriti di cui uno gravissimo e un bambino: maxi incidente in A4 tra un pulmino e 5 auto",
+     "url": "https://www.fanpage.it/milano/tre-morti-e-nove-feriti-di-cui-uno-gravissimo-maxi-incidente-in-a4-tra-un-camion-e-5-auto-tragedia-nella-notte/",
+     "quelle": "Fanpage"
     }
    ]
   },
   {
    "begriff": "vorname",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Sun, 20 Dec 2026 00:30:00 -0800",
    "news": [
-    {
-     "titel": "Wie alt sind die Leute mit deinem Vornamen? Mach den Check!",
-     "url": "https://www.20min.ch/story/vornamen-check-schweiz-wie-alt-sind-menschen-mit-deinem-vornamen-103687571",
-     "quelle": "20 Minuten"
-    },
     {
      "titel": "Seltene Jungennamen mit F: Diese 5 klingen süß und funktionieren auch später im Berufsleben gut",
      "url": "https://www.familie.de/schwangerschaft/seltene-jungennamen-mit-f-diese-5-klingen-suess-und-funktionieren-auch-spaeter-im-berufsleben-gut--01M86P552KYK8W26G5XD3TWTSV",
      "quelle": "familie.de"
+    },
+    {
+     "titel": "Ella und Noah - beliebteste Vornamen 2026 in Hoyerswerda",
+     "url": "https://www.radiolausitz.de/beitrag/ella-und-noah-beliebteste-vornamen-2026-in-hoyerswerda-896919/",
+     "quelle": "Radio Lausitz"
+    }
+   ]
+  },
+  {
+   "begriff": "alta badia",
+   "traffic": 5000,
+   "traffic_text": "5000+",
+   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
+     "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "QHL: Die Highlights der Partie St. Otmar – BSV Bern (23:26)",
+     "url": "https://www.blick.ch/sport/handball/qhl-die-highlights-der-partie-st-otmar-bsv-bern-2326/f8w8gv9",
+     "quelle": "Blick"
     }
    ]
   },
   {
    "begriff": "hameçonnage",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
    "news": [
     {
@@ -62,167 +218,6 @@
      "titel": "Face à la recrudescence des tentatives d’hameçonnage : précaution et vigilance doivent primer",
      "url": "https://letemps.news/2026/12/19/face-a-la-recrudescence-des-tentatives-dhameconnage-precaution-et-vigilance-doivent-primer/",
      "quelle": "Le Temps News"
-    }
-   ]
-  },
-  {
-   "begriff": "beobachter",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "titel": "Von Geldsegen bis Geldfallen: Jetzt quizzen!",
-     "url": "https://www.beobachter.ch/ratsel/von-geldsegen-bis-geldfallen-raten-sie-sich-durch-die-nachrichten-993370",
-     "quelle": "Beobachter"
-    },
-    {
-     "titel": "Abo-Abzocke: Letterdata rechnete nicht mit diesem Walliser",
-     "url": "https://www.beobachter.ch/gesellschaft/ich-wollte-letterdata-klarmachen-das-geht-nicht-988314",
-     "quelle": "Beobachter"
-    },
-    {
-     "titel": "QR-Codes und SMS – wie Betrüger dich abzocken",
-     "url": "https://www.beobachter.ch/geld/mit-diesen-7-tipps-schutzen-sie-ihr-twint-konto-992935",
-     "quelle": "Beobachter"
-    }
-   ]
-  },
-  {
-   "begriff": "skirennen heute",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 00:10:00 -0800",
-   "news": [
-    {
-     "titel": "Ski Alpin, Alta Badia: Die Startliste für den Riesenslalom.",
-     "url": "https://sport.ch/skialpin/1683923/odermatt-startet-mit-der-nummer-3-und-guten-erinnerungen",
-     "quelle": "sport.ch"
-    },
-    {
-     "titel": "Meillard bei Alta-Badia-Premiere auf Mission Wiedergutmachung",
-     "url": "https://www.blick.ch/sport/ski/meillard-bei-alta-badia-novum-auf-mission-wiedergutmachung/el9y9g1",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Riesenslalom Alta Badia: Kann Odermatt in Alta Badia die Dominanz von Pinheiro Braathen brechen?",
-     "url": "https://www.tagesanzeiger.ch/riesenslalom-alta-badia-odermatt-gegen-pinheiro-braathen-337892645314",
-     "quelle": "Tages-Anzeiger"
-    }
-   ]
-  },
-  {
-   "begriff": "luka gaugein disparition",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 00:00:00 -0800",
-   "news": [
-    {
-     "titel": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne",
-     "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
-     "quelle": "franceinfo"
-    },
-    {
-     "titel": "Disparition de Luka Gaugein : les parents critiquent les autorités allemandes",
-     "url": "https://www.20min.ch/fr/story/disparition-de-luka-ses-amis-ne-sont-pas-venus-le-chercher-je-ne-comprends-pas-103687629",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Disparition de Luka Gaugein à Kehl : plus de 750 personnes mobilisées pour retrouver l’étudiant alsacien",
-     "url": "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219",
-     "quelle": "Le Figaro"
-    }
-   ]
-  },
-  {
-   "begriff": "serbien",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 19 Dec 2026 23:50:00 -0800",
-   "news": [
-    {
-     "titel": "Medienbericht: US-Geheimdienste verdächtigen wohl Russland nach Explosionen in Serbien",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html",
-     "quelle": "tagesschau.de"
-    },
-    {
-     "titel": "US-Bericht: Moskau nach Explosion in Serbien verdächtigt",
-     "url": "https://www.swissinfo.ch/ger/us-bericht%3A-moskau-nach-explosion-in-serbien-verd%C3%A4chtigt/92573694",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
-     "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
-     "quelle": "NZZ"
-    }
-   ]
-  },
-  {
-   "begriff": "dominik paris",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sat, 19 Dec 2026 23:30:00 -0800",
-   "news": [
-    {
-     "titel": "Paris Becomes Oldest Downhill Winner – Odermatt Finishes Second, von Allmen Misses the Podium",
-     "url": "https://www.bluewin.ch/en/sport/ski/paris-becomes-oldest-downhill-winner-odermatt-finishes-second-von-allmen-misses-the-podium-li.3715204",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "'It means more than anything’: record-breaker Paris pips Odermatt in Val Gardena",
-     "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/paris-pips-odermatt-in-thrilling-val-gardena-downhill",
-     "quelle": "International Ski and Snowboard Federation (FIS)"
-    },
-    {
-     "titel": "Licensable picture: Audi FIS Ski World Cup Val Gardena SÃ¼Dtirol 2026/2027 - Downhill - Men",
-     "url": "https://www.reutersconnect.com/item/audi-fis-ski-world-cup-val-gardena-sadtirol-20262027-downhill-men/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOEVTQUU",
-     "quelle": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "begriff": "scl tigers",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 19 Dec 2026 23:30:00 -0800",
-   "news": [
-    {
-     "titel": "National League am Samstag - Zug stoppt die Tigers – ZSC gibt 5:2-Vorsprung preis",
-     "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-samstag-zug-stoppt-die-tigers-zsc-gibt-5-2-vorsprung-preis",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "EVZ-Star Diaz im 1000er-Klub – Ambri-Wahnsinn im HCD-Look",
-     "url": "https://www.blick.ch/sport/eishockey/nl/liga-inside-evz-diaz-im-1000er-klub-ambri-im-hcd-look/pnc527v",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "1000 NL-Spiele für Raphael Diaz!",
-     "url": "https://www.evz.ch/news/teams/men/2026/12/1000-nl-spiele-fuer-raphael-diaz/",
-     "quelle": "EVZ"
-    }
-   ]
-  },
-  {
-   "begriff": "radio télévision suisse",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 19 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "titel": "Veilleuse dans la nuit: \"La Ligne de cœur\" réchauffe les solitudes",
-     "url": "https://www.rts.ch/info/societe/2026/article/la-ligne-de-c-ur-rechauffer-les-solitudes-de-la-nuit-29442637.html",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "Sur le fil",
-     "url": "https://www.rts.ch/play/tv/documentaires/video/sur-le-fil?urn=urn:rts:video:e90da41e-6095-39af-ab63-5d86a5f67f87",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "\"Most favoured nation policy\"",
-     "url": "https://www.rts.ch/info/economie/2026/article/la-most-favoured-nation-policy-des-usa-secoue-la-pharma-suisse-29450407.html",
-     "quelle": "rts.ch"
     }
    ]
   }
@@ -655,30 +650,30 @@
     ]
    },
    "notizia": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 1000,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Violenza e scene di nudo, l'Iran vieta Gta 6",
-      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/violenza-e-scene-di-nudo-liran-vieta-gta-6_48196486-901a-40c6-b569-e73d52a03475.html",
-      "quelle": "ANSA"
+      "titel": "L'attrice Song Hye Kyo riceve una lieta notizia all'età di 44 anni.",
+      "url": "https://www.vietnam.vn/it/dien-vien-song-hye-kyo-don-tin-vui-o-tuoi-44",
+      "quelle": "Vietnam.vn"
      }
     ]
    },
    "vorname": {
-    "traffic": 100,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Wie alt sind die Leute mit deinem Vornamen? Mach den Check!",
-      "url": "https://www.20min.ch/story/vornamen-check-schweiz-wie-alt-sind-menschen-mit-deinem-vornamen-103687571",
-      "quelle": "20 Minuten"
+      "titel": "Seltene Jungennamen mit F: Diese 5 klingen süß und funktionieren auch später im Berufsleben gut",
+      "url": "https://www.familie.de/schwangerschaft/seltene-jungennamen-mit-f-diese-5-klingen-suess-und-funktionieren-auch-spaeter-im-berufsleben-gut--01M86P552KYK8W26G5XD3TWTSV",
+      "quelle": "familie.de"
      }
     ]
    },
    "hameçonnage": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 1000,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Que faire face à un appel que vous pourriez juger suspect ? Le conseil de cet expert en cybersécurité tient en un mot",
@@ -761,6 +756,83 @@
       "titel": "Veilleuse dans la nuit: \"La Ligne de cœur\" réchauffe les solitudes",
       "url": "https://www.rts.ch/info/societe/2026/article/la-ligne-de-c-ur-rechauffer-les-solitudes-de-la-nuit-29442637.html",
       "quelle": "rts.ch"
+     }
+    ]
+   },
+   "hans leutenegger": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Herz-OP bei Hausi Leutenegger",
+      "url": "https://www.blick.ch/schweiz/hausi-leutenegger-herz-op/trb0jzr",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "flugzeug": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Verletzter Schweizer Fischadler reist per Flugzeug nach Afrika",
+      "url": "https://www.srf.ch/news/schweiz/nachwuchs-nach-ueber-100-jahren-fischadler-verpasst-abflug-gen-sueden-und-reist-im-flugzeug-nach",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "biathlon": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Biathlon | “Hearing the spectators chanting my name was incredible”: how Lucinda Anderson experienced her first World Cup mass start amidst the frenzy at Le Grand-Bornand",
+      "url": "https://www.nordicmag.info/en/biathlon-hearing-the-spectators-chanting-my-name-was-incredible-how-lucinda-anderson-experienced-her-first-world-cup-mass-start-amidst-the-frenzy-at-le-grand-bornand-1220/",
+      "quelle": "Nordic Mag"
+     }
+    ]
+   },
+   "kampfflugzeug": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Kampfjets steigen auf: Nato-Staat schießt verdächtiges Flugobjekt ab",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101575738/ukraine-news-aktuell-kampfjets-steigen-auf-nato-staat-schiesst-objekt-ab.html",
+      "quelle": "T-Online"
+     }
+    ]
+   },
+   "riesenslalom männer heute": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Was zeigen Odermatt und Co im Riesenslalom von Alta Badia?",
+      "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "tadej pogačar": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Smoke, mirrors, and how to be a 'good boy' – Reading the room at a perplexing UAE Team Emirates-XRG media day",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/smoke-mirrors-and-how-to-be-a-good-boy-reading-the-room-at-a-bewildering-uae-team-emirates-xrg-media-day/",
+      "quelle": "Cyclingnews"
+     }
+    ]
+   },
+   "alta badia": {
+    "traffic": 5000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ski-Crack verhindert Abflug in Fangnetze mirakulös",
+      "url": "https://www.blick.ch/sport/ski/stefan-babinsky-verhindert-sturz-auf-der-saslong-in-groeden-knapp/v50h961",
+      "quelle": "Blick"
      }
     ]
    }
