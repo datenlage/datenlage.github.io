@@ -1,26 +1,164 @@
 {
- "aktualisiert": "2026-12-20T21:11:04+00:00",
+ "aktualisiert": "2026-12-20T22:59:30+00:00",
  "aktuell": [
   {
-   "begriff": "beau greaves",
+   "begriff": "avengers secret wars",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "titel": "Avengers: Secret Wars: 5 Battleworld Regions Confirmed For The Movie — And What To Expect From Them",
+     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-a231602",
+     "quelle": "ComicBookMovie.com"
+    },
+    {
+     "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
+     "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
+     "quelle": "ComicBook.com"
+    },
+    {
+     "titel": "God Emperor Doom’s Battleworld In Avengers: Doomsday: Who Is Helios’ Nomad?",
+     "url": "https://fugitives.com/god-emperor-doom-battleworld-in-avengers-doomsday-2026/",
+     "quelle": "Film Fugitives"
+    }
+   ]
+  },
+  {
+   "begriff": "dune 3",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "titel": "'Dunesday' helps smash US box office record with $465m weekend",
+     "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
+     "quelle": "NBC News"
+    },
+    {
+     "titel": "'Dunesday' movie battle sets Hollywood record",
+     "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
+     "quelle": "Reuters"
+    }
+   ]
+  },
+  {
+   "begriff": "kronen zeitung",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau.de"
+    },
+    {
+     "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
+     "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
+     "quelle": "NZZ"
+    },
+    {
+     "titel": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau",
+     "url": "https://orf.at/stories/3451540/",
+     "quelle": "ORF"
+    }
+   ]
+  },
+  {
+   "begriff": "classement deportivo – real madrid",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
+     "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-real-madrid_mtc21891494/live-commentary.shtml",
+     "quelle": "Eurosport"
+    },
+    {
+     "titel": "Eblouissant, Kylian Mbappé se fait plaisir avant Noël",
+     "url": "https://www.bluewin.ch/fr/sport/football/la-liga/eblouissant-kylian-mbappe-se-fait-plaisir-avant-noel-li.3721590",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Liga : le Real Madrid s’impose à La Corogne grâce à Kylian Mbappé, qui s’offre un doublé pour son anniversaire",
+     "url": "https://www.footmercato.net/a2137813334789675711-liga-le-real-madrid-simpose-a-la-corogne-grace-a-kylian-mbappe-qui-soffre-un-double-pour-son-anniversaire",
+     "quelle": "Foot Mercato"
+    }
+   ]
+  },
+  {
+   "begriff": "kylian mbappé",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 12:50:00 -0800",
+   "seit": "Sun, 20 Dec 2026 13:50:00 -0800",
    "news": [
+    {
+     "titel": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+     "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "Hidalgo: \"No te puedes dedicar todo el partido solo a defender ante el Real Madrid\"",
+     "url": "https://onefootball.com/en/video/hidalgo-no-te-puedes-dedicar-todo-el-partido-solo-a-defender-ante-el-real-madrid-43991436",
+     "quelle": "OneFootball"
+    },
+    {
+     "titel": "Real Madrid Training Session And Press Conference",
+     "url": "https://www.reutersconnect.com/item/real-madrid-training-session-and-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOVVIUjU",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "luke littler",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 13:20:00 -0800",
+   "news": [
+    {
+     "titel": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
+     "quelle": "The Guardian"
+    },
     {
      "titel": "World Darts Championship: Luke Littler to face funeral home worker Adam Sevada in second round",
      "url": "https://www.bbc.com/sport/darts/articles/c6e9k9ynypgpo",
      "quelle": "BBC"
     },
     {
-     "titel": "Beau Greaves Risks Women's Series Ban After Ranking Rise",
-     "url": "https://beritajejaring.co.id/en/beau-greaves-womens-series-ban",
-     "quelle": "BeritaJejaring.co.id"
+     "titel": "Beau Greaves equals Fallon Sherrock run with stunning comeback win at Ally Pally",
+     "url": "https://www.essexcountynews.co.uk/sport/national/26833848.beau-greaves-equals-fallon-sherrock-run-stunning-comeback-win-ally-pally/",
+     "quelle": "www.essexcountynews.co.uk"
+    }
+   ]
+  },
+  {
+   "begriff": "dr nice",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
+     "url": "https://www.prisma.de/news/tv/Dr-Nice-Das-Weihnachtswunder-Kritik-zum-Special-mit-Patrick-Kalupa-im-ZDF,58606474",
+     "quelle": "Prisma"
     },
     {
-     "titel": "World Darts Championship: 'Rockstar' suffers Ally Pally whitewash",
-     "url": "https://www.flashscore.com/news/pdc-world-darts-championship-day-ten-live-updates-december-20/S6dEXbvC/",
-     "quelle": "Flashscore.com"
+     "titel": "„Dr. Nice“-Star Maximilian Grill: „Wir sind keine klassische Mutter-Kind-Familie“",
+     "url": "https://www.bunte.de/stars/star-news/dr-nice-star-maximilian-grill-wir-sind-keine-klassische-mutter-kind-familie_74430257-4d66-45b9-8a8e-2aa2a7c2859a.html",
+     "quelle": "BUNTE.de"
+    },
+    {
+     "titel": "Wo wurde „Dr. Nice – Das Weihnachtswunder“ gedreht? In Berlin und Flensburg, mit Kunstschnee im März",
+     "url": "https://www.nacionale.com/de/articles/dr-nice-das-weihnachtswunder-drehort-wo-wurde-gedreht-kunstschnee-hallervorden",
+     "quelle": "Nacionale"
     }
    ]
   },
@@ -31,19 +169,19 @@
    "seit": "Sun, 20 Dec 2026 12:20:00 -0800",
    "news": [
     {
-     "titel": "Atalanta vs Napoli: Italian Serie A stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cmzx9lg141qyt",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Napoli leave out Rrahmani, De Bruyne and Lucca amid transfer reports",
-     "url": "https://football-italia.net/napoli-leave-out-rrahmani-de-bruyne-and-lucca/",
+     "titel": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+     "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
      "quelle": "Football Italia"
     },
     {
-     "titel": "Atalanta-Napoli: Sarri and Allegri name their starting XIs",
-     "url": "https://www.tufutbolero.com/en/news/atalanta-napoli-sarri-and-allegri-name-their-starting-xis-9ba1bd",
-     "quelle": "Tu Futbolero"
+     "titel": "Nicola Zalewski leads Serie A assists chart with eight",
+     "url": "https://karlobag.eu/en/sports/nicola-zalewski-at-the-top-of-the-serie-a-assists-chart-after-his-decisive-pass-bn2r5/",
+     "quelle": "KarloBag.eu"
+    },
+    {
+     "titel": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
+     "url": "https://www.goal.com/en-us/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226",
+     "quelle": "Goal.com"
     }
    ]
   },
@@ -59,14 +197,14 @@
      "quelle": "BFM"
     },
     {
-     "titel": "Battue organisée, information judiciaire ouverte… Où en sont les recherches pour retrouver Luka Gaugein, jeune Alsacien disparu après une sortie en boîte de nuit en Allemagne",
-     "url": "https://www.franceinfo.fr/faits-divers/battue-organisee-information-judiciaire-ouverte-ou-en-sont-les-recherches-pour-retrouver-luka-gaugein-jeune-alsacien-disparu-apres-une-sortie-en-boite-de-nuit-en-allemagne_8336541.html",
-     "quelle": "franceinfo"
-    },
-    {
      "titel": "Disparition de Luka Gaugein : les parents critiquent les autorités allemandes",
      "url": "https://www.20min.ch/fr/story/disparition-de-luka-ses-amis-ne-sont-pas-venus-le-chercher-je-ne-comprends-pas-103687629",
      "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Disparition de Luka Gaugein à Kehl : plus de 750 personnes mobilisées pour retrouver l’étudiant alsacien",
+     "url": "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219",
+     "quelle": "Le Figaro"
     }
    ]
   },
@@ -90,144 +228,6 @@
      "titel": "Screen Awards 2026 Nominations Revealed: The Best Movies, TV Shows & Anime of The Year",
      "url": "https://www.yahoo.com/entertainment/movies/articles/screen-awards-2026-nominations-revealed-180643668.html",
      "quelle": "Yahoo"
-    }
-   ]
-  },
-  {
-   "begriff": "atalanta – neapel",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "Atalanta-Napoli: Sarri und Allegri stellen ihre Startelf auf",
-     "url": "https://www.tufutbolero.com/de/nachrichten/atalanta-napoli-sarri-und-allegri-stellen-ihre-startelf-auf-9ba1bd",
-     "quelle": "Tu Futbolero"
-    },
-    {
-     "titel": "Atalanta Bergamo vs. Neapel Tipp, KI Prognose & Quoten 20.12.2026 – Serie A",
-     "url": "https://www.wettbasis.com/sportwetten-tipps/atalanta-bergamo-vs-neapel-tipp-ki-prognose-quoten-20-12-2026",
-     "quelle": "Wettbasis"
-    },
-    {
-     "titel": "Hier wird Napoli (neu) aufgebaut! De Laurentiis macht Druck, der Klubchef „lädt“ die Mannschaft ins Trainingslager ein",
-     "url": "https://www.gazzetta.it/de/fussball/mannschaften/napoli/news/19-12-2026/napoli-de-laurentiis-bringt-allegri-und-das-team-ins-trainingslager-im-britannique.shtml",
-     "quelle": "La Gazzetta dello Sport"
-    }
-   ]
-  },
-  {
-   "begriff": "dune",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "'Dunesday' helps smash US box office record with $465m weekend",
-     "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-     "quelle": "CNBC"
-    },
-    {
-     "titel": "'Dunesday' movie battle sets Hollywood record",
-     "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
-     "quelle": "Reuters"
-    }
-   ]
-  },
-  {
-   "begriff": "mission impossible",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "“FACE LAST SEEN” by Jeffery Deaver and Isabella Maldonado: When Fiction Precedes Reality",
-     "url": "https://natlawreview.com/press-releases/face-last-seen-jeffery-deaver-and-isabella-maldonado-when-fiction-precedes",
-     "quelle": "The National Law Review"
-    },
-    {
-     "titel": "‘The Bone Collector’ Author Returns With a New ‘Mission: Impossible’-Style Thriller",
-     "url": "https://collider.com/jeffery-deaver-face-last-seen-mission-impossible-thriller/",
-     "quelle": "Collider"
-    },
-    {
-     "titel": "Anime Was Worth $5 Billion to Netflix in 2025, Matching More Than a Third of Its Revenue Growth",
-     "url": "https://variety.com/2026/tv/news/anime-5-billion-netflix-2025-parrot-analytics-1236978663/",
-     "quelle": "Variety"
-    }
-   ]
-  },
-  {
-   "begriff": "tatort murot",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "«Murot und das Gespenst» – Der neue Fall aus Wiesbaden",
-     "url": "https://www.srf.ch/play/tv/tatort-mit-audiodeskription/video/murot-und-das-gespenst---der-neue-fall-aus-wiesbaden?urn=urn:srf:video:08142d2f-133b-4dfe-8c4d-e13733517d0d",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Tatort - Trailer: Tatort – Murot und das Gespenst - hier anschauen",
-     "url": "https://www.ardmediathek.de/video/tatort/trailer-tatort-murot-und-das-gespenst/ard/Y3JpZDovL2FyZC5kZS92aWRlby0xODQ2OA",
-     "quelle": "ARD Mediathek"
-    },
-    {
-     "titel": "Ein Gespenst im «Tatort»: Murot trifft auf eine sprechende Tote",
-     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/im-neuen-tatort-wird-murot-eine-vorlaute-tote-nicht-mehr-los-ld.10092130",
-     "quelle": "NZZ"
-    }
-   ]
-  },
-  {
-   "begriff": "dune 2",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "Review: With Dune Part III , we have a sci-fi trilogy for the ages",
-     "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
-     "quelle": "Ars Technica"
-    },
-    {
-     "titel": "’Dune: Part Three’ Opens to Massive Box Office Total",
-     "url": "https://collider.com/dune-part-3-box-office-opening-weekend-180-million/",
-     "quelle": "Collider"
-    },
-    {
-     "titel": "Chani wouldn't do this",
-     "url": "https://mashable.com/entertainment/dune-part-three-chani",
-     "quelle": "Mashable"
-    }
-   ]
-  },
-  {
-   "begriff": "atalanta - napoli",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 11:30:00 -0800",
-   "news": [
-    {
-     "titel": "LIVE Atalanta-Napoli 1-2: palo pieno di McTominay, poi Sportiello evita un autogol di Scalvini",
-     "url": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/20-12-2026/atalanta-napoli-live-risultato-e-gol-in-diretta-serie-a.shtml",
-     "quelle": "La Gazzetta dello Sport"
-    },
-    {
-     "titel": "Atalanta-Napoli, formazioni ufficiali: De Bruyne in panchina",
-     "url": "https://www.365scores.com/it/news/serie-a/atalanta-napoli-formazioni-ufficiali-de-bruyne-in-panchina/",
-     "quelle": "365Scores"
-    },
-    {
-     "titel": "Atalanta-Napoli, perché solo Sportiello indossa la tradizionale maglia nerazzurra?",
-     "url": "https://www.dazn.com/it-IT/news/calcio/atalanta-napoli-perche-solo-sportiello-indossa-la-tradizionale-maglia-nerazzurra/hnylqdoacawh15ff9719csat0",
-     "quelle": "DAZN"
     }
    ]
   }
@@ -436,12 +436,12 @@
    },
    "avengers secret wars": {
     "traffic": 200,
-    "gesehen": 3,
+    "gesehen": 4,
     "news": [
      {
-      "titel": "AVENGERS: DOOMSDAY’s Ending May Have Just Unleashed the Fantastic Four’s Most Dangerous Member",
-      "url": "https://geektyrant.com/news/avengers-doomsdays-ending-may-have-just-unleashed-the-fantastic-fours-most-dangerous-member",
-      "quelle": "GeekTyrant"
+      "titel": "Avengers: Secret Wars: 5 Battleworld Regions Confirmed For The Movie — And What To Expect From Them",
+      "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-a231602",
+      "quelle": "ComicBookMovie.com"
      }
     ]
    },
@@ -1287,18 +1287,18 @@
    },
    "atalanta – naples": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Atalanta vs Napoli: Italian Serie A stats & head-to-head",
-      "url": "https://www.bbc.com/sport/football/live/cmzx9lg141qyt",
-      "quelle": "BBC"
+      "titel": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+      "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
+      "quelle": "Football Italia"
      }
     ]
    },
    "disparition luka": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Disparition de Luka: près de 800 bénévoles présents à la battue samedi, de nouveaux témoignages transmis aux autorités",
@@ -1309,7 +1309,7 @@
    },
    "steven spielberg": {
     "traffic": 100,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "The Pitt Faces 4 Major Rivals For Best TV Show of 2026",
@@ -1381,6 +1381,72 @@
       "titel": "LIVE Atalanta-Napoli 1-2: palo pieno di McTominay, poi Sportiello evita un autogol di Scalvini",
       "url": "https://www.gazzetta.it/Calcio/Serie-A/Atalanta/20-12-2026/atalanta-napoli-live-risultato-e-gol-in-diretta-serie-a.shtml",
       "quelle": "La Gazzetta dello Sport"
+     }
+    ]
+   },
+   "dune 3": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "'Dunesday' helps smash US box office record with $465m weekend",
+      "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "kronen zeitung": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+      "quelle": "tagesschau.de"
+     }
+    ]
+   },
+   "classement deportivo – real madrid": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
+      "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-real-madrid_mtc21891494/live-commentary.shtml",
+      "quelle": "Eurosport"
+     }
+    ]
+   },
+   "kylian mbappé": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+      "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "luke littler": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
+      "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
+      "quelle": "The Guardian"
+     }
+    ]
+   },
+   "dr nice": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
+      "url": "https://www.prisma.de/news/tv/Dr-Nice-Das-Weihnachtswunder-Kritik-zum-Special-mit-Patrick-Kalupa-im-ZDF,58606474",
+      "quelle": "Prisma"
      }
     ]
    }
