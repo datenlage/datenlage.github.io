@@ -1,233 +1,212 @@
 {
- "aktualisiert": "2026-12-20T13:11:58+00:00",
+ "aktualisiert": "2026-12-20T15:00:18+00:00",
  "aktuell": [
   {
-   "begriff": "edelweiss streicht flüge",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 04:40:00 -0800",
+   "begriff": "fc thun – fc sion",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
    "news": [
     {
-     "titel": "Edelweiss streicht Flüge im Sommer 2027: Rund 1'100 Passagiere betroffen",
-     "url": "https://www.20min.ch/story/reisebueros-veraergert-edelweiss-streicht-sommerfluege-rund-1100-reisende-betroffen-103688111",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Darum zoffen sich jetzt Reisebüros mit der Edelweiss",
-     "url": "https://www.blick.ch/wirtschaft/edelweiss-flugplan-reisebueros-aergern-sich-ueber-streichungen/e08et96",
+     "titel": "Meillard bejubelt nach Regenschlacht nächsten Podestplatz",
+     "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
      "quelle": "Blick"
     },
     {
-     "titel": "Edelweiss fliegt neu nach Karpathos und stockt Ferienflüge auf",
-     "url": "https://www.aerotelegraph.com/ticker/edelweiss-fliegt-neu-nach-karpathos-und-stockt-ferienfluege-auf/kqe0ngj",
-     "quelle": "aeroTELEGRAPH"
+     "titel": "Fussball: Oben-ohne-Aktivistinnen crashen den «Doppelpass»",
+     "url": "https://www.blick.ch/sport/fussball/fussball-oben-ohne-aktivistinnen-crashen-den-doppelpass/dz3w0ng",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Super League: FC Thun - FC Sion",
+     "url": "https://www.blick.ch/sport/fussball/superleague/super-league-fc-thun-fc-sion/bnmjy6b",
+     "quelle": "Blick"
     }
    ]
   },
   {
-   "begriff": "simone reiländer",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 04:30:00 -0800",
+   "begriff": "thoune – sion",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "torino - cagliari",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 06:50:00 -0800",
    "news": [
     {
-     "titel": "Lugner-Witwe räumt Villa – und kassiert Millionen",
-     "url": "https://www.blick.ch/people-tv/international/simone-lugner-millionensegen-fuer-witwe-von-richard-lugner-91/66sqht5",
-     "quelle": "Blick"
+     "titel": "LIVE Torino-Cagliari 1-0 Serie A 2026/2027: Il Torino regge, Cagliari in difficoltà",
+     "url": "https://www.virgilio.it/sport/dirette/live/serie-a/20-12-2026/torino-cagliari/2638280/",
+     "quelle": "Virgilio"
     },
     {
-     "titel": "Simone Lugner muss Villa verlassen – Witwe kassiert Millionen nach 72 Tagen Ehe",
-     "url": "https://www.bild.de/unterhaltung/stars-und-leute/simone-lugner-muss-villa-verlassen-abfindung-bleibt-geheim-6b250e7bc696b5361dcb3bb7",
+     "titel": "Torino-Cagliari, le formazioni ufficiali",
+     "url": "https://www.unionesarda.it/sport/calcio/torino-cagliari-le-formazioni-ufficiali-gioca-nzola-in-difesa-ce-mina-sbg0ian9",
+     "quelle": "L'Unione Sarda"
+    },
+    {
+     "titel": "FORMAZIONI UFFICIALI - La scelta su Perri, Yeboah, Mina, Simeone, Thiam, Vlasic, Nzola, Cacciamani e Casadei",
+     "url": "https://www.sosfanta.com/news/formazioni-ufficiali-perri-yeboah-mina-simeone-thiam-vlasic-nzola-cacciamani-e-casadei-torino-cagliari-venezia-monza/",
+     "quelle": "SOS Fanta"
+    }
+   ]
+  },
+  {
+   "begriff": "lausanne hockey club",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 06:40:00 -0800",
+   "news": [
+    {
+     "titel": "Former Red Wings Player Staying in Switzerland",
+     "url": "https://sports.yahoo.com/nhl/articles/former-red-wings-player-staying-120000856.html",
+     "quelle": "Yahoo Sports"
+    },
+    {
+     "titel": "Czarnik Extends Contract with Lausanne",
+     "url": "https://www.bluewin.ch/en/sport/czarnik-extends-contract-with-lausanne-li.3718116",
+     "quelle": "blue News"
+    }
+   ]
+  },
+  {
+   "begriff": "mutter",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
+   "news": [
+    {
+     "titel": "Brasilien: Mädchen (3) lebt drei Tage neben seiner toten Mutter",
+     "url": "https://www.bild.de/news/ausland/brasilien-maedchen-3-lebt-drei-tage-neben-seiner-toten-mutter-6b265e4a7609bcda37716a5b",
      "quelle": "BILD"
     },
     {
-     "titel": "Nach nur 72 Tagen Ehe: Richard-Lugner-Witwe Simone erbt Millionen",
-     "url": "https://www.20min.ch/story/wien-nach-nur-72-tagen-ehe-richard-lugner-witwe-simone-erbt-millionen-103688196",
+     "titel": "Bauru: Mädchen (3) sitzt tagelang neben toter Mutter",
+     "url": "https://www.20min.ch/story/bauru-brasilien-maedchen-3-sitzt-tagelang-neben-leiche-seiner-mutter-103688413",
      "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Brasilien: Kind (3) versucht tagelang, tote Mutter (†39) zu wecken",
+     "url": "https://www.nau.ch/news/ausland/brasilien-kind-3-versucht-tagelang-tote-mutter-39-zu-wecken-67217816",
+     "quelle": "Nau.ch"
     }
    ]
   },
   {
-   "begriff": "lukas feurstein",
+   "begriff": "freiburg – vfb stuttgart",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 04:30:00 -0800",
+   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
    "news": [
     {
-     "titel": "Nach Sturz: Sorgen um ÖSV-Läufer Lukas Feurstein",
-     "url": "https://www.laola1.at/de/red/wintersport/ski-alpin/news/nach-sturz--sorgen-um-oesv-laeufer-lukas-feurstein/",
-     "quelle": "LAOLA1"
+     "titel": "Bundesliga - SC Freiburg vs. VfB Stuttgart heute live im Ticker: Breisgauer haben Schwaben zu Gast - Liveticker",
+     "url": "https://www.eurosport.de/fussball/bundesliga/2026-2027/sc-freiburg-vfb-stuttgart_mtc21893418/live-commentary.shtml",
+     "quelle": "Eurosport"
     },
     {
-     "titel": "Lukas Feurstein stürzt in Alta Badia: Sorge um Hüfte",
-     "url": "https://www.vol.at/sorge-um-lukas-feurstein-nach-sturz-im-riesentorlauf-von-alta-badia/11685779",
-     "quelle": "VOL.AT"
+     "titel": "Verkehrte Rollen im Südwest-Derby – Freiburg empfängt Stuttgart als Favorit",
+     "url": "https://www.bluewin.ch/de/sport/fussball/bundesliga/verkehrte-rollen-im-suedwest-derby-freiburg-empfaengt-stuttgart-als-favorit-li.3721148",
+     "quelle": "blue News"
     },
     {
-     "titel": "Erstes Schneeregen-Opfer – ÖSV-Ass verletzt: \"Man hat ihn schreien gehört!\"",
-     "url": "https://www.heute.at/s/oesv-ass-verletzt-man-hat-ihn-schreien-gehoert-120299358",
-     "quelle": "Heute"
+     "titel": "Aktuelle Anreiseinfos zum Stuttgart-Spiel",
+     "url": "https://www.scfreiburg.com/aktuell/nachrichten/verein/2026/27/aktuelle-anreiseinfos-stuttgart/",
+     "quelle": "SC Freiburg"
     }
    ]
   },
   {
-   "begriff": "stéphane charlin",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 04:10:00 -0800",
-   "news": [
-    {
-     "titel": "National League : Genève-Servette bat le leader Zurich 3-1",
-     "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-geneve-servette-bat-le-leader-zurich-3-1-29450427.html",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "ZSC LIONS – Claude Julien: «Nous avons un petit coussin qui nous aide à ne pas paniquer»",
-     "url": "https://planetehockey.com/zsc-lions-claude-julien-nous-avons-un-petit-coussin-qui-nous-aide-a-ne-pas-paniquer/",
-     "quelle": "Planète Hockey"
-    },
-    {
-     "titel": "L’avant-match : GSHC vs ZSC",
-     "url": "https://www.gshc.ch/actualites/detail/article/lavant-match-gshc-vs-zsc-3",
-     "quelle": "Genève-Servette Hockey"
-    }
-   ]
-  },
-  {
-   "begriff": "betrug",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 03:50:00 -0800",
-   "news": [
-    {
-     "titel": "Bernerin gibt sich als Sozialarbeiterin aus und betrügt ihren Vater",
-     "url": "https://www.bernerzeitung.ch/betrug-in-bern-tochter-gibt-sich-als-sozialarbeiterin-aus-784914440989",
-     "quelle": "Berner Zeitung"
-    },
-    {
-     "titel": "Amazon-Zusteller in NRW: Am ersten Arbeitstag mit 123 Paketen verschwunden",
-     "url": "https://www.20min.ch/story/deutschland-am-ersten-arbeitstag-amazon-fahrer-klaut-123-paeckli-103688121",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Amazon-Bote klaut 123 Pakete – am ersten Tag",
-     "url": "https://www.nau.ch/news/europa/amazon-bote-klaut-123-pakete-am-ersten-tag-67217547",
-     "quelle": "Nau"
-    }
-   ]
-  },
-  {
-   "begriff": "fiorentina - bologna",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 03:50:00 -0800",
-   "news": [
-    {
-     "titel": "LIVE Fiorentina-Bologna 1-1: Darmian firma il pari sotto il diluvio. Rosso a Oulai, viola in 10",
-     "url": "https://www.gazzetta.it/Calcio/Serie-A/Fiorentina/20-12-2026/fiorentina-bologna-live-risultato-e-gol-in-diretta-serie-a.shtml",
-     "quelle": "La Gazzetta dello Sport"
-    },
-    {
-     "titel": "Fiorentina-Bologna in diretta, cronaca e tabellino | ACF",
-     "url": "https://www.acffiorentina.com/news/fiorentina-bologna-serie-a-201226",
-     "quelle": "ACF Fiorentina"
-    },
-    {
-     "titel": "La Fiorentina perde Goncalves ma la sblocca con Pellegrino: Bologna sotto 1-0 al Franchi",
-     "url": "https://www.tuttomercatoweb.com/serie-a/fiorentina-perde-goncalves-sblocca-pellegrino-bologna-1-0-franchi-2305635",
-     "quelle": "TUTTOmercatoWEB"
-    }
-   ]
-  },
-  {
-   "begriff": "stadtpolizei chur",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 03:40:00 -0800",
-   "news": [
-    {
-     "titel": "Chur: Polizeifahrzeug kollidiert während Einsatzfahrt mit Personenwagen",
-     "url": "https://www.gr.ch/DE/institutionen/verwaltung/djsg/kapo/aktuelles/medien/2026/Seiten/202612201.aspx",
-     "quelle": "Kanton Graubünden"
-    },
-    {
-     "titel": "Einsatzfahrt endet mit Crash: Autofahrerin kommt in Chur ins Spital",
-     "url": "https://www.20min.ch/story/unfall-in-chur-polizeiauto-kollidiert-auf-einsatzfahrt-103688681",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Unfall in Graubünden: Streifenwagen der Stadtpolizei Chur kracht während Einsatz in Personenwagen",
-     "url": "https://www.tagesanzeiger.ch/chur-streifenwagen-kollidiert-mit-auto-auf-kreuzung-225547129848",
-     "quelle": "Tages-Anzeiger"
-    }
-   ]
-  },
-  {
-   "begriff": "hausi leutenegger",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 20 Dec 2026 03:40:00 -0800",
-   "news": [
-    {
-     "titel": "«Es ist alles gut gegangen»: Hausi Leutenegger meldet sich nach dem Herz-Notfall",
-     "url": "https://www.20min.ch/story/hausi-leutenegger-nach-herz-notfall-wieder-zu-hause-103688574",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Herz-OP bei Hausi Leutenegger",
-     "url": "https://www.blick.ch/schweiz/hausi-leutenegger-herz-op/trb0jzr",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Hausi Leutenegger über den Tod und die Sünde: «Ich bin bereit»",
-     "url": "https://www.tagesanzeiger.ch/hausi-leutenegger-ueber-den-tod-ich-bin-bereit-399805287045",
-     "quelle": "Tages-Anzeiger"
-    }
-   ]
-  },
-  {
-   "begriff": "antti niemi",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 03:10:00 -0800",
-   "news": [
-    {
-     "titel": "Antti Niemi on kuollut",
-     "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6",
-     "quelle": "Iltalehti"
-    },
-    {
-     "titel": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
-     "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa",
-     "quelle": "Kiekko-Vantaa"
-    },
-    {
-     "titel": "Influenssa A-virus jyllää Suomessa – THL: ”Korkean epidemiakynnyksen raja on nyt ylitetty”",
-     "url": "https://yle.fi/a/74-20263311",
-     "quelle": "Yle"
-    }
-   ]
-  },
-  {
-   "begriff": "aktuelle grippewelle",
+   "begriff": "castanet – marseille",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 02:50:00 -0800",
+   "seit": "Sun, 20 Dec 2026 06:20:00 -0800",
    "news": [
     {
-     "titel": "Abwassermonitoring Grippe und Corona: Was kursiert in Bayern?",
-     "url": "https://www.br.de/nachrichten/wissen/abwassermonitoring-corona-und-grippe-was-kursiert-in-bayern,VdldcQd",
-     "quelle": "BR"
+     "titel": "Après Flavien, au tour de Matis et Loris d'entrer dans la lumière chez les Tait avec Castanet contre l'OM",
+     "url": "https://www.lequipe.fr/Football/Article/Apres-flavien-au-tour-de-matis-et-loris-d-entrer-dans-la-lumiere-chez-les-tait-avec-castanet-contre-l-om/1752055",
+     "quelle": "L'Équipe"
     },
     {
-     "titel": "Virenbelastung in Bayreuth: Keine guten Aussichten im Abwasser",
-     "url": "https://www.kurier.de/inhalt.virenbelastung-in-bayreuth-keine-guten-aussichten-im-abwasser.97bf5387-1d84-4665-8f03-278a8fd73254.html",
-     "quelle": "Nordbayerischer Kurier"
+     "titel": "OM : le groupe pour le match de Coupe de France contre Castanet avec Emerson",
+     "url": "https://www.footmercato.net/a3281136772002128565-om-le-groupe-pour-le-match-de-coupe-de-france-contre-castanet-avec-emerson",
+     "quelle": "Foot Mercato"
     },
     {
-     "titel": "Regensburg ist plötzlich Bayerns Grippe-Hotspot: „Ungewöhnlich viele Kranke“, schwere Verläufe",
-     "url": "https://www.mittelbayerische.de/lokales/stadt-regensburg/regensburg-ist-ploetzlich-bayerns-grippe-hotspot-ungewoehnlich-viele-kranke-schwere-verlaeufe-22645250",
-     "quelle": "Mittelbayerische Zeitung"
+     "titel": "« Respecter l’adversaire et la compétition » : l'OM veut éviter le piège face à une équipe de cinquième division",
+     "url": "https://www.ledauphine.com/sport/2026/12/19/l-embellie-apres-une-semaine-d-enfer",
+     "quelle": "Le Dauphiné Libéré"
+    }
+   ]
+  },
+  {
+   "begriff": "genf",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 06:10:00 -0800",
+   "news": [
+    {
+     "titel": "Er hält zum Helfen an – der Fussgänger steigt ein und fährt davon",
+     "url": "https://www.20min.ch/story/genf-autofahrer-haelt-an-um-zu-helfen-und-verliert-sein-auto-103688672",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Störung an Fahrleitung bremst Züge zwischen Lausanne und Genf",
+     "url": "https://www.watson.ch/schweiz/oev/837494218-stoerung-an-fahrleitung-bremst-zuege-zwischen-lausanne-und-genf",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Störung an Fahrleitung bremst Züge zwischen Lausanne und Genf",
+     "url": "https://www.nau.ch/news/schweiz/storung-an-fahrleitung-bremst-zuge-zwischen-lausanne-und-genf-67217814",
+     "quelle": "Nau.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "focus",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 06:00:00 -0800",
+   "news": [
+    {
+     "titel": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus",
+     "url": "https://www.tradingview.com/news/seekingalpha:fc465bba9094b:0-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in-focus/",
+     "quelle": "TradingView"
+    },
+    {
+     "titel": "Sources: Packers brass not focused on Matt LaFleur, still eying playoff spot",
+     "url": "https://www.espn.com/nfl/story/_/id/50834602/sources-packers-not-focused-matt-lafleur-job-status",
+     "quelle": "ESPN"
+    },
+    {
+     "titel": "Cory's Corner: Time To Trade LaFleur?",
+     "url": "https://cheeseheadtv.com/blog/corys-corner-time-to-trade-lafleur-529",
+     "quelle": "Cheesehead TV"
+    }
+   ]
+  },
+  {
+   "begriff": "sunderland – crystal palace",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 05:50:00 -0800",
+   "news": [
+    {
+     "titel": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+     "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "5 notes-inspired press conference manager rants as Thomas Frank joins the list",
+     "url": "https://www.planetfootball.com/lists-and-rankings/notes-press-conference-manager-rants-thomas-frank",
+     "quelle": "Planet Football"
+    },
+    {
+     "titel": "EPL: Frank angry at Palace’s packed schedule",
+     "url": "https://egyptian-gazette.com/sports/epl-frank-angry-at-palaces-packed-schedule/",
+     "quelle": "Egyptian Gazette"
     }
    ]
   }
@@ -953,6 +932,110 @@
       "titel": "Abwassermonitoring Grippe und Corona: Was kursiert in Bayern?",
       "url": "https://www.br.de/nachrichten/wissen/abwassermonitoring-corona-und-grippe-was-kursiert-in-bayern,VdldcQd",
       "quelle": "BR"
+     }
+    ]
+   },
+   "fc thun – fc sion": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Meillard bejubelt nach Regenschlacht nächsten Podestplatz",
+      "url": "https://www.blick.ch/sport/ski/riesenslalom-der-maenner-in-alta-badia-live-im-ticker/mkgf9lj",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "thoune – sion": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": []
+   },
+   "torino - cagliari": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "LIVE Torino-Cagliari 1-0 Serie A 2026/2027: Il Torino regge, Cagliari in difficoltà",
+      "url": "https://www.virgilio.it/sport/dirette/live/serie-a/20-12-2026/torino-cagliari/2638280/",
+      "quelle": "Virgilio"
+     }
+    ]
+   },
+   "lausanne hockey club": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Former Red Wings Player Staying in Switzerland",
+      "url": "https://sports.yahoo.com/nhl/articles/former-red-wings-player-staying-120000856.html",
+      "quelle": "Yahoo Sports"
+     }
+    ]
+   },
+   "mutter": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Brasilien: Mädchen (3) lebt drei Tage neben seiner toten Mutter",
+      "url": "https://www.bild.de/news/ausland/brasilien-maedchen-3-lebt-drei-tage-neben-seiner-toten-mutter-6b265e4a7609bcda37716a5b",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "freiburg – vfb stuttgart": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bundesliga - SC Freiburg vs. VfB Stuttgart heute live im Ticker: Breisgauer haben Schwaben zu Gast - Liveticker",
+      "url": "https://www.eurosport.de/fussball/bundesliga/2026-2027/sc-freiburg-vfb-stuttgart_mtc21893418/live-commentary.shtml",
+      "quelle": "Eurosport"
+     }
+    ]
+   },
+   "castanet – marseille": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Après Flavien, au tour de Matis et Loris d'entrer dans la lumière chez les Tait avec Castanet contre l'OM",
+      "url": "https://www.lequipe.fr/Football/Article/Apres-flavien-au-tour-de-matis-et-loris-d-entrer-dans-la-lumiere-chez-les-tait-avec-castanet-contre-l-om/1752055",
+      "quelle": "L'Équipe"
+     }
+    ]
+   },
+   "genf": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Er hält zum Helfen an – der Fussgänger steigt ein und fährt davon",
+      "url": "https://www.20min.ch/story/genf-autofahrer-haelt-an-um-zu-helfen-und-verliert-sein-auto-103688672",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "focus": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Notable healthcare headlines for the week: UnitedHealth, Boston Scientific and Eli Lilly in focus",
+      "url": "https://www.tradingview.com/news/seekingalpha:fc465bba9094b:0-notable-healthcare-headlines-for-the-week-unitedhealth-boston-scientific-and-eli-lilly-in-focus/",
+      "quelle": "TradingView"
+     }
+    ]
+   },
+   "sunderland – crystal palace": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Sunderland vs Crystal Palace: Premier League preview, team news, stats & head-to-head",
+      "url": "https://www.bbc.com/sport/football/live/cqe85lng2znxt",
+      "quelle": "BBC"
      }
     ]
    }
