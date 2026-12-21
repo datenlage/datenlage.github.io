@@ -1,49 +1,95 @@
 {
- "aktualisiert": "2026-12-21T03:09:24+00:00",
+ "aktualisiert": "2026-12-21T05:18:31+00:00",
  "aktuell": [
   {
-   "begriff": "trump",
+   "begriff": "darts",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 18:10:00 -0800",
+   "seit": "Sun, 20 Dec 2026 21:00:00 -0800",
    "news": [
     {
-     "titel": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
-     "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
-     "quelle": "Fox News"
+     "titel": "Beau Greaves close to World Championship history after comeback: ‘I will never forget this feeling’ - The Athletic",
+     "url": "https://www.nytimes.com/athletic/7878591/2026/12/20/beau-greaves-world-darts-championship/",
+     "quelle": "The New York Times"
     },
     {
-     "titel": "Local Officials Privately Trashed Trump’s ‘Lake America’ While Ignoring Federal Name Change",
-     "url": "https://www.washingtonsun.com/us-news/trump-lake-ontario-renamed-lake-america",
-     "quelle": "NOTUS"
+     "titel": "World Darts Championship results: Beau Greaves has incredible comeback to make third round as Luke Littler wins",
+     "url": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
+     "quelle": "BBC"
     },
     {
-     "titel": "RAW: FILE: LAWSUIT OVER TRUMP RENAMING LAKE ONTARIO",
-     "url": "https://www.local3news.com/regional-national/raw-file-lawsuit-over-trump-renaming-lake-ontario/video_85344e62-7630-56e9-a35e-c7ddb00a1165.html",
-     "quelle": "Local 3 News"
+     "titel": "Beau Greaves produces electric comeback to steal Luke Littler’s thunder",
+     "url": "https://www.theguardian.com/sport/2026/dec/20/beau-greaves-gabriel-clemens-luke-littler-pdc-world-championship-darts",
+     "quelle": "The Guardian"
     }
    ]
   },
   {
-   "begriff": "abschiebung",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sun, 20 Dec 2026 15:40:00 -0800",
+   "begriff": "pensionskasse",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 20:20:00 -0800",
    "news": [
     {
-     "titel": "München: Mutter und Tochter sitzen nach Abschiebe-Versuch fest",
-     "url": "https://www.blick.ch/ausland/muenchen-mutter-und-tochter-sitzen-nach-abschiebe-versuch-fest/ggb3nh3",
+     "titel": "So hoch verzinsen die Pensionskassen jetzt das Alterskapital",
+     "url": "https://www.blick.ch/politik/so-hoch-verzinsen-die-pensionskassen-jetzt-das-alterskapital/yx8hysd",
      "quelle": "Blick"
     },
     {
-     "titel": "Einreise untersagt: Mutter und Tochter (4) sitzen seit fünf Wochen am Flughafen",
-     "url": "https://www.bild.de/regional/muenchen/einreise-untersagt-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-6b27fa338046f03a1d38ec65",
-     "quelle": "BILD"
+     "titel": "Schulden reiche Rentner der Gesellschaft eigentlich etwas?",
+     "url": "https://www.fuw.ch/pensionskassen-36-prozent-beziehen-kapital-zum-vererben-138558210350",
+     "quelle": "Finanz und Wirtschaft"
     },
     {
-     "titel": "Rechtsstreit um Abschiebung: Mutter und Tochter seit Wochen in Transit-Einrichtung – Kind „weint oft“",
-     "url": "https://www.tz.de/muenchen/region/rechtsstreit-um-abschiebung-mutter-und-tochter-seit-vier-wochen-in-transit-einrichtung-94647625.html",
-     "quelle": "TZ"
+     "titel": "Pensionskassen-Hack: Die Daten waren nicht so anonym wie gedacht",
+     "url": "https://www.digitec.ch/de/page/pensionskassen-hack-die-daten-waren-nicht-so-anonym-wie-gedacht-44721",
+     "quelle": "Digitec"
+    }
+   ]
+  },
+  {
+   "begriff": "devils – predators",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "titel": "Game Preview: Devils vs Predators • Dec 20, 2026 | New Jersey Devils",
+     "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-nsh/12-20-2026/2026020581/preview",
+     "quelle": "NHL.com"
+    },
+    {
+     "titel": "Predators Defeat Devils Thanks to Meier's Two Goals",
+     "url": "https://www.bluewin.ch/en/sport/predators-defeat-devils-thanks-to-meier-s-two-goals-li.3721710",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Predators' Nils Hoglander: Ends slump with goal",
+     "url": "https://www.cbssports.com/fantasy/hockey/news/predators-nils-hoglander-ends-slump-with-goal/",
+     "quelle": "CBS Sports"
+    }
+   ]
+  },
+  {
+   "begriff": "vollmond dezember 2026",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 20 Dec 2026 16:50:00 -0800",
+   "news": [
+    {
+     "titel": "Mondkalender 2026 Wann ist der letzte Vollmond des Jahres? Die Mond-Termine und Uhrzeiten",
+     "url": "https://www.ruhrnachrichten.de/service/mondkalender-2026-dezember-vollmond-neumond-termine-deutschland-wann-heilig-abend-weihnachten-w837025-2001087534/",
+     "quelle": "Ruhr Nachrichten"
+    },
+    {
+     "titel": "Mondkalender: Dafür eignet sich die Woche vom 21. bis 27. Dezember laut Mondphasen",
+     "url": "https://www.desired.de/astrologie/mondkalender-dafuer-eignet-sich-die-woche-vom-21-bis-27-dezember-laut-mondphasen--01MA4QSA954WSNS220KNNKJ0C7",
+     "quelle": "desired.de"
+    },
+    {
+     "titel": "Astrologie: Tipps vom Mondkalender für 21. bis 27. Dezember 2026",
+     "url": "https://www.freundin.de/horoskop/astrologie-tipps-mondkalender-fuer-21-bis-27-dezember-2026",
+     "quelle": "Freundin"
     }
    ]
   },
@@ -54,19 +100,19 @@
    "seit": "Sun, 20 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
-     "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
+     "titel": "Avengers: Doomsday Officially Confirms What Happened To Tom Holland's Spider-Man",
+     "url": "https://www.slashfilm.com/2347774/avengers-doomsday-what-happened-tom-holland-spider-man/",
+     "quelle": "SlashFilm"
+    },
+    {
+     "titel": "“I Couldn't Cry and IDK Why but Now I Do”: Fans Theorise Tobey Maguire's Doomsday Spider-Man Is a Variant — Is the Real Peter Safe?",
+     "url": "https://www.mcgoo.com.au/i-couldnt-cry-and-idk-why-but-now-i-do-fans-theorise-tobey-maguires-doomsday-spider-man-is-a-variant-is-the-real-peter-safe/",
+     "quelle": "www.mcgoo.com.au"
+    },
+    {
+     "titel": "Is Spider-Man in Avengers: Doomsday? Marvel Superhero's Future in the MCU Just Got Interesting",
+     "url": "https://comicbook.com/movies/feature/is-spider-man-in-avengers-doomsday-marvel-superheros-future-in-the-mcu-just-got-interesting/",
      "quelle": "ComicBook.com"
-    },
-    {
-     "titel": "Avengers: Secret Wars: 5 Battleworld Regions Confirmed For The Movie — And What To Expect From Them",
-     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-a231602",
-     "quelle": "ComicBookMovie.com"
-    },
-    {
-     "titel": "God Emperor Doom’s Battleworld In Avengers: Doomsday: Who Is Helios’ Nomad?",
-     "url": "https://fugitives.com/god-emperor-doom-battleworld-in-avengers-doomsday-2026/",
-     "quelle": "Film Fugitives"
     }
    ]
   },
@@ -94,37 +140,14 @@
    ]
   },
   {
-   "begriff": "dune 3",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
-   "news": [
-    {
-     "titel": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-     "quelle": "CNBC"
-    },
-    {
-     "titel": "'Dunesday' movie battle sets Hollywood record",
-     "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
-     "quelle": "Reuters"
-    },
-    {
-     "titel": "'Dunesday' helps smash US box office record with $465m weekend",
-     "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
-     "quelle": "BBC"
-    }
-   ]
-  },
-  {
    "begriff": "classement deportivo – real madrid",
    "traffic": 500,
    "traffic_text": "500+",
    "seit": "Sun, 20 Dec 2026 14:10:00 -0800",
    "news": [
     {
-     "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
-     "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-real-madrid_mtc21891494/live-commentary.shtml",
+     "titel": "\"Un merveilleux cadeau\" : Mbappé n'a pas soufflé que ses bougies",
+     "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-liga-i-la-corogne-real-madrid-i-en-etat-de-grace-kylian-mbappe-inscrit-deux-buts-le-jour-de-son-anniversaire_sto23366604/story.shtml",
      "quelle": "Eurosport"
     },
     {
@@ -156,9 +179,9 @@
      "quelle": "The Guardian"
     },
     {
-     "titel": "TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid",
-     "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116933/top-10-players-deportivo-la-coruna-0-3-real-madrid",
-     "quelle": "Managing Madrid"
+     "titel": "Violent storm hits Deportivo La Coruña's stadium: what now for the Real Madrid clash?",
+     "url": "https://www.goal.com/en/news/violent-storm-hits-deportivo-la-coruna-s-stadium-what-now-for-the-real-madrid-clash/blt8a4c5c8ca15fcb87",
+     "quelle": "Goal.com"
     }
    ]
   },
@@ -197,37 +220,14 @@
      "quelle": "BBC"
     },
     {
-     "titel": "Luke Littler like you've never seen him before as he makes stocking mask entrance",
-     "url": "https://www.warringtonguardian.co.uk/sport/latest_sport/26833865.luke-littler-wears-angry-ginge-stocking-mask-3-0-win/",
-     "quelle": "Warrington Guardian"
-    },
-    {
      "titel": "Luke Littler's stunning fortune and girlfriend latest as he eyes big pay day",
      "url": "https://www.express.co.uk/sport/othersport/2275779/Luke-Littler-net-worth-girlfriend",
      "quelle": "Daily Express"
-    }
-   ]
-  },
-  {
-   "begriff": "dr nice",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 13:10:00 -0800",
-   "news": [
-    {
-     "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
-     "url": "https://www.prisma.de/news/tv/Dr-Nice-Das-Weihnachtswunder-Kritik-zum-Special-mit-Patrick-Kalupa-im-ZDF,58606474",
-     "quelle": "Prisma"
     },
     {
-     "titel": "„Dr. Nice“-Star Maximilian Grill: „Wir sind keine klassische Mutter-Kind-Familie“",
-     "url": "https://www.bunte.de/stars/star-news/dr-nice-star-maximilian-grill-wir-sind-keine-klassische-mutter-kind-familie_74430257-4d66-45b9-8a8e-2aa2a7c2859a.html",
-     "quelle": "BUNTE.de"
-    },
-    {
-     "titel": "Wo wurde „Dr. Nice – Das Weihnachtswunder“ gedreht? In Berlin und Flensburg, mit Kunstschnee im März",
-     "url": "https://www.nacionale.com/de/articles/dr-nice-das-weihnachtswunder-drehort-wo-wurde-gedreht-kunstschnee-hallervorden",
-     "quelle": "Nacionale"
+     "titel": "Why Luke Littler wore a mask before his second-round match at the World Darts Championship",
+     "url": "https://www.independent.co.uk/sport/darts/luke-littler-mask-world-darts-championship-b3106039.html",
+     "quelle": "The Independent"
     }
    ]
   }
@@ -1465,18 +1465,18 @@
    },
    "avengers secret wars": {
     "traffic": 100,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
-      "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
-      "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
-      "quelle": "ComicBook.com"
+      "titel": "Avengers: Doomsday Officially Confirms What Happened To Tom Holland's Spider-Man",
+      "url": "https://www.slashfilm.com/2347774/avengers-doomsday-what-happened-tom-holland-spider-man/",
+      "quelle": "SlashFilm"
      }
     ]
    },
    "kronen zeitung": {
     "traffic": 100,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
@@ -1498,18 +1498,18 @@
    },
    "classement deportivo – real madrid": {
     "traffic": 500,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
-      "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
-      "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-real-madrid_mtc21891494/live-commentary.shtml",
+      "titel": "\"Un merveilleux cadeau\" : Mbappé n'a pas soufflé que ses bougies",
+      "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-liga-i-la-corogne-real-madrid-i-en-etat-de-grace-kylian-mbappe-inscrit-deux-buts-le-jour-de-son-anniversaire_sto23366604/story.shtml",
       "quelle": "Eurosport"
      }
     ]
    },
    "kylian mbappé": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
@@ -1520,7 +1520,7 @@
    },
    "luke littler": {
     "traffic": 200,
-    "gesehen": 2,
+    "gesehen": 3,
     "news": [
      {
       "titel": "World Darts Championship: Luke Littler to face funeral home worker Adam Sevada in second round",
@@ -1575,12 +1575,56 @@
    },
    "sturm diane portugal": {
     "traffic": 500,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "How big are the Nazaré waves from Storm Diane? Portugal's coast on red warning until Sunday afternoon",
       "url": "https://www.nacionale.com/en/articles/how-big-are-nazare-waves-storm-diane-portugal-red-warning-praia-do-norte",
       "quelle": "Nacionale"
+     }
+    ]
+   },
+   "darts": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Beau Greaves close to World Championship history after comeback: ‘I will never forget this feeling’ - The Athletic",
+      "url": "https://www.nytimes.com/athletic/7878591/2026/12/20/beau-greaves-world-darts-championship/",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "pensionskasse": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "So hoch verzinsen die Pensionskassen jetzt das Alterskapital",
+      "url": "https://www.blick.ch/politik/so-hoch-verzinsen-die-pensionskassen-jetzt-das-alterskapital/yx8hysd",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "devils – predators": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Game Preview: Devils vs Predators • Dec 20, 2026 | New Jersey Devils",
+      "url": "https://www.nhl.com/devils/news/topic/game-day/njd-vs-nsh/12-20-2026/2026020581/preview",
+      "quelle": "NHL.com"
+     }
+    ]
+   },
+   "vollmond dezember 2026": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Mondkalender 2026 Wann ist der letzte Vollmond des Jahres? Die Mond-Termine und Uhrzeiten",
+      "url": "https://www.ruhrnachrichten.de/service/mondkalender-2026-dezember-vollmond-neumond-termine-deutschland-wann-heilig-abend-weihnachten-w837025-2001087534/",
+      "quelle": "Ruhr Nachrichten"
      }
     ]
    }
