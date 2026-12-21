@@ -1,10 +1,125 @@
 {
- "aktualisiert": "2026-12-21T09:22:32+00:00",
+ "aktualisiert": "2026-12-21T11:06:14+00:00",
  "aktuell": [
   {
+   "begriff": "betrug",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
+   "news": [
+    {
+     "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
+     "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
+     "quelle": "heise online"
+    },
+    {
+     "titel": "Gefälschte Bankbriefe: Arzt verliert nach QR-Code-Betrug 40.000 Euro",
+     "url": "https://borncity.com/news/gefaelschte-bankbriefe-arzt-verliert-nach-qr-code-betrug-40-000-euro/",
+     "quelle": "BornCity"
+    },
+    {
+     "titel": "Ehrenfriedersdorf: Frau fällt auf Betrugsmasche rein – 50.000 Euro weg",
+     "url": "https://www.freiepresse.de/erzgebirge/annaberg/ehrenfriedersdorf-frau-faellt-auf-betrugsmasche-rein-50-000-euro-weg-artikel14521966",
+     "quelle": "Freie Presse"
+    }
+   ]
+  },
+  {
+   "begriff": "novartis",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
+   "news": [
+    {
+     "titel": "Novartis Treats Aging As A Drug Discovery Method, Not A Product",
+     "url": "https://insights.citeline.com/in-vivo/innovation/metabolic/novartis-treats-aging-as-a-drug-discovery-method-not-a-product-2AXPETX25FBLFAWVAXWPUW3OVM/",
+     "quelle": "In Vivo"
+    },
+    {
+     "titel": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial",
+     "url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868",
+     "quelle": "WSJ"
+    },
+    {
+     "titel": "Novartis Suffers Another Setback in Blood Disorder Study",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/novartis-reports-disappointing-results-in-blood-disorder-study",
+     "quelle": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "begriff": "thomas eisele",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 02:30:00 -0800",
+   "news": [
+    {
+     "titel": "Migros ernennt Thomas Eisele zum neuen CEO",
+     "url": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Thomas Eisele (52) wird neuer Migros-Chef",
+     "url": "https://www.blick.ch/wirtschaft/thomas-eisele-52-wird-neuer-migros-chef/39ec0ej",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Vom Migros-Umbau an die Spitze: Thomas Eisele folgt auf Irminger",
+     "url": "https://www.20min.ch/story/migros-thomas-eisele-wird-neuer-ceo-und-folgt-auf-mario-irminger-103689342",
+     "quelle": "20 Minuten"
+    }
+   ]
+  },
+  {
+   "begriff": "zugspitze",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "titel": "Retter und Bergsteiger hängen am Seil – dann passiert das Unglück",
+     "url": "https://www.20min.ch/story/zugspitze-retter-und-bergsteiger-haengen-am-seil-dann-passiert-das-unglueck-103689278",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Zugspitze: Bergsteiger übernachten in Nordwand – Rettungsdrama",
+     "url": "https://www.bild.de/news/ausland/zugspitze-bergsteiger-uebernachten-in-nordwand-rettungsdrama-6b28cd588046f03a1d38f5fc",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Verletzte bei Taubergung an der Zugspitze",
+     "url": "https://tirol.orf.at/stories/3384519/",
+     "quelle": "tirol.ORF.at"
+    }
+   ]
+  },
+  {
+   "begriff": "eisbär",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 01:30:00 -0800",
+   "news": [
+    {
+     "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
+     "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
+     "quelle": "Tages-Anzeiger"
+    },
+    {
+     "titel": "Eisbären in Island unterwegs: Jungtier erschossen",
+     "url": "https://www.watson.ch/international/tier/834082311-eisbaeren-in-island-unterwegs-jungtier-erschossen",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Eisbären in Island gesichtet: Jungtier erschossen, Jagd auf Muttertier",
+     "url": "https://www.gmx.ch/magazine/wissen/tiere/eisbaeren-island-grundsaetzlich-getoetet-43072948",
+     "quelle": "GMX"
+    }
+   ]
+  },
+  {
    "begriff": "goldpreis",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Mon, 21 Dec 2026 01:10:00 -0800",
    "news": [
     {
@@ -13,21 +128,21 @@
      "quelle": "Finanzen.net"
     },
     {
+     "titel": "Findet Gold 2027 zu altem Glanz zurück?",
+     "url": "https://www.swissinfo.ch/ger/findet-gold-2027-zu-altem-glanz-zur%C3%BCck%3F/92577348",
+     "quelle": "SWI swissinfo.ch"
+    },
+    {
      "titel": "Goldpreis stabilisiert sich: Anstehende US-Inflationsdaten im Fokus",
      "url": "https://www.finanzen.ch/nachrichten/rohstoffe/goldpreis-stabilisiert-sich-anstehende-us-inflationsdaten-im-fokus-1036848471",
      "quelle": "finanzen.ch"
-    },
-    {
-     "titel": "(3⁺) GOLD - Haben die Bullen doch die stärkeren Abwehrkräfte?",
-     "url": "https://stock3.com/news/gold-haben-die-bullen-doch-die-staerkeren-abwehrkraefte-17456384",
-     "quelle": "stock3"
     }
    ]
   },
   {
    "begriff": "lance henriksen",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Mon, 21 Dec 2026 01:10:00 -0800",
    "news": [
     {
@@ -36,9 +151,9 @@
      "quelle": "Variety"
     },
     {
-     "titel": "Actor Lance Henriksen, known for roles in \"Aliens\" and \"The Terminator,\" died aged 86",
-     "url": "https://www.cbsnews.com/news/lance-henriksen-aliens-millenium-dies-86/",
-     "quelle": "CBS News"
+     "titel": "Lance Henriksen, prolific actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
+     "url": "https://www.nbcnews.com/pop-culture/movies/lance-henriksen-prolific-actor-aliens-millennium-dies-86-rcna615752",
+     "quelle": "NBC News"
     },
     {
      "titel": "Lance Henriksen: a life in pictures",
@@ -49,47 +164,47 @@
   },
   {
    "begriff": "bank",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Mon, 21 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "BFF Approves €400 Million Capital Hike With Cerberus, JC Flowers",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/bff-approves-400-million-capital-hike-with-cerberus-jc-flowers",
-     "quelle": "Bloomberg.com"
+     "titel": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+     "url": "https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
+     "quelle": "CNN"
     },
     {
-     "titel": "Bff Banking Group - Announces Strategic Plan 2027-2029 And €400 Million Capital Increase",
-     "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0F5:0-bff-banking-group-announces-strategic-plan-2027-2029-and-400-million-capital-increase/",
-     "quelle": "TradingView"
+     "titel": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
+     "url": "https://finance.yahoo.com/economy/policy/articles/even-central-bankers-urging-people-220459469.html",
+     "quelle": "Yahoo Finance"
     },
     {
-     "titel": "Brocc Finance to Invest in Legacy Exposures from BFF Bank in Italy and Enter into Forward Flow Arrangement",
-     "url": "https://www.mynewsdesk.com/se/brocc/pressreleases/brocc-finance-to-invest-in-legacy-exposures-from-bff-bank-in-italy-and-enter-into-forward-flow-arrangement-3490875",
-     "quelle": "Mynewsdesk"
+     "titel": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
+     "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
+     "quelle": "WSJ"
     }
    ]
   },
   {
    "begriff": "frédéric vasseur",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Mon, 21 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-     "url": "https://sports.yahoo.com/f1/articles/why-ferrari-feels-final-f1-145434182.html",
-     "quelle": "Yahoo Sports"
+     "titel": "Ferrari legend backs Horner to replace Vasseur on one crucial condition",
+     "url": "https://www.gpblog.com/en/news/horner-tipped-to-take-charge-at-ferrari-under-one-crucial-condition",
+     "quelle": "GPblog"
     },
     {
-     "titel": "Fred Vasseur rues ‘unnecessary’ F1 upgrade in final Ferrari duty",
-     "url": "https://www.motorsportweek.com/2026/12/20/fred-vasseur-ferrari-f1-unncecessary/",
-     "quelle": "Motorsport Week"
+     "titel": "Where Christian Horner could return to F1 and why it’s not so straightforward",
+     "url": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
+     "quelle": "PlanetF1"
     },
     {
-     "titel": "Ferrari still searching for F1 team principal: “The Scuderia is ready”",
-     "url": "https://www.speedweek.com/en/a/formula-1/ferrari-seeks-new-f1-team-principal",
-     "quelle": "SPEEDWEEK.com"
+     "titel": "Johnny Herbert: Antonello Coletta the man for Ferrari top job, Christian Horner has too much baggage",
+     "url": "https://www.grandprix247.com/f1-opinion/johnny-herbert-christian-horner-has-too-much-baggage-antonello-coletta-the-man-for-the-ferrari-top-job",
+     "quelle": "grandprix247"
     }
    ]
   },
@@ -108,121 +223,6 @@
      "titel": "Grüne Schweiz lancieren Initiative gegen das Verbrennerauto",
      "url": "https://www.streetlife.ch/artikel/gruene-forcieren-den-kampf-gegen-das-verbrennerauto-neue-initiative-lanciert",
      "quelle": "Streetlife.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "boeing 777x",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "titel": "Boeing 777X hits new setback with GE forced to implement Plan B engine fix",
-     "url": "https://theaircurrent.com/aircraft-development/boeing-777x-midseal-ge-ge9x-delay-plan-b-fix/",
-     "quelle": "The Air Current"
-    },
-    {
-     "titel": "Emirates’ 777-9 Delay Forces A 787 Decision",
-     "url": "https://djsaviation.net/emirates-may-be-about-to-order-the-787/",
-     "quelle": "Dj's Aviation"
-    },
-    {
-     "titel": "General Electric (GE) Faces A GE9X Setback, Is The Stock Overvalued?",
-     "url": "https://simplywall.st/stocks/us/capital-goods/nyse-ge/general-electric/news/general-electric-ge-faces-a-ge9x-setback-is-the-stock-overva",
-     "quelle": "Simply Wall St"
-    }
-   ]
-  },
-  {
-   "begriff": "winter",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 00:00:00 -0800",
-   "news": [
-    {
-     "titel": "Trapped for 6 hours and running out of water: Passengers stranded at SEA",
-     "url": "https://www.king5.com/article/news/local/trapped-for-6-hours-and-running-out-of-water-passengers-stranded-at-sea/281-93e31c68-53c0-470f-aadc-6fe4f679a8c6",
-     "quelle": "KING5.com"
-    },
-    {
-     "titel": "Snow, power outages a challenge for drivers across western Washington",
-     "url": "https://www.yahoo.com/news/weather-news/articles/snow-power-outages-challenge-drivers-080100765.html",
-     "quelle": "Yahoo"
-    },
-    {
-     "titel": "SEA Operations Recovering after Winter Weather Event",
-     "url": "https://www.portseattle.org/news/sea-operations-recovering-after-winter-weather-event",
-     "quelle": "Port of Seattle"
-    }
-   ]
-  },
-  {
-   "begriff": "amende",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 23:40:00 -0800",
-   "news": [
-    {
-     "titel": "Bâle: Un papy échappe à l'amende grâce à un panneau pas clair",
-     "url": "https://www.lematin.ch/story/bale-campagne-un-papy-echappe-a-l-amende-grace-a-un-panneau-pas-clair-103688912",
-     "quelle": "Le Matin"
-    },
-    {
-     "titel": "Birsfelden : première annulation d'une amende anti-trafic de transit",
-     "url": "https://www.20min.ch/fr/story/agglomeration-baloise-une-amende-anti-trafic-de-transit-annulee-pour-la-premiere-fois-103688789",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Swiss League : un match de suspension et une amende contre Matej Pekar",
-     "url": "https://www.swisshabs.ch/fr/article/swiss-league-un-match-de-suspension-et-une-amende-contre-matej-pekar",
-     "quelle": "SwissHabs"
-    }
-   ]
-  },
-  {
-   "begriff": "frankie valli",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 23:20:00 -0800",
-   "news": [
-    {
-     "titel": "Frankie Valli, Lead Singer of The Four Seasons and Inspiration Behind Jersey Boys , Dies at 92",
-     "url": "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383",
-     "quelle": "People.com"
-    },
-    {
-     "titel": "Frankie Valli, Sky-High Voice of the Four Seasons, Has Died",
-     "url": "https://www.nytimes.com/2026/12/21/arts/music/frankie-valli-dead.html",
-     "quelle": "The New York Times"
-    },
-    {
-     "titel": "Frankie Valli, The Four Seasons frontman and ‘Jersey Boys’ inspiration, dies at 92",
-     "url": "https://www.cnn.com/2026/12/21/entertainment/frankie-valli-death-four-seasons-hnk",
-     "quelle": "CNN"
-    }
-   ]
-  },
-  {
-   "begriff": "flughafen münchen",
-   "traffic": 5000,
-   "traffic_text": "5000+",
-   "seit": "Sun, 20 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "titel": "Seit fünf Wochen am Flughafen München: Syrerin und Tochter (4) sitzen fest, weil der Pilot sich weigerte",
-     "url": "https://www.20min.ch/story/muenchen-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-fest-103689194",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "München: Mutter und Tochter sitzen nach Abschiebe-Versuch fest",
-     "url": "https://www.blick.ch/ausland/muenchen-mutter-und-tochter-sitzen-nach-abschiebe-versuch-fest/ggb3nh3",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Einreise untersagt: Mutter und Tochter (4) sitzen seit fünf Wochen am Flughafen",
-     "url": "https://www.bild.de/regional/muenchen/einreise-untersagt-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-6b27fa338046f03a1d38ec65",
-     "quelle": "BILD"
     }
    ]
   }
@@ -1722,8 +1722,8 @@
     ]
    },
    "goldpreis": {
-    "traffic": 100,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Stärkster Jahresverlust seit 2013 droht: Goldpreis kämpft um Erholung vor wichtigen US-Inflationsdaten",
@@ -1733,8 +1733,8 @@
     ]
    },
    "lance henriksen": {
-    "traffic": 100,
-    "gesehen": 1,
+    "traffic": 200,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
@@ -1744,30 +1744,30 @@
     ]
    },
    "bank": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 1000,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "BFF Approves €400 Million Capital Hike With Cerberus, JC Flowers",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-21/bff-approves-400-million-capital-hike-with-cerberus-jc-flowers",
-      "quelle": "Bloomberg.com"
+      "titel": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
+      "url": "https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
+      "quelle": "CNN"
      }
     ]
    },
    "frédéric vasseur": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Why Ferrari feels its final F1 upgrade was 'unnecessary' and could cost the team in 2027",
-      "url": "https://sports.yahoo.com/f1/articles/why-ferrari-feels-final-f1-145434182.html",
-      "quelle": "Yahoo Sports"
+      "titel": "Ferrari legend backs Horner to replace Vasseur on one crucial condition",
+      "url": "https://www.gpblog.com/en/news/horner-tipped-to-take-charge-at-ferrari-under-one-crucial-condition",
+      "quelle": "GPblog"
      }
     ]
    },
    "grüne schweiz": {
     "traffic": 100,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Grüne wollen neue Verbrenner und fossile Heizungen ab 2035 verbieten",
@@ -1817,6 +1817,61 @@
       "titel": "Seit fünf Wochen am Flughafen München: Syrerin und Tochter (4) sitzen fest, weil der Pilot sich weigerte",
       "url": "https://www.20min.ch/story/muenchen-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-fest-103689194",
       "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "betrug": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
+      "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
+      "quelle": "heise online"
+     }
+    ]
+   },
+   "novartis": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Novartis Treats Aging As A Drug Discovery Method, Not A Product",
+      "url": "https://insights.citeline.com/in-vivo/innovation/metabolic/novartis-treats-aging-as-a-drug-discovery-method-not-a-product-2AXPETX25FBLFAWVAXWPUW3OVM/",
+      "quelle": "In Vivo"
+     }
+    ]
+   },
+   "thomas eisele": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Migros ernennt Thomas Eisele zum neuen CEO",
+      "url": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "zugspitze": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Retter und Bergsteiger hängen am Seil – dann passiert das Unglück",
+      "url": "https://www.20min.ch/story/zugspitze-retter-und-bergsteiger-haengen-am-seil-dann-passiert-das-unglueck-103689278",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "eisbär": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
+      "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
+      "quelle": "Tages-Anzeiger"
      }
     ]
    }
