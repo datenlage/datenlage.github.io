@@ -1,10 +1,125 @@
 {
- "aktualisiert": "2026-12-21T13:26:52+00:00",
+ "aktualisiert": "2026-12-21T15:09:12+00:00",
  "aktuell": [
   {
-   "begriff": "panne informatique hug",
+   "begriff": "lauberhornrennen",
    "traffic": 200,
    "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 06:40:00 -0800",
+   "news": [
+    {
+     "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Nach zahlreichen Speed-Absagen zeichnen sich Tabubrüche ab",
+     "url": "https://www.blick.ch/sport/ski/nach-zahlreichen-speed-absagen-zeichnen-sich-tabuebrueche-ab/1q7l3jm",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Odermatt über die abgesagten Speedrennen: «Wenn man sieht, wie man heute gefahren ist …»",
+     "url": "https://www.watson.ch/sport/wintersport/606647437-marco-odermatt-ueber-den-riesenslalom-in-alta-badia",
+     "quelle": "Watson"
+    }
+   ]
+  },
+  {
+   "begriff": "miloš vučević",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 06:20:00 -0800",
+   "news": [
+    {
+     "titel": "Milos Vucevic and eight others arrested on suspicion of corruption and money laundering",
+     "url": "https://newsmaxbalkans.com/english/vesti/88818/milos-vucevic-and-eight-others-arrested-on-suspicion-of-corruption-and-money-laundering/vest",
+     "quelle": "Newsmax Balkans"
+    },
+    {
+     "titel": "Can Miloš Vučević invoke parliamentary immunity",
+     "url": "https://vreme.com/en/vesti/sns-milos-vucevic-poslanik-imunitet/",
+     "quelle": "vreme.com"
+    },
+    {
+     "titel": "Serbia detains ex-prime minister over corruption allegations",
+     "url": "https://www.trtworld.com/article/59dcdc1576ee",
+     "quelle": "TRT World"
+    }
+   ]
+  },
+  {
+   "begriff": "bern",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 05:50:00 -0800",
+   "news": [
+    {
+     "titel": "Bettelei in Bern: Sicherheitsdirektor warnt vor Geld für Drahtzieher",
+     "url": "https://www.bernerzeitung.ch/bettelei-in-bern-ladenbetreiber-fordern-dass-die-stadt-handelt-479045681857",
+     "quelle": "Berner Zeitung"
+    },
+    {
+     "titel": "Gratis Lernhilfe in Bern: Stadt unterstützt benachteiligte Kinder mit 310’000 Franken",
+     "url": "https://www.derbund.ch/stadt-bern-310000-franken-fuer-kostenlose-lernbegleitung-929303193897",
+     "quelle": "Der Bund"
+    },
+    {
+     "titel": "Stadt Bern bewilligt Leistungsvertrag für kostenlose Lernbegleitung",
+     "url": "https://www.swissinfo.ch/ger/stadt-bern-bewilligt-leistungsvertrag-f%C3%BCr-kostenlose-lernbegleitung/92577247",
+     "quelle": "SWI swissinfo.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "mers",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 05:40:00 -0800",
+   "news": [
+    {
+     "titel": "China confirms first Mers virus cases since 2015, including one death",
+     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+     "quelle": "The Guardian"
+    },
+    {
+     "titel": "China confirms first MERS cases since 2015, with one death",
+     "url": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
+     "quelle": "CNN"
+    },
+    {
+     "titel": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-21/who-investigates-mystery-mers-coronavirus-cases-in-china-s-xinjiang-region",
+     "quelle": "Bloomberg.com"
+    }
+   ]
+  },
+  {
+   "begriff": "le temps",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 05:40:00 -0800",
+   "news": [
+    {
+     "titel": "Genève en tête des accidents graves liés à l'alcool en Suisse en 2025",
+     "url": "https://www.20min.ch/fr/story/trafic-routier-alcool-au-volant-voici-les-cantons-ou-il-y-a-le-plus-d-accidents-103689314",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Genève et les cantons romands en tête des accidents graves liés à l'alcool en 2025",
+     "url": "https://www.letemps.ch/suisse/geneve-et-les-cantons-romands-en-tete-des-accidents-graves-lies-a-l-alcool-en-2025",
+     "quelle": "Le Temps"
+    },
+    {
+     "titel": "À Genève, six cas d’ébriété constatés en une soirée",
+     "url": "https://www.tdg.ch/geneve-la-police-intensifie-les-controles-dalcoolemie-205744011656",
+     "quelle": "Tribune de Genève"
+    }
+   ]
+  },
+  {
+   "begriff": "panne informatique hug",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Mon, 21 Dec 2026 04:20:00 -0800",
    "news": [
     {
@@ -13,28 +128,23 @@
      "quelle": "Le Temps"
     },
     {
-     "titel": "Une panne informatique perturbe les blocs opératoires des HUG",
-     "url": "https://www.tdg.ch/hug-une-panne-informatique-perturbe-les-blocs-operatoires-835220857599",
-     "quelle": "Tribune de Genève"
+     "titel": "HUG : une importante panne informatique perturbe les soins",
+     "url": "https://www.rts.ch/info/regions/geneve/2026/article/hug-une-importante-panne-informatique-perturbe-les-soins-29455754.html",
+     "quelle": "rts.ch"
     },
     {
-     "titel": "Panne informatique aux HUG : les blocs opératoires quasi paralysés à Genève",
-     "url": "https://www.20min.ch/fr/story/geneve-panne-informatique-aux-hug-la-chirurgie-est-entravee-103689384",
-     "quelle": "20 Minuten"
+     "titel": "Un panne informatique géante perturbe plusieurs services aux HUG",
+     "url": "https://www.tdg.ch/hug-une-panne-informatique-perturbe-les-blocs-operatoires-835220857599",
+     "quelle": "Tribune de Genève"
     }
    ]
   },
   {
    "begriff": "mittelschicht",
-   "traffic": 500,
-   "traffic_text": "500+",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
    "news": [
-    {
-     "titel": "Rente: So viel benötigen Sie für ein Leben in der Mittelschicht",
-     "url": "https://www.capital.de/geld-versicherungen/rente--so-viel-benoetigen-sie-fuer-ein-leben-in-der-mittelschicht-37333716.html",
-     "quelle": "Capital.de"
-    },
     {
      "titel": "Deutschland: Wo Ihr Einkommen im bundesweiten Vergleich liegt",
      "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-wo-ihr-einkommen-im-bundesweiten-vergleich-liegt/100261943.html",
@@ -44,13 +154,18 @@
      "titel": "Mittleres Einkommen in Deutschland: So hoch muss Ihr Gehalt sein, um es zu erreichen",
      "url": "https://www.mainpost.de/geld-leben/gehalt/mittleres-einkommen-so-hoch-muss-ihr-gehalt-sein-um-es-zu-erreichen-30-108896016",
      "quelle": "Main-Post"
+    },
+    {
+     "titel": "Mittelschicht oder schon reich? So viel Geld müssen Sie in Deutschland verdienen",
+     "url": "https://www.berliner-zeitung.de/article/mittelschicht-oder-schon-reich-so-viel-geld-muessen-sie-in-deutschland-verdienen-10711842",
+     "quelle": "Berliner Zeitung"
     }
    ]
   },
   {
    "begriff": "jagd",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
    "news": [
     {
@@ -77,42 +192,19 @@
    "seit": "Mon, 21 Dec 2026 03:40:00 -0800",
    "news": [
     {
+     "titel": "24 Grad wärmer über dem Nordpol: Zweiter Polarwirbel-Kollaps Mitte Januar könnte den Eiswinter bringen",
+     "url": "https://www.berliner-zeitung.de/article/24-grad-waermer-ueber-dem-nordpol-zweiter-polarwirbel-kollaps-mitte-januar-koennte-den-eiswinter-bringen-10722088",
+     "quelle": "Berliner Zeitung"
+    },
+    {
      "titel": "Die Februar-Falle: Nach dem Schmuddel-Weihnachten droht Deutschland ein Kälteschock wie 1956, 2012 und 2018",
      "url": "https://www.daswetter.com/nachrichten/vorhersage/die-februar-falle-nach-dem-schmuddel-weihnachten-droht-deutschland-ein-kalteschock-wie-1956-2012-und.html",
      "quelle": "Daswetter.com"
     },
     {
-     "titel": "Polarwirbel-Kollaps: Im Jänner geht's so richtig rund",
-     "url": "https://www.oe24.at/a/polarwirbel-kollaps-im-jaenner-geht-s-so-richtig-rund-900143428",
-     "quelle": "oe24"
-    },
-    {
-     "titel": "24 Grad wärmer über dem Nordpol: Zweiter Polarwirbel-Kollaps Mitte Januar könnte den Eiswinter bringen",
-     "url": "https://www.berliner-zeitung.de/article/24-grad-waermer-ueber-dem-nordpol-zweiter-polarwirbel-kollaps-mitte-januar-koennte-den-eiswinter-bringen-10722088",
-     "quelle": "Berliner Zeitung"
-    }
-   ]
-  },
-  {
-   "begriff": "abfahrt",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 03:40:00 -0800",
-   "news": [
-    {
-     "titel": "Nach zahlreichen Speed-Absagen zeichnen sich Tabubrüche ab",
-     "url": "https://www.blick.ch/sport/ski/nach-zahlreichen-speed-absagen-zeichnen-sich-tabuebrueche-ab/1q7l3jm",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Odermatt über die abgesagten Speedrennen: «Wenn man sieht, wie man heute gefahren ist …»",
-     "url": "https://www.watson.ch/sport/wintersport/606647437-marco-odermatt-ueber-den-riesenslalom-in-alta-badia",
-     "quelle": "Watson"
+     "titel": "Warnung vor einer plötzlichen stratosphärischen Erwärmung: Was ist dieses atmosphärische Phänomen und wie könnte es das Wetter in London beeinflussen?",
+     "url": "https://secretldn.com/de/warnung-vor-plotzlicher-stratospharischer-erwarmung-wetter-in-london/",
+     "quelle": "Secret London"
     }
    ]
   },
@@ -123,6 +215,11 @@
    "seit": "Mon, 21 Dec 2026 03:30:00 -0800",
    "news": [
     {
+     "titel": "Neue Sitze, Steckdosen, LED-Beleuchtung: Stadler modernisiert zwölf Züge der Südostbahn",
+     "url": "https://www.aargauerzeitung.ch/wirtschaft/ostschweiz/neue-sitze-steckdosen-led-beleuchtung-stadler-erneuert-zuege-der-suedostbahn-ld.4288579",
+     "quelle": "Aargauer Zeitung"
+    },
+    {
      "titel": "Neues Innenleben, neue Technik: Stadler modernisiert 12 SOB FLIRT",
      "url": "https://www.bahnonline.ch/93946/neues-innenleben-neue-technik-stadler-modernisiert-12-sob-flirt/",
      "quelle": "Bahnonline.ch"
@@ -131,103 +228,6 @@
      "titel": "Stadler Rail-Aktie gesucht: Südostbahn beauftragt Modernisierung von Flirt-Zügen",
      "url": "https://www.finanzen.ch/nachrichten/aktien/stadler-rail-aktie-gesucht-suedostbahn-beauftragt-modernisierung-von-flirt-zuegen-1036848596",
      "quelle": "Finanzen.ch"
-    },
-    {
-     "titel": "Für zweite Lebenshälfte: Südostbahn lässt zwölf Flirt-Züge erneuern",
-     "url": "https://www.rheintaler.ch/artikel/fuer-zweite-lebenshaelfte-suedostbahn-laesst-zwoelf-flirt-zuege-erneuern/",
-     "quelle": "Der Rheintaler"
-    }
-   ]
-  },
-  {
-   "begriff": "châtel",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 03:20:00 -0800",
-   "news": [
-    {
-     "titel": "Un restaurant sur les pistes des Portes-du-Soleil victime d’un incendie",
-     "url": "https://www.24heures.ch/portes-du-soleil-un-restaurant-ravage-par-les-flammes-721437629019",
-     "quelle": "24 Heures"
-    },
-    {
-     "titel": "Chatel : Incendie dans un chalet, les pompiers montent en télésiège",
-     "url": "https://www.laradioplus.com/news/locales/130073/chatel-incendie-chalet-pompiers-montent-telesiege",
-     "quelle": "La Radio Plus"
-    },
-    {
-     "titel": "Incendie du restaurant Les Portes du Soleil à Châtel : ce que l’on sait de l’origine du feu",
-     "url": "https://www.lemessager.fr/649361852/article/2026-12-21/incendie-du-restaurant-les-portes-du-soleil-chatel-ce-que-l-sait-de-l-origine-du",
-     "quelle": "Le Messager"
-    }
-   ]
-  },
-  {
-   "begriff": "svizzera",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 03:20:00 -0800",
-   "news": [
-    {
-     "titel": "Meno Serafe, più AVS... ecco cosa cambia dal nuovo anno",
-     "url": "https://www.tio.ch/svizzera/attualita/1969757/franchi-gennaio-cassa-avs-percento-traffico-cantone-malati-serafe-nuovo",
-     "quelle": "Ticinonline"
-    },
-    {
-     "titel": "Oggi in Svizzera",
-     "url": "https://www.swissinfo.ch/ita/comunita-degli-svizzeri-allestero/oggi-in-svizzera/92546964",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "Oggi in Svizzera",
-     "url": "https://www.swissinfo.ch/ita/comunita-degli-svizzeri-allestero/oggi-in-svizzera/92553766",
-     "quelle": "SWI swissinfo.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "betrug",
-   "traffic": 5000,
-   "traffic_text": "5000+",
-   "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
-   "news": [
-    {
-     "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
-     "url": "https://www.heise.de/news/Einschreiben-Quishing-Ausgekluegelte-Betrugsmaschen-zielen-auf-apoBank-Kunden-11563567.html",
-     "quelle": "heise online"
-    },
-    {
-     "titel": "Gefälschte Bankbriefe: Arzt verliert nach QR-Code-Betrug 40.000 Euro",
-     "url": "https://borncity.com/news/gefaelschte-bankbriefe-arzt-verliert-nach-qr-code-betrug-40-000-euro/",
-     "quelle": "BornCity"
-    },
-    {
-     "titel": "Firma im Enzkreis um knapp 200.000 Euro betrogen",
-     "url": "https://bnn.de/pforzheim/enzkreis/firma-im-enzkreis-um-knapp-200000-euro-betrogen",
-     "quelle": "Badische Neueste Nachrichten"
-    }
-   ]
-  },
-  {
-   "begriff": "novartis",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
-   "news": [
-    {
-     "titel": "Novartis Treats Aging As A Drug Discovery Method, Not A Product",
-     "url": "https://insights.citeline.com/in-vivo/innovation/metabolic/novartis-treats-aging-as-a-drug-discovery-method-not-a-product-2AXPETX25FBLFAWVAXWPUW3OVM/",
-     "quelle": "In Vivo"
-    },
-    {
-     "titel": "Novartis Autoimmune Disease Drug Misses Key Goal in Late-Stage Trial",
-     "url": "https://www.wsj.com/health/pharma/novartis-autoimmune-disease-drug-misses-key-goal-in-late-stage-trial-30d73868",
-     "quelle": "WSJ"
-    },
-    {
-     "titel": "Novartis (NOVN) VAYHIT1 Misses Its Primary Endpoint",
-     "url": "https://www.tradingview.com/news/tradingview:2055ec41455ca:0-novartis-novn-vayhit1-misses-its-primary-endpoint/",
-     "quelle": "TradingView"
     }
    ]
   }
@@ -1881,8 +1881,8 @@
     ]
    },
    "panne informatique hug": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Les HUG confrontés à une panne informatique, une cellule de crise activée",
@@ -1892,19 +1892,19 @@
     ]
    },
    "mittelschicht": {
-    "traffic": 500,
-    "gesehen": 1,
+    "traffic": 1000,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Rente: So viel benötigen Sie für ein Leben in der Mittelschicht",
-      "url": "https://www.capital.de/geld-versicherungen/rente--so-viel-benoetigen-sie-fuer-ein-leben-in-der-mittelschicht-37333716.html",
-      "quelle": "Capital.de"
+      "titel": "Deutschland: Wo Ihr Einkommen im bundesweiten Vergleich liegt",
+      "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-wo-ihr-einkommen-im-bundesweiten-vergleich-liegt/100261943.html",
+      "quelle": "Handelsblatt"
      }
     ]
    },
    "jagd": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Wenn es im Wald knallt – so verhalten Sie sich bei Jagd richtig",
@@ -1915,12 +1915,12 @@
    },
    "polarwirbel": {
     "traffic": 1000,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Die Februar-Falle: Nach dem Schmuddel-Weihnachten droht Deutschland ein Kälteschock wie 1956, 2012 und 2018",
-      "url": "https://www.daswetter.com/nachrichten/vorhersage/die-februar-falle-nach-dem-schmuddel-weihnachten-droht-deutschland-ein-kalteschock-wie-1956-2012-und.html",
-      "quelle": "Daswetter.com"
+      "titel": "24 Grad wärmer über dem Nordpol: Zweiter Polarwirbel-Kollaps Mitte Januar könnte den Eiswinter bringen",
+      "url": "https://www.berliner-zeitung.de/article/24-grad-waermer-ueber-dem-nordpol-zweiter-polarwirbel-kollaps-mitte-januar-koennte-den-eiswinter-bringen-10722088",
+      "quelle": "Berliner Zeitung"
      }
     ]
    },
@@ -1937,12 +1937,12 @@
    },
    "stadler": {
     "traffic": 500,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "Neues Innenleben, neue Technik: Stadler modernisiert 12 SOB FLIRT",
-      "url": "https://www.bahnonline.ch/93946/neues-innenleben-neue-technik-stadler-modernisiert-12-sob-flirt/",
-      "quelle": "Bahnonline.ch"
+      "titel": "Neue Sitze, Steckdosen, LED-Beleuchtung: Stadler modernisiert zwölf Züge der Südostbahn",
+      "url": "https://www.aargauerzeitung.ch/wirtschaft/ostschweiz/neue-sitze-steckdosen-led-beleuchtung-stadler-erneuert-zuege-der-suedostbahn-ld.4288579",
+      "quelle": "Aargauer Zeitung"
      }
     ]
    },
@@ -1965,6 +1965,61 @@
       "titel": "Meno Serafe, più AVS... ecco cosa cambia dal nuovo anno",
       "url": "https://www.tio.ch/svizzera/attualita/1969757/franchi-gennaio-cassa-avs-percento-traffico-cantone-malati-serafe-nuovo",
       "quelle": "Ticinonline"
+     }
+    ]
+   },
+   "lauberhornrennen": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
+      "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "miloš vučević": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Milos Vucevic and eight others arrested on suspicion of corruption and money laundering",
+      "url": "https://newsmaxbalkans.com/english/vesti/88818/milos-vucevic-and-eight-others-arrested-on-suspicion-of-corruption-and-money-laundering/vest",
+      "quelle": "Newsmax Balkans"
+     }
+    ]
+   },
+   "bern": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bettelei in Bern: Sicherheitsdirektor warnt vor Geld für Drahtzieher",
+      "url": "https://www.bernerzeitung.ch/bettelei-in-bern-ladenbetreiber-fordern-dass-die-stadt-handelt-479045681857",
+      "quelle": "Berner Zeitung"
+     }
+    ]
+   },
+   "mers": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "China confirms first Mers virus cases since 2015, including one death",
+      "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+      "quelle": "The Guardian"
+     }
+    ]
+   },
+   "le temps": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Genève en tête des accidents graves liés à l'alcool en Suisse en 2025",
+      "url": "https://www.20min.ch/fr/story/trafic-routier-alcool-au-volant-voici-les-cantons-ou-il-y-a-le-plus-d-accidents-103689314",
+      "quelle": "20 Minuten"
      }
     ]
    }
