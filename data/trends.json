@@ -1,10 +1,194 @@
 {
- "aktualisiert": "2026-12-21T11:06:14+00:00",
+ "aktualisiert": "2026-12-21T13:26:52+00:00",
  "aktuell": [
   {
-   "begriff": "betrug",
+   "begriff": "panne informatique hug",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 04:20:00 -0800",
+   "news": [
+    {
+     "titel": "Les HUG confrontés à une panne informatique, une cellule de crise activée",
+     "url": "https://www.letemps.ch/suisse/geneve/les-hug-confrontes-a-une-panne-informatique-depuis-cette-nuit-une-cellule-de-crise-activee",
+     "quelle": "Le Temps"
+    },
+    {
+     "titel": "Une panne informatique perturbe les blocs opératoires des HUG",
+     "url": "https://www.tdg.ch/hug-une-panne-informatique-perturbe-les-blocs-operatoires-835220857599",
+     "quelle": "Tribune de Genève"
+    },
+    {
+     "titel": "Panne informatique aux HUG : les blocs opératoires quasi paralysés à Genève",
+     "url": "https://www.20min.ch/fr/story/geneve-panne-informatique-aux-hug-la-chirurgie-est-entravee-103689384",
+     "quelle": "20 Minuten"
+    }
+   ]
+  },
+  {
+   "begriff": "mittelschicht",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
+   "news": [
+    {
+     "titel": "Rente: So viel benötigen Sie für ein Leben in der Mittelschicht",
+     "url": "https://www.capital.de/geld-versicherungen/rente--so-viel-benoetigen-sie-fuer-ein-leben-in-der-mittelschicht-37333716.html",
+     "quelle": "Capital.de"
+    },
+    {
+     "titel": "Deutschland: Wo Ihr Einkommen im bundesweiten Vergleich liegt",
+     "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-wo-ihr-einkommen-im-bundesweiten-vergleich-liegt/100261943.html",
+     "quelle": "Handelsblatt"
+    },
+    {
+     "titel": "Mittleres Einkommen in Deutschland: So hoch muss Ihr Gehalt sein, um es zu erreichen",
+     "url": "https://www.mainpost.de/geld-leben/gehalt/mittleres-einkommen-so-hoch-muss-ihr-gehalt-sein-um-es-zu-erreichen-30-108896016",
+     "quelle": "Main-Post"
+    }
+   ]
+  },
+  {
+   "begriff": "jagd",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
+   "news": [
+    {
+     "titel": "Wenn es im Wald knallt – so verhalten Sie sich bei Jagd richtig",
+     "url": "https://www.srf.ch/news/schweiz/jagdsaison-wenn-es-im-wald-ploetzlich-knallt-so-verhalten-sie-sich-richtig",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Waldspaziergang während der Jagdsaison: So bleibt es im Aargau sicher",
+     "url": "https://www.aargauerzeitung.ch/aargau/kanton-aargau/jagd-aargau-erklaert-regeln-fuer-spaziergaenge-im-wald-ld.4287921",
+     "quelle": "Aargauer Zeitung"
+    },
+    {
+     "titel": "Warum auch einige Wolfsschützer für den Abschuss sind",
+     "url": "https://bnn.de/nachrichten/baden-wuerttemberg/warum-auch-einige-wolfsschuetzer-fuer-den-abschuss-sind",
+     "quelle": "Badische Neueste Nachrichten"
+    }
+   ]
+  },
+  {
+   "begriff": "polarwirbel",
    "traffic": 1000,
    "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "titel": "Die Februar-Falle: Nach dem Schmuddel-Weihnachten droht Deutschland ein Kälteschock wie 1956, 2012 und 2018",
+     "url": "https://www.daswetter.com/nachrichten/vorhersage/die-februar-falle-nach-dem-schmuddel-weihnachten-droht-deutschland-ein-kalteschock-wie-1956-2012-und.html",
+     "quelle": "Daswetter.com"
+    },
+    {
+     "titel": "Polarwirbel-Kollaps: Im Jänner geht's so richtig rund",
+     "url": "https://www.oe24.at/a/polarwirbel-kollaps-im-jaenner-geht-s-so-richtig-rund-900143428",
+     "quelle": "oe24"
+    },
+    {
+     "titel": "24 Grad wärmer über dem Nordpol: Zweiter Polarwirbel-Kollaps Mitte Januar könnte den Eiswinter bringen",
+     "url": "https://www.berliner-zeitung.de/article/24-grad-waermer-ueber-dem-nordpol-zweiter-polarwirbel-kollaps-mitte-januar-koennte-den-eiswinter-bringen-10722088",
+     "quelle": "Berliner Zeitung"
+    }
+   ]
+  },
+  {
+   "begriff": "abfahrt",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "titel": "Nach zahlreichen Speed-Absagen zeichnen sich Tabubrüche ab",
+     "url": "https://www.blick.ch/sport/ski/nach-zahlreichen-speed-absagen-zeichnen-sich-tabuebrueche-ab/1q7l3jm",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Odermatt über die abgesagten Speedrennen: «Wenn man sieht, wie man heute gefahren ist …»",
+     "url": "https://www.watson.ch/sport/wintersport/606647437-marco-odermatt-ueber-den-riesenslalom-in-alta-badia",
+     "quelle": "Watson"
+    }
+   ]
+  },
+  {
+   "begriff": "stadler",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 03:30:00 -0800",
+   "news": [
+    {
+     "titel": "Neues Innenleben, neue Technik: Stadler modernisiert 12 SOB FLIRT",
+     "url": "https://www.bahnonline.ch/93946/neues-innenleben-neue-technik-stadler-modernisiert-12-sob-flirt/",
+     "quelle": "Bahnonline.ch"
+    },
+    {
+     "titel": "Stadler Rail-Aktie gesucht: Südostbahn beauftragt Modernisierung von Flirt-Zügen",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/stadler-rail-aktie-gesucht-suedostbahn-beauftragt-modernisierung-von-flirt-zuegen-1036848596",
+     "quelle": "Finanzen.ch"
+    },
+    {
+     "titel": "Für zweite Lebenshälfte: Südostbahn lässt zwölf Flirt-Züge erneuern",
+     "url": "https://www.rheintaler.ch/artikel/fuer-zweite-lebenshaelfte-suedostbahn-laesst-zwoelf-flirt-zuege-erneuern/",
+     "quelle": "Der Rheintaler"
+    }
+   ]
+  },
+  {
+   "begriff": "châtel",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 03:20:00 -0800",
+   "news": [
+    {
+     "titel": "Un restaurant sur les pistes des Portes-du-Soleil victime d’un incendie",
+     "url": "https://www.24heures.ch/portes-du-soleil-un-restaurant-ravage-par-les-flammes-721437629019",
+     "quelle": "24 Heures"
+    },
+    {
+     "titel": "Chatel : Incendie dans un chalet, les pompiers montent en télésiège",
+     "url": "https://www.laradioplus.com/news/locales/130073/chatel-incendie-chalet-pompiers-montent-telesiege",
+     "quelle": "La Radio Plus"
+    },
+    {
+     "titel": "Incendie du restaurant Les Portes du Soleil à Châtel : ce que l’on sait de l’origine du feu",
+     "url": "https://www.lemessager.fr/649361852/article/2026-12-21/incendie-du-restaurant-les-portes-du-soleil-chatel-ce-que-l-sait-de-l-origine-du",
+     "quelle": "Le Messager"
+    }
+   ]
+  },
+  {
+   "begriff": "svizzera",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 03:20:00 -0800",
+   "news": [
+    {
+     "titel": "Meno Serafe, più AVS... ecco cosa cambia dal nuovo anno",
+     "url": "https://www.tio.ch/svizzera/attualita/1969757/franchi-gennaio-cassa-avs-percento-traffico-cantone-malati-serafe-nuovo",
+     "quelle": "Ticinonline"
+    },
+    {
+     "titel": "Oggi in Svizzera",
+     "url": "https://www.swissinfo.ch/ita/comunita-degli-svizzeri-allestero/oggi-in-svizzera/92546964",
+     "quelle": "SWI swissinfo.ch"
+    },
+    {
+     "titel": "Oggi in Svizzera",
+     "url": "https://www.swissinfo.ch/ita/comunita-degli-svizzeri-allestero/oggi-in-svizzera/92553766",
+     "quelle": "SWI swissinfo.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "betrug",
+   "traffic": 5000,
+   "traffic_text": "5000+",
    "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
    "news": [
     {
@@ -18,16 +202,16 @@
      "quelle": "BornCity"
     },
     {
-     "titel": "Ehrenfriedersdorf: Frau fällt auf Betrugsmasche rein – 50.000 Euro weg",
-     "url": "https://www.freiepresse.de/erzgebirge/annaberg/ehrenfriedersdorf-frau-faellt-auf-betrugsmasche-rein-50-000-euro-weg-artikel14521966",
-     "quelle": "Freie Presse"
+     "titel": "Firma im Enzkreis um knapp 200.000 Euro betrogen",
+     "url": "https://bnn.de/pforzheim/enzkreis/firma-im-enzkreis-um-knapp-200000-euro-betrogen",
+     "quelle": "Badische Neueste Nachrichten"
     }
    ]
   },
   {
    "begriff": "novartis",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Mon, 21 Dec 2026 02:50:00 -0800",
    "news": [
     {
@@ -41,188 +225,9 @@
      "quelle": "WSJ"
     },
     {
-     "titel": "Novartis Suffers Another Setback in Blood Disorder Study",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/novartis-reports-disappointing-results-in-blood-disorder-study",
-     "quelle": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "begriff": "thomas eisele",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 02:30:00 -0800",
-   "news": [
-    {
-     "titel": "Migros ernennt Thomas Eisele zum neuen CEO",
-     "url": "https://www.srf.ch/news/wirtschaft/nachfolger-von-mario-irminger-migros-ernennt-thomas-eisele-zum-neuen-ceo",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Thomas Eisele (52) wird neuer Migros-Chef",
-     "url": "https://www.blick.ch/wirtschaft/thomas-eisele-52-wird-neuer-migros-chef/39ec0ej",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Vom Migros-Umbau an die Spitze: Thomas Eisele folgt auf Irminger",
-     "url": "https://www.20min.ch/story/migros-thomas-eisele-wird-neuer-ceo-und-folgt-auf-mario-irminger-103689342",
-     "quelle": "20 Minuten"
-    }
-   ]
-  },
-  {
-   "begriff": "zugspitze",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 02:20:00 -0800",
-   "news": [
-    {
-     "titel": "Retter und Bergsteiger hängen am Seil – dann passiert das Unglück",
-     "url": "https://www.20min.ch/story/zugspitze-retter-und-bergsteiger-haengen-am-seil-dann-passiert-das-unglueck-103689278",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Zugspitze: Bergsteiger übernachten in Nordwand – Rettungsdrama",
-     "url": "https://www.bild.de/news/ausland/zugspitze-bergsteiger-uebernachten-in-nordwand-rettungsdrama-6b28cd588046f03a1d38f5fc",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "Verletzte bei Taubergung an der Zugspitze",
-     "url": "https://tirol.orf.at/stories/3384519/",
-     "quelle": "tirol.ORF.at"
-    }
-   ]
-  },
-  {
-   "begriff": "eisbär",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 01:30:00 -0800",
-   "news": [
-    {
-     "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
-     "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Eisbären in Island unterwegs: Jungtier erschossen",
-     "url": "https://www.watson.ch/international/tier/834082311-eisbaeren-in-island-unterwegs-jungtier-erschossen",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "Eisbären in Island gesichtet: Jungtier erschossen, Jagd auf Muttertier",
-     "url": "https://www.gmx.ch/magazine/wissen/tiere/eisbaeren-island-grundsaetzlich-getoetet-43072948",
-     "quelle": "GMX"
-    }
-   ]
-  },
-  {
-   "begriff": "goldpreis",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 01:10:00 -0800",
-   "news": [
-    {
-     "titel": "Stärkster Jahresverlust seit 2013 droht: Goldpreis kämpft um Erholung vor wichtigen US-Inflationsdaten",
-     "url": "https://www.finanzen.net/nachricht/rohstoffe/goldpreis-und-oelpreis-staerkster-jahresverlust-seit-2013-droht-goldpreis-kaempft-um-erholung-vor-wichtigen-us-inflationsdaten-16126736",
-     "quelle": "Finanzen.net"
-    },
-    {
-     "titel": "Findet Gold 2027 zu altem Glanz zurück?",
-     "url": "https://www.swissinfo.ch/ger/findet-gold-2027-zu-altem-glanz-zur%C3%BCck%3F/92577348",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "Goldpreis stabilisiert sich: Anstehende US-Inflationsdaten im Fokus",
-     "url": "https://www.finanzen.ch/nachrichten/rohstoffe/goldpreis-stabilisiert-sich-anstehende-us-inflationsdaten-im-fokus-1036848471",
-     "quelle": "finanzen.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "lance henriksen",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 01:10:00 -0800",
-   "news": [
-    {
-     "titel": "Lance Henriksen, Star of ‘Aliens,’ ‘Millennium,’ Dies at 86",
-     "url": "https://variety.com/2026/film/news/lance-henriksen-dead-aliens-millennium-1236981004/",
-     "quelle": "Variety"
-    },
-    {
-     "titel": "Lance Henriksen, prolific actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
-     "url": "https://www.nbcnews.com/pop-culture/movies/lance-henriksen-prolific-actor-aliens-millennium-dies-86-rcna615752",
-     "quelle": "NBC News"
-    },
-    {
-     "titel": "Lance Henriksen: a life in pictures",
-     "url": "https://www.theguardian.com/film/gallery/2026/dec/21/lance-henriksen-a-life-in-pictures",
-     "quelle": "The Guardian"
-    }
-   ]
-  },
-  {
-   "begriff": "bank",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "Banks ‘race against time’ to keep your money safe from AI-powered cyberattacks",
-     "url": "https://www.cnn.com/2026/12/21/economy/banks-ai-encryption-protections",
-     "quelle": "CNN"
-    },
-    {
-     "titel": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
-     "url": "https://finance.yahoo.com/economy/policy/articles/even-central-bankers-urging-people-220459469.html",
-     "quelle": "Yahoo Finance"
-    },
-    {
-     "titel": "Exclusive | Banks Facing AI-Fueled Cyberattacks Suspected From China, State Actors",
-     "url": "https://www.wsj.com/finance/banking/banks-facing-ai-fueled-cyberattacks-suspected-from-china-state-actors-043d9930",
-     "quelle": "WSJ"
-    }
-   ]
-  },
-  {
-   "begriff": "frédéric vasseur",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "Ferrari legend backs Horner to replace Vasseur on one crucial condition",
-     "url": "https://www.gpblog.com/en/news/horner-tipped-to-take-charge-at-ferrari-under-one-crucial-condition",
-     "quelle": "GPblog"
-    },
-    {
-     "titel": "Where Christian Horner could return to F1 and why it’s not so straightforward",
-     "url": "https://www.planetf1.com/news/christian-horner-f1-return-options-red-bull-exit",
-     "quelle": "PlanetF1"
-    },
-    {
-     "titel": "Johnny Herbert: Antonello Coletta the man for Ferrari top job, Christian Horner has too much baggage",
-     "url": "https://www.grandprix247.com/f1-opinion/johnny-herbert-christian-horner-has-too-much-baggage-antonello-coletta-the-man-for-the-ferrari-top-job",
-     "quelle": "grandprix247"
-    }
-   ]
-  },
-  {
-   "begriff": "grüne schweiz",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "Grüne wollen neue Verbrenner und fossile Heizungen ab 2035 verbieten",
-     "url": "https://www.tagesanzeiger.ch/gruene-lancieren-initiative-gegen-verbrenner-und-oelheizungen-347539719282",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Grüne Schweiz lancieren Initiative gegen das Verbrennerauto",
-     "url": "https://www.streetlife.ch/artikel/gruene-forcieren-den-kampf-gegen-das-verbrennerauto-neue-initiative-lanciert",
-     "quelle": "Streetlife.ch"
+     "titel": "Novartis (NOVN) VAYHIT1 Misses Its Primary Endpoint",
+     "url": "https://www.tradingview.com/news/tradingview:2055ec41455ca:0-novartis-novn-vayhit1-misses-its-primary-endpoint/",
+     "quelle": "TradingView"
     }
    ]
   }
@@ -1821,8 +1826,8 @@
     ]
    },
    "betrug": {
-    "traffic": 1000,
-    "gesehen": 1,
+    "traffic": 5000,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Quishing per Einschreiben: Betrüger verschicken gefälschte Bank-Schreiben",
@@ -1832,8 +1837,8 @@
     ]
    },
    "novartis": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 1000,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Novartis Treats Aging As A Drug Discovery Method, Not A Product",
@@ -1872,6 +1877,94 @@
       "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
       "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
       "quelle": "Tages-Anzeiger"
+     }
+    ]
+   },
+   "panne informatique hug": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Les HUG confrontés à une panne informatique, une cellule de crise activée",
+      "url": "https://www.letemps.ch/suisse/geneve/les-hug-confrontes-a-une-panne-informatique-depuis-cette-nuit-une-cellule-de-crise-activee",
+      "quelle": "Le Temps"
+     }
+    ]
+   },
+   "mittelschicht": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Rente: So viel benötigen Sie für ein Leben in der Mittelschicht",
+      "url": "https://www.capital.de/geld-versicherungen/rente--so-viel-benoetigen-sie-fuer-ein-leben-in-der-mittelschicht-37333716.html",
+      "quelle": "Capital.de"
+     }
+    ]
+   },
+   "jagd": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wenn es im Wald knallt – so verhalten Sie sich bei Jagd richtig",
+      "url": "https://www.srf.ch/news/schweiz/jagdsaison-wenn-es-im-wald-ploetzlich-knallt-so-verhalten-sie-sich-richtig",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "polarwirbel": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Die Februar-Falle: Nach dem Schmuddel-Weihnachten droht Deutschland ein Kälteschock wie 1956, 2012 und 2018",
+      "url": "https://www.daswetter.com/nachrichten/vorhersage/die-februar-falle-nach-dem-schmuddel-weihnachten-droht-deutschland-ein-kalteschock-wie-1956-2012-und.html",
+      "quelle": "Daswetter.com"
+     }
+    ]
+   },
+   "abfahrt": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nach zahlreichen Speed-Absagen zeichnen sich Tabubrüche ab",
+      "url": "https://www.blick.ch/sport/ski/nach-zahlreichen-speed-absagen-zeichnen-sich-tabuebrueche-ab/1q7l3jm",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "stadler": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Neues Innenleben, neue Technik: Stadler modernisiert 12 SOB FLIRT",
+      "url": "https://www.bahnonline.ch/93946/neues-innenleben-neue-technik-stadler-modernisiert-12-sob-flirt/",
+      "quelle": "Bahnonline.ch"
+     }
+    ]
+   },
+   "châtel": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Un restaurant sur les pistes des Portes-du-Soleil victime d’un incendie",
+      "url": "https://www.24heures.ch/portes-du-soleil-un-restaurant-ravage-par-les-flammes-721437629019",
+      "quelle": "24 Heures"
+     }
+    ]
+   },
+   "svizzera": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Meno Serafe, più AVS... ecco cosa cambia dal nuovo anno",
+      "url": "https://www.tio.ch/svizzera/attualita/1969757/franchi-gennaio-cassa-avs-percento-traffico-cantone-malati-serafe-nuovo",
+      "quelle": "Ticinonline"
      }
     ]
    }
