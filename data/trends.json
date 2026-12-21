@@ -1,233 +1,201 @@
 {
- "aktualisiert": "2026-12-21T17:03:56+00:00",
+ "aktualisiert": "2026-12-21T19:10:17+00:00",
  "aktuell": [
   {
-   "begriff": "adrian sutil",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 07:50:00 -0800",
-   "news": [
-    {
-     "titel": "Former F1 driver could face prison sentence over alleged luxury car fraud",
-     "url": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
-     "quelle": "Crash.net"
-    },
-    {
-     "titel": "Alexander Zverev caught up in fresh courtroom drama that could lead to substantial jail term",
-     "url": "https://www.tennis365.com/tennis-news/alexander-zverev-courtroom-drama-jail-term-adrian-sutil",
-     "quelle": "Tennis365"
-    },
-    {
-     "titel": "Former Formula 1 driver goes on trial in scandal that also involves Zverev and Hülkenberg",
-     "url": "https://www.dukagjini.com/en/2026/12/formula-1-driver-trial-scandal-involves-zverev-hulkenberg/",
-     "quelle": "www.dukagjini.com"
-    }
-   ]
-  },
-  {
-   "begriff": "la france a un incroyable talent",
+   "begriff": "amriswil",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 07:50:00 -0800",
+   "seit": "Mon, 21 Dec 2026 11:00:00 -0800",
    "news": [
     {
-     "titel": "«La France a un incroyable talent» : Diane Lou et Yoan annulent leur participation à la finale",
-     "url": "https://www.20min.ch/fr/story/m6-la-france-a-un-incroyable-talent-le-duo-neuchatelois-renonce-103689396",
-     "quelle": "20 Minuten"
+     "titel": "19-Jähriger rast mit 110 km/h innerorts durch Amriswil TG",
+     "url": "https://www.swissinfo.ch/ger/19-j%C3%A4hriger-rast-mit-110-km%2Fh-innerorts-durch-amriswil-tg/92578158",
+     "quelle": "SWI swissinfo.ch"
     },
     {
-     "titel": "Duo YDiL: Forfait pour la finale de 'Incroyable Talent' après une blessure",
-     "url": "https://www.lematin.ch/story/incroyable-talent-sur-m6-les-voltigeurs-neuchatelois-declarent-forfait-pour-la-finale-103689376",
-     "quelle": "Le Matin"
+     "titel": "Amriswil TG: Raser mit 110 km/h innerorts – Ausweis weg",
+     "url": "https://www.nau.ch/ort/amriswil/amriswil-tg-raser-mit-110-kmh-innerorts-ausweis-weg-67218079",
+     "quelle": "Nau.ch"
     },
     {
-     "titel": "«La France a un incroyable talent»: terrible coup dur pour le duo chaux-de-fonnier Ydil",
-     "url": "https://www.arcinfo.ch/neuchatel-canton/montagnes/la-chaux-de-fonds/la-france-a-un-incroyable-talent-terrible-coup-dur-pour-le-duo-chaux-de-fonnier-ydil-1526390",
-     "quelle": "ArcInfo"
+     "titel": "19-Jähriger rast mit 110 km/h innerorts durch Amriswil TG",
+     "url": "https://www.radiocentral.ch/news/international/19-jaehriger-rast-mit-110-kmh-innerorts-durch-amriswil-tg-166321225",
+     "quelle": "Radio Central"
     }
    ]
   },
   {
-   "begriff": "nachrichten",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "begriff": "hockey club sierre",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 10:50:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "feu",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 10:40:00 -0800",
    "news": [
     {
-     "titel": "Kanton Aargau: Postauto baut sein Angebot im Aargau aus",
-     "url": "https://aarauer-nachrichten.ch/ort/aarau/kanton-aargau-postauto-baut-sein-angebot-im-aargau-aus-67218219",
-     "quelle": "Aarauer Nachrichten"
+     "titel": "Un feu de maison détruit en partie un pavillon dans une commune située près de Parthenay en Deux-Sèvres",
+     "url": "https://www.ouest-france.fr/faits-divers/incendie/un-feu-de-maison-detruit-en-partie-un-pavillon-dans-une-commune-situee-pres-de-parthenay-en-deux-sevres-abd50470-fd5f-11f1-a606-fb5dc38b9a4b",
+     "quelle": "Ouest-France"
     },
     {
-     "titel": "Winterfahrplan: Trainingslager in Spanien und ein Testspiel",
-     "url": "https://www.fcsg.ch/pages/news/winterfahrplan",
-     "quelle": "FC St. Gallen"
+     "titel": "Une maison partiellement détruite par un incendie à La Peyratte",
+     "url": "https://www.lanouvellerepublique.fr/deux-sevres/commune/la-peyratte/une-maison-partiellement-detruite-par-un-incendie-a-la-peyratte-1797875882",
+     "quelle": "lanouvellerepublique.fr"
     },
     {
-     "titel": "FC St.Gallen absolviert Trainingslager in Andalusien",
-     "url": "https://st-galler-nachrichten.ch/sport/fussball/fc-stgallen-absolviert-trainingslager-in-andalusien-67218175",
-     "quelle": "St. Galler Nachrichten"
+     "titel": "« Une partie de la maison est partie en fumée » : une habitation prend feu près de Parthenay : des animaux morts, les locataires relogés",
+     "url": "https://www.ouest-france.fr/faits-divers/incendie/une-bonne-partie-de-la-maison-est-en-fumee-une-habitation-prend-feu-pres-de-parthenay-des-animaux-morts-les-locataires-reloges-fbd30448-fd66-11f1-ac39-07ca3283b1bc",
+     "quelle": "Ouest-France"
     }
    ]
   },
   {
-   "begriff": "christian eichner",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "begriff": "discarica",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 10:40:00 -0800",
    "news": [
     {
-     "titel": "Der neue FCB-Trainer steht schon bereit",
-     "url": "https://www.blick.ch/sport/fussball/superleague/christian-eichner-wird-ex-ksc-trainer-jokanovic-nachfolger/m6g40pm",
+     "titel": "Discarica abusiva di 2.000 metri quadrati sequestrata a Laces",
+     "url": "https://www.telepacetrento.it/2026/12/21/discarica-abusiva-di-2-000-metri-quadrati-sequestrata-a-laces/",
+     "quelle": "Telepace Trento"
+    },
+    {
+     "titel": "Discarica di rifiuti pericolosi a Laces. Sull'area anche animali d'allevamento",
+     "url": "https://www.rainews.it/tgr/bolzano/articoli/2026/12/discarica-di-rifiuti-pericolosi-a-laces-sullarea-anche-animali-dallervamento-2a482c47-4b41-42c8-a575-d4f2a49c3747.html",
+     "quelle": "RaiNews"
+    },
+    {
+     "titel": "Alto Adige, discarica abusiva con auto e trattori fuori uso ma anche cavalli, capre e mucche al pascolo: «Rifiuti pericolosi stoccati senza licenza»",
+     "url": "https://corrieredellaltoadige.corriere.it/notizie/cronaca/26_dicembre_21/alto-adige-discarica-abusiva-con-auto-e-trattori-fuori-uso-ma-anche-cavalli-capre-e-mucche-al-pascolo-rifiuti-pericolosi-f13268d1-fd24-469a-ad0f-370168004xlk.shtml",
+     "quelle": "Corriere Alto Adige"
+    }
+   ]
+  },
+  {
+   "begriff": "horoskop",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 10:20:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "rio ave – benfica",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
+   "news": [
+    {
+     "titel": "Rio Ave-Benfica: águias tentam 'pressionar' dragões",
+     "url": "https://www.abola.pt/futebol/jogo/rio-ave-benfica-11216383/liveblog",
+     "quelle": "A Bola"
+    },
+    {
+     "titel": "Marco Silva assegura “zero pensamento” no dérbi antes do Rio Ave",
+     "url": "https://www.correiodamanhacanada.com/marco-silva-assegura-zero-pensamento-no-derbi-antes-do-rio-ave/",
+     "quelle": "Correio da Manhã Canadá"
+    },
+    {
+     "titel": "Ouça o relato do Rio Ave-Benfica na CM Rádio",
+     "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-rio-ave-benfica-na-cm-radio",
+     "quelle": "Record"
+    }
+   ]
+  },
+  {
+   "begriff": "stadion",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
+   "news": [
+    {
+     "titel": "Der Slalom von Alta Badia live im Ticker",
+     "url": "https://www.blick.ch/sport/ski/slalom-von-alta-badia-live-im-ticker/p6vff13",
      "quelle": "Blick"
     },
     {
-     "titel": "Sturm Graz entscheidet sich wohl gegen Eichner: Kommt der FC Basel jetzt zum Zug?",
-     "url": "https://www.bzbasel.ch/sport/fc-basel/sturm-graz-entscheidet-sich-gegen-eichner-kommt-der-fc-basel-jetzt-zum-zug-ld.4288195",
-     "quelle": "bz Basel"
+     "titel": "Lastwagenfahrerin bewegt vom Abschied",
+     "url": "https://www.blick.ch/schweiz/ostschweiz/thurgau/lastwagenfahrerin-bewegt-vom-abschied/91rlp2n",
+     "quelle": "Blick"
     },
     {
-     "titel": "Der FCB-Trainer will weitermachen – aber vom Technischen Direktor kommt kein Bekenntnis",
-     "url": "https://www.srf.ch/play/tv/sport-clip/video/der-fcb-trainer-will-weitermachen---aber-vom-technischen-direktor-kommt-kein-bekenntnis?urn=urn:srf:video:d85fa1e5-388c-4faa-ae75-5f857c473cdd",
-     "quelle": "SRF"
+     "titel": "Ski: Andri Ragettli erfüllt sich Traum und baut eigenen Snowpark",
+     "url": "https://www.blick.ch/sport/wintersport/ski-freestyle/ski-andri-ragettli-erfuellt-sich-traum-und-baut-eigenen-snowpark/st9flcp",
+     "quelle": "Blick"
     }
    ]
   },
   {
-   "begriff": "schneesturm",
+   "begriff": "bauer sucht frau (rtl)",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
    "news": [
     {
-     "titel": "Flugstopp in Seattle, Hunderttausende ohne Strom: Sturm vor Weihnachten",
-     "url": "https://www.20min.ch/story/schneesturm-im-nordwesten-der-usa-flugstopp-und-stromausfaelle-103689383",
-     "quelle": "20 Minuten"
+     "titel": "Bauer sucht Frau 2026: Verlobungs-Hammer beim Wiedersehen! Matthias steckt Sandra einen Ring an",
+     "url": "https://www.rtl.de/sendungen/bauer-sucht-frau/bauer-sucht-frau-2026-verlobungs-hammer-beim-wiedersehen-matthias-steckt-sandra-einen-ring-an-id31662775.html",
+     "quelle": "RTL.de"
     },
     {
-     "titel": "Wintersturm kurz vor Weihnachten: Fast 500'000 Haushalte an US-Westküste ohne Strom",
-     "url": "https://www.tagesanzeiger.ch/wintersturm-usa-schneefall-stoppt-fluege-in-seattle-946988839024",
-     "quelle": "Tages-Anzeiger"
+     "titel": "\"Bauer sucht Frau\"-Paar verlobt sich beim Wiedersehen",
+     "url": "https://www.t-online.de/unterhaltung/tv/id_101587602/-bauer-sucht-frau-auf-rtl-paar-verlobt-sich-beim-wiedersehen.html",
+     "quelle": "T-Online"
     },
     {
-     "titel": "Winterchaos in den USA vor Weihnachten - Schneesturm legt Flughafen Seattle lahm",
-     "url": "https://ch.wetter.com/news/winterchaos-in-den-usa-vor-weihnachten-schneesturm-legt-flughafen-seattle-lahm_aid_6b292f74355540f09400c470.html",
-     "quelle": "wetter.com"
+     "titel": "\"Bauer sucht Frau\": Erst muss Tanja im Hotel schlafen, dann folgt die Abfuhr",
+     "url": "https://www.prisma.de/news/tv/Bauer-sucht-Frau-Erst-muss-Tanja-im-Hotel-schlafen-dann-folgt-die-Abfuhr,58607712",
+     "quelle": "Prisma"
     }
    ]
   },
   {
-   "begriff": "mikaela shiffrin",
+   "begriff": "verletzt",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 07:30:00 -0800",
+   "seit": "Mon, 21 Dec 2026 09:50:00 -0800",
    "news": [
     {
-     "titel": "Mikaela Shiffrin to Skip Night Slalom World Cup at Courchevel, France",
-     "url": "https://snowbrains.com/mikaela-shiffrin-to-skip-night-slalom-world-cup-at-courchevel-2026/",
-     "quelle": "SnowBrains"
+     "titel": "Mühlhausen (Thüringen): 17-Jähriger sticht in Schule Menschen nieder",
+     "url": "https://www.bild.de/regional/thueringen/muehlhausen-thueringen-17-jaehriger-sticht-in-schule-menschen-nieder-6b29304a9418357c2b2fb5ba",
+     "quelle": "BILD"
     },
     {
-     "titel": "Serena Williams, Simone Biles, Mikaela Shiffrin & Lindsey Vonn's omission leads Rennae Stubbs to blast Michael Jordan, Tom Brady-led GOAT list",
-     "url": "https://www.sportskeeda.com/tennis/news-serena-williams-simone-biles-mikaela-shiffrin-lindsey-vonn-s-omission-leads-rennae-stubbs-blast-michael-jordan-tom-brady-led-goat-list",
-     "quelle": "Sportskeeda"
-    },
-    {
-     "titel": "Licensable picture: Carlos Tevez's Farewell Match",
-     "url": "https://www.reutersconnect.com/item/carlos-tevezs-farewell-match/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wwNE5aQVA",
-     "quelle": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "begriff": "island eisbären",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 07:00:00 -0800",
-   "news": [
-    {
-     "titel": "Eisbärin und Junges in Island erschossen – dabei hätte das Gesetz eine Umsiedlung erlaubt",
-     "url": "https://www.20min.ch/story/nordwesten-zwei-eisbaeren-in-island-entdeckt-und-abgeschossen-103689365",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Nordatlantik-Insel: Nach Jungtier auch zweiter Eisbär in Island erschossen",
-     "url": "https://www.zeit.de/news/2026-12/21/nach-jungtier-auch-zweiter-eisbaer-in-island-erschossen",
+     "titel": "Mühlhausen: 17-Jähriger wird nach Gewalttat an Thüringer Grundschule festgenommen",
+     "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen",
      "quelle": "DIE ZEIT"
     },
     {
-     "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
-     "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
-     "quelle": "Tages-Anzeiger"
-    }
-   ]
-  },
-  {
-   "begriff": "lauberhornrennen",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 06:40:00 -0800",
-   "news": [
-    {
-     "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/nidwaldner-nimmts-mit-fassung-odermatts-fazit-zu-groeden-alta-badia-gruisig",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Nach zahlreichen Speed-Absagen zeichnen sich Tabubrüche ab",
-     "url": "https://www.blick.ch/sport/ski/nach-zahlreichen-speed-absagen-zeichnen-sich-tabuebrueche-ab/1q7l3jm",
+     "titel": "Thüringen: Drei Verletzte bei Gewalttat an Schule",
+     "url": "https://www.blick.ch/ausland/thueringen-zwei-kinder-und-vater-an-grundschule-verletzt/epg4cez",
      "quelle": "Blick"
-    },
-    {
-     "titel": "Odermatt über die abgesagten Speedrennen: «Wenn man sieht, wie man heute gefahren ist …»",
-     "url": "https://www.watson.ch/sport/wintersport/606647437-marco-odermatt-ueber-den-riesenslalom-in-alta-badia",
-     "quelle": "Watson"
     }
    ]
   },
   {
-   "begriff": "glarus",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 06:30:00 -0800",
+   "begriff": "boris becker",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 09:30:00 -0800",
    "news": [
     {
-     "titel": "Sachbeschädigungen in Tiefgarage und Gebäude – Zeu-genaufruf",
-     "url": "https://www.glarus24.ch/artikel/sachbeschaedigungen-in-tiefgarage-und-gebaeude-zeu-genaufruf-2445984",
-     "quelle": "Glarus24"
+     "titel": "Boris Becker: Geplante Augen-OP sorgt für blaues Auge",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/boris-becker-geplante-augen-op-sorgt-fuer-blaues-auge-6b28ecb2b95cbfb855ace5e5",
+     "quelle": "BILD"
     },
     {
-     "titel": "Glarus: Unbekannte beschädigen Fahrzeuge und Gebäude",
-     "url": "https://imticker.ch/glarus-unbekannte-beschaedigen-fahrzeuge-und-gebaeude/",
-     "quelle": "imTicker"
+     "titel": "«Als hätte ich gegen Mike Tyson geboxt»: Boris Becker hatte OP",
+     "url": "https://www.20min.ch/story/boris-becker-bestaetigt-geplante-augen-op-in-mailand-103689430",
+     "quelle": "20 Minuten"
     },
     {
-     "titel": "Oberputz über Autos gekippt und Löcher in Wände gebohrt: Polizei sucht Zeugen",
-     "url": "https://polizei.news/2026/12/21/oberputz-ueber-autos-gekippt-und-loecher-in-waende-gebohrt-polizei-sucht-zeugen/",
-     "quelle": "Polizei.news"
-    }
-   ]
-  },
-  {
-   "begriff": "miloš vučević",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 06:20:00 -0800",
-   "news": [
-    {
-     "titel": "Milos Vucevic and eight others arrested on suspicion of corruption and money laundering",
-     "url": "https://newsmaxbalkans.com/english/vesti/88818/milos-vucevic-and-eight-others-arrested-on-suspicion-of-corruption-and-money-laundering/vest",
-     "quelle": "Newsmax Balkans"
-    },
-    {
-     "titel": "Former Serbian Prime Minister Vučević detained on suspicion of corruption",
-     "url": "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption",
-     "quelle": "Бабель"
-    },
-    {
-     "titel": "How from the arrest of Miloš Vucevic to justice",
-     "url": "https://vreme.com/en/komentar/milos-vucevic-hapsenje-pravosudje-pravo-pravda/",
-     "quelle": "vreme.com"
+     "titel": "Aus Boris Beckers „Sicht“ alles gut verlaufen",
+     "url": "https://www.stern.de/lifestyle/leute/boris-becker--geplante-augenoperation-in-mailand-gut-verlaufen-38730996.html",
+     "quelle": "STERN.de"
     }
    ]
   }
@@ -2108,6 +2076,104 @@
       "titel": "Sachbeschädigungen in Tiefgarage und Gebäude – Zeu-genaufruf",
       "url": "https://www.glarus24.ch/artikel/sachbeschaedigungen-in-tiefgarage-und-gebaeude-zeu-genaufruf-2445984",
       "quelle": "Glarus24"
+     }
+    ]
+   },
+   "amriswil": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "19-Jähriger rast mit 110 km/h innerorts durch Amriswil TG",
+      "url": "https://www.swissinfo.ch/ger/19-j%C3%A4hriger-rast-mit-110-km%2Fh-innerorts-durch-amriswil-tg/92578158",
+      "quelle": "SWI swissinfo.ch"
+     }
+    ]
+   },
+   "hockey club sierre": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": []
+   },
+   "feu": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Un feu de maison détruit en partie un pavillon dans une commune située près de Parthenay en Deux-Sèvres",
+      "url": "https://www.ouest-france.fr/faits-divers/incendie/un-feu-de-maison-detruit-en-partie-un-pavillon-dans-une-commune-situee-pres-de-parthenay-en-deux-sevres-abd50470-fd5f-11f1-a606-fb5dc38b9a4b",
+      "quelle": "Ouest-France"
+     }
+    ]
+   },
+   "discarica": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Discarica abusiva di 2.000 metri quadrati sequestrata a Laces",
+      "url": "https://www.telepacetrento.it/2026/12/21/discarica-abusiva-di-2-000-metri-quadrati-sequestrata-a-laces/",
+      "quelle": "Telepace Trento"
+     }
+    ]
+   },
+   "horoskop": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": []
+   },
+   "rio ave – benfica": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Rio Ave-Benfica: águias tentam 'pressionar' dragões",
+      "url": "https://www.abola.pt/futebol/jogo/rio-ave-benfica-11216383/liveblog",
+      "quelle": "A Bola"
+     }
+    ]
+   },
+   "stadion": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Der Slalom von Alta Badia live im Ticker",
+      "url": "https://www.blick.ch/sport/ski/slalom-von-alta-badia-live-im-ticker/p6vff13",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "bauer sucht frau (rtl)": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bauer sucht Frau 2026: Verlobungs-Hammer beim Wiedersehen! Matthias steckt Sandra einen Ring an",
+      "url": "https://www.rtl.de/sendungen/bauer-sucht-frau/bauer-sucht-frau-2026-verlobungs-hammer-beim-wiedersehen-matthias-steckt-sandra-einen-ring-an-id31662775.html",
+      "quelle": "RTL.de"
+     }
+    ]
+   },
+   "verletzt": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Mühlhausen (Thüringen): 17-Jähriger sticht in Schule Menschen nieder",
+      "url": "https://www.bild.de/regional/thueringen/muehlhausen-thueringen-17-jaehriger-sticht-in-schule-menschen-nieder-6b29304a9418357c2b2fb5ba",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "boris becker": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Boris Becker: Geplante Augen-OP sorgt für blaues Auge",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/boris-becker-geplante-augen-op-sorgt-fuer-blaues-auge-6b28ecb2b95cbfb855ace5e5",
+      "quelle": "BILD"
      }
     ]
    }
