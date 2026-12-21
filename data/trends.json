@@ -1,10 +1,171 @@
 {
- "aktualisiert": "2026-12-21T15:09:12+00:00",
+ "aktualisiert": "2026-12-21T17:03:56+00:00",
  "aktuell": [
   {
-   "begriff": "lauberhornrennen",
+   "begriff": "adrian sutil",
    "traffic": 200,
    "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "Former F1 driver could face prison sentence over alleged luxury car fraud",
+     "url": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+     "quelle": "Crash.net"
+    },
+    {
+     "titel": "Alexander Zverev caught up in fresh courtroom drama that could lead to substantial jail term",
+     "url": "https://www.tennis365.com/tennis-news/alexander-zverev-courtroom-drama-jail-term-adrian-sutil",
+     "quelle": "Tennis365"
+    },
+    {
+     "titel": "Former Formula 1 driver goes on trial in scandal that also involves Zverev and Hülkenberg",
+     "url": "https://www.dukagjini.com/en/2026/12/formula-1-driver-trial-scandal-involves-zverev-hulkenberg/",
+     "quelle": "www.dukagjini.com"
+    }
+   ]
+  },
+  {
+   "begriff": "la france a un incroyable talent",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "«La France a un incroyable talent» : Diane Lou et Yoan annulent leur participation à la finale",
+     "url": "https://www.20min.ch/fr/story/m6-la-france-a-un-incroyable-talent-le-duo-neuchatelois-renonce-103689396",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Duo YDiL: Forfait pour la finale de 'Incroyable Talent' après une blessure",
+     "url": "https://www.lematin.ch/story/incroyable-talent-sur-m6-les-voltigeurs-neuchatelois-declarent-forfait-pour-la-finale-103689376",
+     "quelle": "Le Matin"
+    },
+    {
+     "titel": "«La France a un incroyable talent»: terrible coup dur pour le duo chaux-de-fonnier Ydil",
+     "url": "https://www.arcinfo.ch/neuchatel-canton/montagnes/la-chaux-de-fonds/la-france-a-un-incroyable-talent-terrible-coup-dur-pour-le-duo-chaux-de-fonnier-ydil-1526390",
+     "quelle": "ArcInfo"
+    }
+   ]
+  },
+  {
+   "begriff": "nachrichten",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Kanton Aargau: Postauto baut sein Angebot im Aargau aus",
+     "url": "https://aarauer-nachrichten.ch/ort/aarau/kanton-aargau-postauto-baut-sein-angebot-im-aargau-aus-67218219",
+     "quelle": "Aarauer Nachrichten"
+    },
+    {
+     "titel": "Winterfahrplan: Trainingslager in Spanien und ein Testspiel",
+     "url": "https://www.fcsg.ch/pages/news/winterfahrplan",
+     "quelle": "FC St. Gallen"
+    },
+    {
+     "titel": "FC St.Gallen absolviert Trainingslager in Andalusien",
+     "url": "https://st-galler-nachrichten.ch/sport/fussball/fc-stgallen-absolviert-trainingslager-in-andalusien-67218175",
+     "quelle": "St. Galler Nachrichten"
+    }
+   ]
+  },
+  {
+   "begriff": "christian eichner",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Der neue FCB-Trainer steht schon bereit",
+     "url": "https://www.blick.ch/sport/fussball/superleague/christian-eichner-wird-ex-ksc-trainer-jokanovic-nachfolger/m6g40pm",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Sturm Graz entscheidet sich wohl gegen Eichner: Kommt der FC Basel jetzt zum Zug?",
+     "url": "https://www.bzbasel.ch/sport/fc-basel/sturm-graz-entscheidet-sich-gegen-eichner-kommt-der-fc-basel-jetzt-zum-zug-ld.4288195",
+     "quelle": "bz Basel"
+    },
+    {
+     "titel": "Der FCB-Trainer will weitermachen – aber vom Technischen Direktor kommt kein Bekenntnis",
+     "url": "https://www.srf.ch/play/tv/sport-clip/video/der-fcb-trainer-will-weitermachen---aber-vom-technischen-direktor-kommt-kein-bekenntnis?urn=urn:srf:video:d85fa1e5-388c-4faa-ae75-5f857c473cdd",
+     "quelle": "SRF"
+    }
+   ]
+  },
+  {
+   "begriff": "schneesturm",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Flugstopp in Seattle, Hunderttausende ohne Strom: Sturm vor Weihnachten",
+     "url": "https://www.20min.ch/story/schneesturm-im-nordwesten-der-usa-flugstopp-und-stromausfaelle-103689383",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Wintersturm kurz vor Weihnachten: Fast 500'000 Haushalte an US-Westküste ohne Strom",
+     "url": "https://www.tagesanzeiger.ch/wintersturm-usa-schneefall-stoppt-fluege-in-seattle-946988839024",
+     "quelle": "Tages-Anzeiger"
+    },
+    {
+     "titel": "Winterchaos in den USA vor Weihnachten - Schneesturm legt Flughafen Seattle lahm",
+     "url": "https://ch.wetter.com/news/winterchaos-in-den-usa-vor-weihnachten-schneesturm-legt-flughafen-seattle-lahm_aid_6b292f74355540f09400c470.html",
+     "quelle": "wetter.com"
+    }
+   ]
+  },
+  {
+   "begriff": "mikaela shiffrin",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "titel": "Mikaela Shiffrin to Skip Night Slalom World Cup at Courchevel, France",
+     "url": "https://snowbrains.com/mikaela-shiffrin-to-skip-night-slalom-world-cup-at-courchevel-2026/",
+     "quelle": "SnowBrains"
+    },
+    {
+     "titel": "Serena Williams, Simone Biles, Mikaela Shiffrin & Lindsey Vonn's omission leads Rennae Stubbs to blast Michael Jordan, Tom Brady-led GOAT list",
+     "url": "https://www.sportskeeda.com/tennis/news-serena-williams-simone-biles-mikaela-shiffrin-lindsey-vonn-s-omission-leads-rennae-stubbs-blast-michael-jordan-tom-brady-led-goat-list",
+     "quelle": "Sportskeeda"
+    },
+    {
+     "titel": "Licensable picture: Carlos Tevez's Farewell Match",
+     "url": "https://www.reutersconnect.com/item/carlos-tevezs-farewell-match/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0wwNE5aQVA",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "island eisbären",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 21 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "titel": "Eisbärin und Junges in Island erschossen – dabei hätte das Gesetz eine Umsiedlung erlaubt",
+     "url": "https://www.20min.ch/story/nordwesten-zwei-eisbaeren-in-island-entdeckt-und-abgeschossen-103689365",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Nordatlantik-Insel: Nach Jungtier auch zweiter Eisbär in Island erschossen",
+     "url": "https://www.zeit.de/news/2026-12/21/nach-jungtier-auch-zweiter-eisbaer-in-island-erschossen",
+     "quelle": "DIE ZEIT"
+    },
+    {
+     "titel": "Eisbären in Island erschossen: Nach dem Jungtier stirbt auch die mutmassliche Mutter",
+     "url": "https://www.tagesanzeiger.ch/eisbaer-in-island-junges-bei-skagastroend-erschossen-122293294957",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "lauberhornrennen",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Mon, 21 Dec 2026 06:40:00 -0800",
    "news": [
     {
@@ -25,6 +186,29 @@
    ]
   },
   {
+   "begriff": "glarus",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 06:30:00 -0800",
+   "news": [
+    {
+     "titel": "Sachbeschädigungen in Tiefgarage und Gebäude – Zeu-genaufruf",
+     "url": "https://www.glarus24.ch/artikel/sachbeschaedigungen-in-tiefgarage-und-gebaeude-zeu-genaufruf-2445984",
+     "quelle": "Glarus24"
+    },
+    {
+     "titel": "Glarus: Unbekannte beschädigen Fahrzeuge und Gebäude",
+     "url": "https://imticker.ch/glarus-unbekannte-beschaedigen-fahrzeuge-und-gebaeude/",
+     "quelle": "imTicker"
+    },
+    {
+     "titel": "Oberputz über Autos gekippt und Löcher in Wände gebohrt: Polizei sucht Zeugen",
+     "url": "https://polizei.news/2026/12/21/oberputz-ueber-autos-gekippt-und-loecher-in-waende-gebohrt-polizei-sucht-zeugen/",
+     "quelle": "Polizei.news"
+    }
+   ]
+  },
+  {
    "begriff": "miloš vučević",
    "traffic": 200,
    "traffic_text": "200+",
@@ -36,198 +220,14 @@
      "quelle": "Newsmax Balkans"
     },
     {
-     "titel": "Can Miloš Vučević invoke parliamentary immunity",
-     "url": "https://vreme.com/en/vesti/sns-milos-vucevic-poslanik-imunitet/",
+     "titel": "Former Serbian Prime Minister Vučević detained on suspicion of corruption",
+     "url": "https://babel.ua/en/news/132668-former-serbian-prime-minister-vucevic-detained-on-suspicion-of-corruption",
+     "quelle": "Бабель"
+    },
+    {
+     "titel": "How from the arrest of Miloš Vucevic to justice",
+     "url": "https://vreme.com/en/komentar/milos-vucevic-hapsenje-pravosudje-pravo-pravda/",
      "quelle": "vreme.com"
-    },
-    {
-     "titel": "Serbia detains ex-prime minister over corruption allegations",
-     "url": "https://www.trtworld.com/article/59dcdc1576ee",
-     "quelle": "TRT World"
-    }
-   ]
-  },
-  {
-   "begriff": "bern",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 05:50:00 -0800",
-   "news": [
-    {
-     "titel": "Bettelei in Bern: Sicherheitsdirektor warnt vor Geld für Drahtzieher",
-     "url": "https://www.bernerzeitung.ch/bettelei-in-bern-ladenbetreiber-fordern-dass-die-stadt-handelt-479045681857",
-     "quelle": "Berner Zeitung"
-    },
-    {
-     "titel": "Gratis Lernhilfe in Bern: Stadt unterstützt benachteiligte Kinder mit 310’000 Franken",
-     "url": "https://www.derbund.ch/stadt-bern-310000-franken-fuer-kostenlose-lernbegleitung-929303193897",
-     "quelle": "Der Bund"
-    },
-    {
-     "titel": "Stadt Bern bewilligt Leistungsvertrag für kostenlose Lernbegleitung",
-     "url": "https://www.swissinfo.ch/ger/stadt-bern-bewilligt-leistungsvertrag-f%C3%BCr-kostenlose-lernbegleitung/92577247",
-     "quelle": "SWI swissinfo.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "mers",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 05:40:00 -0800",
-   "news": [
-    {
-     "titel": "China confirms first Mers virus cases since 2015, including one death",
-     "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-     "quelle": "The Guardian"
-    },
-    {
-     "titel": "China confirms first MERS cases since 2015, with one death",
-     "url": "https://www.cnn.com/2026/12/20/health/mers-china-initial-death",
-     "quelle": "CNN"
-    },
-    {
-     "titel": "WHO Probes Unexplained Spread of Deadly MERS Virus in China",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-21/who-investigates-mystery-mers-coronavirus-cases-in-china-s-xinjiang-region",
-     "quelle": "Bloomberg.com"
-    }
-   ]
-  },
-  {
-   "begriff": "le temps",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 05:40:00 -0800",
-   "news": [
-    {
-     "titel": "Genève en tête des accidents graves liés à l'alcool en Suisse en 2025",
-     "url": "https://www.20min.ch/fr/story/trafic-routier-alcool-au-volant-voici-les-cantons-ou-il-y-a-le-plus-d-accidents-103689314",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Genève et les cantons romands en tête des accidents graves liés à l'alcool en 2025",
-     "url": "https://www.letemps.ch/suisse/geneve-et-les-cantons-romands-en-tete-des-accidents-graves-lies-a-l-alcool-en-2025",
-     "quelle": "Le Temps"
-    },
-    {
-     "titel": "À Genève, six cas d’ébriété constatés en une soirée",
-     "url": "https://www.tdg.ch/geneve-la-police-intensifie-les-controles-dalcoolemie-205744011656",
-     "quelle": "Tribune de Genève"
-    }
-   ]
-  },
-  {
-   "begriff": "panne informatique hug",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 04:20:00 -0800",
-   "news": [
-    {
-     "titel": "Les HUG confrontés à une panne informatique, une cellule de crise activée",
-     "url": "https://www.letemps.ch/suisse/geneve/les-hug-confrontes-a-une-panne-informatique-depuis-cette-nuit-une-cellule-de-crise-activee",
-     "quelle": "Le Temps"
-    },
-    {
-     "titel": "HUG : une importante panne informatique perturbe les soins",
-     "url": "https://www.rts.ch/info/regions/geneve/2026/article/hug-une-importante-panne-informatique-perturbe-les-soins-29455754.html",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "Un panne informatique géante perturbe plusieurs services aux HUG",
-     "url": "https://www.tdg.ch/hug-une-panne-informatique-perturbe-les-blocs-operatoires-835220857599",
-     "quelle": "Tribune de Genève"
-    }
-   ]
-  },
-  {
-   "begriff": "mittelschicht",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
-   "news": [
-    {
-     "titel": "Deutschland: Wo Ihr Einkommen im bundesweiten Vergleich liegt",
-     "url": "https://www.handelsblatt.com/politik/deutschland/deutschland-wo-ihr-einkommen-im-bundesweiten-vergleich-liegt/100261943.html",
-     "quelle": "Handelsblatt"
-    },
-    {
-     "titel": "Mittleres Einkommen in Deutschland: So hoch muss Ihr Gehalt sein, um es zu erreichen",
-     "url": "https://www.mainpost.de/geld-leben/gehalt/mittleres-einkommen-so-hoch-muss-ihr-gehalt-sein-um-es-zu-erreichen-30-108896016",
-     "quelle": "Main-Post"
-    },
-    {
-     "titel": "Mittelschicht oder schon reich? So viel Geld müssen Sie in Deutschland verdienen",
-     "url": "https://www.berliner-zeitung.de/article/mittelschicht-oder-schon-reich-so-viel-geld-muessen-sie-in-deutschland-verdienen-10711842",
-     "quelle": "Berliner Zeitung"
-    }
-   ]
-  },
-  {
-   "begriff": "jagd",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 04:00:00 -0800",
-   "news": [
-    {
-     "titel": "Wenn es im Wald knallt – so verhalten Sie sich bei Jagd richtig",
-     "url": "https://www.srf.ch/news/schweiz/jagdsaison-wenn-es-im-wald-ploetzlich-knallt-so-verhalten-sie-sich-richtig",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Waldspaziergang während der Jagdsaison: So bleibt es im Aargau sicher",
-     "url": "https://www.aargauerzeitung.ch/aargau/kanton-aargau/jagd-aargau-erklaert-regeln-fuer-spaziergaenge-im-wald-ld.4287921",
-     "quelle": "Aargauer Zeitung"
-    },
-    {
-     "titel": "Warum auch einige Wolfsschützer für den Abschuss sind",
-     "url": "https://bnn.de/nachrichten/baden-wuerttemberg/warum-auch-einige-wolfsschuetzer-fuer-den-abschuss-sind",
-     "quelle": "Badische Neueste Nachrichten"
-    }
-   ]
-  },
-  {
-   "begriff": "polarwirbel",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Mon, 21 Dec 2026 03:40:00 -0800",
-   "news": [
-    {
-     "titel": "24 Grad wärmer über dem Nordpol: Zweiter Polarwirbel-Kollaps Mitte Januar könnte den Eiswinter bringen",
-     "url": "https://www.berliner-zeitung.de/article/24-grad-waermer-ueber-dem-nordpol-zweiter-polarwirbel-kollaps-mitte-januar-koennte-den-eiswinter-bringen-10722088",
-     "quelle": "Berliner Zeitung"
-    },
-    {
-     "titel": "Die Februar-Falle: Nach dem Schmuddel-Weihnachten droht Deutschland ein Kälteschock wie 1956, 2012 und 2018",
-     "url": "https://www.daswetter.com/nachrichten/vorhersage/die-februar-falle-nach-dem-schmuddel-weihnachten-droht-deutschland-ein-kalteschock-wie-1956-2012-und.html",
-     "quelle": "Daswetter.com"
-    },
-    {
-     "titel": "Warnung vor einer plötzlichen stratosphärischen Erwärmung: Was ist dieses atmosphärische Phänomen und wie könnte es das Wetter in London beeinflussen?",
-     "url": "https://secretldn.com/de/warnung-vor-plotzlicher-stratospharischer-erwarmung-wetter-in-london/",
-     "quelle": "Secret London"
-    }
-   ]
-  },
-  {
-   "begriff": "stadler",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 03:30:00 -0800",
-   "news": [
-    {
-     "titel": "Neue Sitze, Steckdosen, LED-Beleuchtung: Stadler modernisiert zwölf Züge der Südostbahn",
-     "url": "https://www.aargauerzeitung.ch/wirtschaft/ostschweiz/neue-sitze-steckdosen-led-beleuchtung-stadler-erneuert-zuege-der-suedostbahn-ld.4288579",
-     "quelle": "Aargauer Zeitung"
-    },
-    {
-     "titel": "Neues Innenleben, neue Technik: Stadler modernisiert 12 SOB FLIRT",
-     "url": "https://www.bahnonline.ch/93946/neues-innenleben-neue-technik-stadler-modernisiert-12-sob-flirt/",
-     "quelle": "Bahnonline.ch"
-    },
-    {
-     "titel": "Stadler Rail-Aktie gesucht: Südostbahn beauftragt Modernisierung von Flirt-Zügen",
-     "url": "https://www.finanzen.ch/nachrichten/aktien/stadler-rail-aktie-gesucht-suedostbahn-beauftragt-modernisierung-von-flirt-zuegen-1036848596",
-     "quelle": "Finanzen.ch"
     }
    ]
   }
@@ -1969,8 +1969,8 @@
     ]
    },
    "lauberhornrennen": {
-    "traffic": 200,
-    "gesehen": 1,
+    "traffic": 500,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Nidwaldner nimmts mit Fassung - Odermatts Fazit zu Gröden/Alta Badia: «Gruisig»",
@@ -1981,7 +1981,7 @@
    },
    "miloš vučević": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Milos Vucevic and eight others arrested on suspicion of corruption and money laundering",
@@ -2020,6 +2020,94 @@
       "titel": "Genève en tête des accidents graves liés à l'alcool en Suisse en 2025",
       "url": "https://www.20min.ch/fr/story/trafic-routier-alcool-au-volant-voici-les-cantons-ou-il-y-a-le-plus-d-accidents-103689314",
       "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "adrian sutil": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Former F1 driver could face prison sentence over alleged luxury car fraud",
+      "url": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+      "quelle": "Crash.net"
+     }
+    ]
+   },
+   "la france a un incroyable talent": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«La France a un incroyable talent» : Diane Lou et Yoan annulent leur participation à la finale",
+      "url": "https://www.20min.ch/fr/story/m6-la-france-a-un-incroyable-talent-le-duo-neuchatelois-renonce-103689396",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "nachrichten": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Kanton Aargau: Postauto baut sein Angebot im Aargau aus",
+      "url": "https://aarauer-nachrichten.ch/ort/aarau/kanton-aargau-postauto-baut-sein-angebot-im-aargau-aus-67218219",
+      "quelle": "Aarauer Nachrichten"
+     }
+    ]
+   },
+   "christian eichner": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Der neue FCB-Trainer steht schon bereit",
+      "url": "https://www.blick.ch/sport/fussball/superleague/christian-eichner-wird-ex-ksc-trainer-jokanovic-nachfolger/m6g40pm",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "schneesturm": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Flugstopp in Seattle, Hunderttausende ohne Strom: Sturm vor Weihnachten",
+      "url": "https://www.20min.ch/story/schneesturm-im-nordwesten-der-usa-flugstopp-und-stromausfaelle-103689383",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "mikaela shiffrin": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Mikaela Shiffrin to Skip Night Slalom World Cup at Courchevel, France",
+      "url": "https://snowbrains.com/mikaela-shiffrin-to-skip-night-slalom-world-cup-at-courchevel-2026/",
+      "quelle": "SnowBrains"
+     }
+    ]
+   },
+   "island eisbären": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Eisbärin und Junges in Island erschossen – dabei hätte das Gesetz eine Umsiedlung erlaubt",
+      "url": "https://www.20min.ch/story/nordwesten-zwei-eisbaeren-in-island-entdeckt-und-abgeschossen-103689365",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "glarus": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Sachbeschädigungen in Tiefgarage und Gebäude – Zeu-genaufruf",
+      "url": "https://www.glarus24.ch/artikel/sachbeschaedigungen-in-tiefgarage-und-gebaeude-zeu-genaufruf-2445984",
+      "quelle": "Glarus24"
      }
     ]
    }
