@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2023,
+ "naechstes_jahr": 2022,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2025: contre-les-feminicides.ch zählt einen Fall Nr. 26 (zwischen Mitte September und Anfang November 2025), der nicht identifiziert werden konnte",
@@ -9,11 +9,19 @@
   "2024: Grenzfälle Mendrisiotto TI (13.08.2024), Winterthur ZH (19.06.2024), Muri/Merenschwand AG (April 2024), Basel (27.11.2024), Staufen AG (06.02.2026), Gümligen BE (17.01.2025) – siehe Issue #4",
   "2024: Versuchte Femizide lückenhaft (nur 4 gefunden), v. a. Romandie und Tessin; mehrere Medienseiten (24heures, 20min, Tages-Anzeiger, Le Temps) waren nicht abrufbar",
   "2024: Verfahrensstand prüfen – Allaman VD (evtl. Suizidhilfe?), Schaffhausen SH (Frau tot im Rhein bei Laufen-Uhwiesen; Tatort/Verfahren unklar), Vevey VD 16.03.2024, Männedorf ZH (Entscheid Bezirksgericht Meilen), Sursee LU, Bülach ZH 06.10.2024, Ried-Brig VS, Renens VD, Morbio Inferiore TI",
-  "2024: Hinweise ohne Beleg aus einer Aktion des Feministischen Streiks: Fälle in Chur und Bussigny (Jahr unklar)"
+  "2024: Hinweise ohne Beleg aus einer Aktion des Feministischen Streiks: Fälle in Chur und Bussigny (Jahr unklar)",
+  "2023: Erlen TG (14.04.2023, Frau 39, Ehemann 42 verhaftet, Stichverletzungen) – von Stop Femizid gezählt, Medienartikel (Thurgauer Zeitung, FM1Today, 20min, kapo.tg.ch) gefunden, aber nicht abrufbar; Quelle öffnen und eintragen",
+  "2023: Vernier GE (24.03.2023) – von Stop Femizid als Femizid gezählt, keine Quelle gefunden",
+  "2023: Birsfelden BL (03.04.2023, versuchter Femizid, Frau 40) – von Stop Femizid gezählt, keine Quelle gefunden",
+  "2023: Versuchte Femizide lückenhaft (nur 5 gefunden; BFS: 63 versuchte Tötungen im häuslichen Bereich), v. a. Februar, April, September–Dezember sowie Kantone TI, GR, GE, FR, JU; Suchbudget aufgebraucht",
+  "2023: contre-les-feminicides.ch zählt 22 Fälle; ihr «22. Feminizid» (Beitrag 15.12.2023, nur ein Presseartikel, kürzliche Gerichtsverhandlung) konnte nicht identifiziert werden",
+  "2023: Verfahrensstand prüfen – Rechtskraft der Urteile Rupperswil AG, Windisch AG, Würenlos AG, Bellach SO, Lausanne VD, Vevey VD, Neuenburg (Juni), Monthey VS, Embrach ZH, Schaffhausen (Versuch); offen: Sierre VS, Lengnau BE, Richterswil ZH (Urteil Horgen), Arbon TG, Kemmental TG, Sion VS, Biel BE, Lancy GE",
+  "2023: Grenzfälle Wetzikon ZH (14.03.2023, Versuch?) und Fushë-Kosovë (Kosovo, 01.08.2023) – siehe Issue #5"
  ],
  "erledigt": [
   2026,
   2025,
-  2024
+  2024,
+  2023
  ]
 }
