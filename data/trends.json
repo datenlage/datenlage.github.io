@@ -1,6 +1,29 @@
 {
- "aktualisiert": "2026-12-20T22:59:30+00:00",
+ "aktualisiert": "2026-12-21T01:48:03+00:00",
  "aktuell": [
+  {
+   "begriff": "abschiebung",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sun, 20 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "titel": "München: Mutter und Tochter sitzen nach Abschiebe-Versuch fest",
+     "url": "https://www.blick.ch/ausland/muenchen-mutter-und-tochter-sitzen-nach-abschiebe-versuch-fest/ggb3nh3",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Einreise untersagt: Mutter und Tochter (4) sitzen seit fünf Wochen am Flughafen",
+     "url": "https://www.bild.de/regional/muenchen/einreise-untersagt-mutter-und-tochter-4-sitzen-seit-fuenf-wochen-am-flughafen-6b27fa338046f03a1d38ec65",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Rechtsstreit um Abschiebung: Mutter und Tochter seit Wochen in Transit-Einrichtung – Kind „weint oft“",
+     "url": "https://www.tz.de/muenchen/region/rechtsstreit-um-abschiebung-mutter-und-tochter-seit-vier-wochen-in-transit-einrichtung-94647625.html",
+     "quelle": "TZ"
+    }
+   ]
+  },
   {
    "begriff": "avengers secret wars",
    "traffic": 100,
@@ -8,42 +31,19 @@
    "seit": "Sun, 20 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "titel": "Avengers: Secret Wars: 5 Battleworld Regions Confirmed For The Movie — And What To Expect From Them",
-     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-a231602",
-     "quelle": "ComicBookMovie.com"
+     "titel": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’",
+     "url": "https://www.justjared.com/2026/12/20/avengers-secret-wars-cast-alive-dead-character-status-doomsday/",
+     "quelle": "Just Jared"
     },
     {
-     "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
-     "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
-     "quelle": "ComicBook.com"
+     "titel": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+     "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
+     "quelle": "Collider"
     },
     {
-     "titel": "God Emperor Doom’s Battleworld In Avengers: Doomsday: Who Is Helios’ Nomad?",
-     "url": "https://fugitives.com/god-emperor-doom-battleworld-in-avengers-doomsday-2026/",
-     "quelle": "Film Fugitives"
-    }
-   ]
-  },
-  {
-   "begriff": "dune 3",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
-   "news": [
-    {
-     "titel": "'Dunesday' helps smash US box office record with $465m weekend",
-     "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
-     "quelle": "NBC News"
-    },
-    {
-     "titel": "'Dunesday' movie battle sets Hollywood record",
-     "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
-     "quelle": "Reuters"
+     "titel": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
+     "url": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
+     "quelle": "SlashFilm"
     }
    ]
   },
@@ -54,19 +54,42 @@
    "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
-     "quelle": "tagesschau.de"
-    },
-    {
      "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
      "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
      "quelle": "NZZ"
     },
     {
-     "titel": "Explosion in Serbien: US-Geheimdienste verdächtigen Moskau",
-     "url": "https://orf.at/stories/3451540/",
-     "quelle": "ORF"
+     "titel": "Explosionen in Baric: Serbische Ermittler schweigen zur Rolle Russlands",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html",
+     "quelle": "tagesschau.de"
+    },
+    {
+     "titel": "Serbien: US-Geheimdienste vermuten russische Spione hinter Explosion in serbischer Sprengstofffabrik",
+     "url": "https://www.spiegel.de/ausland/serbien-us-geheimdienste-vermuten-russische-spione-hinter-fabrikexplosion-a-d7cc6bf6-11c9-4e6a-bda6-28b3e115f2b8",
+     "quelle": "Spiegel"
+    }
+   ]
+  },
+  {
+   "begriff": "dune 3",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 14:30:00 -0800",
+   "news": [
+    {
+     "titel": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+     "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+     "quelle": "CNBC"
+    },
+    {
+     "titel": "‘Dunesday’ movie battle sets Hollywood record",
+     "url": "https://www.staradvertiser.com/2026/12/20/breaking-news/dunesday-movie-battle-sets-hollywood-record/",
+     "quelle": "Honolulu Star-Advertiser"
+    },
+    {
+     "titel": "'Dunesday' helps smash US box office record with $465m weekend",
+     "url": "https://www.bbc.com/news/articles/cr3eejvq1z2jo",
+     "quelle": "BBC"
     }
    ]
   },
@@ -87,9 +110,9 @@
      "quelle": "blue News"
     },
     {
-     "titel": "Liga : le Real Madrid s’impose à La Corogne grâce à Kylian Mbappé, qui s’offre un doublé pour son anniversaire",
-     "url": "https://www.footmercato.net/a2137813334789675711-liga-le-real-madrid-simpose-a-la-corogne-grace-a-kylian-mbappe-qui-soffre-un-double-pour-son-anniversaire",
-     "quelle": "Foot Mercato"
+     "titel": "Deportivo-Real Madrid : doublé de Mbappé pour son anniversaire, bijou de Bellingham… Le résumé de la victoire sereine des Merengue à La Corogne",
+     "url": "https://www.lefigaro.fr/sports/football/live/liga/2026/2650925/la-corogne-real-madrid",
+     "quelle": "Le Figaro"
     }
    ]
   },
@@ -100,42 +123,42 @@
    "seit": "Sun, 20 Dec 2026 13:50:00 -0800",
    "news": [
     {
-     "titel": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+     "titel": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
      "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
      "quelle": "BBC"
     },
     {
-     "titel": "Hidalgo: \"No te puedes dedicar todo el partido solo a defender ante el Real Madrid\"",
-     "url": "https://onefootball.com/en/video/hidalgo-no-te-puedes-dedicar-todo-el-partido-solo-a-defender-ante-el-real-madrid-43991436",
-     "quelle": "OneFootball"
+     "titel": "Licensable video: Only Huijsen and Asencio miss Real Madrid's final training session before Riazor",
+     "url": "https://www.reutersconnect.com/item/only-huijsen-and-asencio-miss-real-madrids-final-training-session-before-riazor/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzE3ODgzMDAx",
+     "quelle": "Reuters Connect"
     },
     {
-     "titel": "Real Madrid Training Session And Press Conference",
-     "url": "https://www.reutersconnect.com/item/real-madrid-training-session-and-press-conference/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBZOVVIUjU",
-     "quelle": "Reuters Connect"
+     "titel": "TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid",
+     "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116933/top-10-players-deportivo-la-coruna-0-3-real-madrid",
+     "quelle": "Managing Madrid"
     }
    ]
   },
   {
    "begriff": "luke littler",
-   "traffic": 500,
-   "traffic_text": "500+",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Sun, 20 Dec 2026 13:20:00 -0800",
    "news": [
-    {
-     "titel": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
-     "quelle": "The Guardian"
-    },
     {
      "titel": "World Darts Championship: Luke Littler to face funeral home worker Adam Sevada in second round",
      "url": "https://www.bbc.com/sport/darts/articles/c6e9k9ynypgpo",
      "quelle": "BBC"
     },
     {
-     "titel": "Beau Greaves equals Fallon Sherrock run with stunning comeback win at Ally Pally",
-     "url": "https://www.essexcountynews.co.uk/sport/national/26833848.beau-greaves-equals-fallon-sherrock-run-stunning-comeback-win-ally-pally/",
-     "quelle": "www.essexcountynews.co.uk"
+     "titel": "Luke Littler like you've never seen him before as he makes stocking mask entrance",
+     "url": "https://www.warringtonguardian.co.uk/sport/latest_sport/26833865.luke-littler-wears-angry-ginge-stocking-mask-3-0-win/",
+     "quelle": "Warrington Guardian"
+    },
+    {
+     "titel": "Luke Littler's stunning fortune and girlfriend latest as he eyes big pay day",
+     "url": "https://www.express.co.uk/sport/othersport/2275779/Luke-Littler-net-worth-girlfriend",
+     "quelle": "Daily Express"
     }
    ]
   },
@@ -163,6 +186,29 @@
    ]
   },
   {
+   "begriff": "beau greaves",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 20 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "titel": "World Darts Championship results: Beau Greaves' has incredible comeback to make third round as Luke Littler wins",
+     "url": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
+     "quelle": "The Guardian"
+    },
+    {
+     "titel": "World Darts Championship: Jermaine Wattimena explains issues with Alexandra Palace crowd during win over Ricky Evans",
+     "url": "https://www.skysports.com/darts/live-blog/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
+     "quelle": "Sky Sports"
+    }
+   ]
+  },
+  {
    "begriff": "atalanta – naples",
    "traffic": 200,
    "traffic_text": "200+",
@@ -174,60 +220,14 @@
      "quelle": "Football Italia"
     },
     {
+     "titel": "Atalanta hold Napoli to 2-2 draw in Serie A",
+     "url": "https://www.aa.com.tr/en/sports/atalanta-hold-napoli-to-2-2-draw-in-serie-a/4165459",
+     "quelle": "Anadolu Ajansı"
+    },
+    {
      "titel": "Nicola Zalewski leads Serie A assists chart with eight",
      "url": "https://karlobag.eu/en/sports/nicola-zalewski-at-the-top-of-the-serie-a-assists-chart-after-his-decisive-pass-bn2r5/",
      "quelle": "KarloBag.eu"
-    },
-    {
-     "titel": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
-     "url": "https://www.goal.com/en-us/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226",
-     "quelle": "Goal.com"
-    }
-   ]
-  },
-  {
-   "begriff": "disparition luka",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 12:10:00 -0800",
-   "news": [
-    {
-     "titel": "Disparition de Luka: près de 800 bénévoles présents à la battue samedi, de nouveaux témoignages transmis aux autorités",
-     "url": "https://www.bfmtv.com/alsace/bas-rhin/disparition-de-luka-pres-de-800-benevoles-presents-a-la-battue-samedi-de-nouveaux-temoignages-transmis-aux-autorites_AV-202612200149.html",
-     "quelle": "BFM"
-    },
-    {
-     "titel": "Disparition de Luka Gaugein : les parents critiquent les autorités allemandes",
-     "url": "https://www.20min.ch/fr/story/disparition-de-luka-ses-amis-ne-sont-pas-venus-le-chercher-je-ne-comprends-pas-103687629",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Disparition de Luka Gaugein à Kehl : plus de 750 personnes mobilisées pour retrouver l’étudiant alsacien",
-     "url": "https://www.lefigaro.fr/faits-divers/disparition-de-luka-en-allemagne-plus-de-750-personnes-mobilisees-pour-retrouver-l-etudiant-alsacien-son-pere-denonce-d-enormes-loupes-dans-l-enquete-20261219",
-     "quelle": "Le Figaro"
-    }
-   ]
-  },
-  {
-   "begriff": "steven spielberg",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 20 Dec 2026 12:00:00 -0800",
-   "news": [
-    {
-     "titel": "The Pitt Faces 4 Major Rivals For Best TV Show of 2026",
-     "url": "https://screenrant.com/screen-awards-2026-best-tv-series-nominees/",
-     "quelle": "ScreenRant"
-    },
-    {
-     "titel": "Steven Spielberg's Sci-Fi Box Office Flop Gets a Second Life as an Awards Contender",
-     "url": "https://www.polygon.com/2026-screen-awards-nominees/",
-     "quelle": "Polygon.com"
-    },
-    {
-     "titel": "Screen Awards 2026 Nominations Revealed: The Best Movies, TV Shows & Anime of The Year",
-     "url": "https://www.yahoo.com/entertainment/movies/articles/screen-awards-2026-nominations-revealed-180643668.html",
-     "quelle": "Yahoo"
     }
    ]
   }
@@ -1447,6 +1447,118 @@
       "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
       "url": "https://www.prisma.de/news/tv/Dr-Nice-Das-Weihnachtswunder-Kritik-zum-Special-mit-Patrick-Kalupa-im-ZDF,58606474",
       "quelle": "Prisma"
+     }
+    ]
+   }
+  },
+  "2026-12-21": {
+   "abschiebung": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "München: Mutter und Tochter sitzen nach Abschiebe-Versuch fest",
+      "url": "https://www.blick.ch/ausland/muenchen-mutter-und-tochter-sitzen-nach-abschiebe-versuch-fest/ggb3nh3",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "avengers secret wars": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’",
+      "url": "https://www.justjared.com/2026/12/20/avengers-secret-wars-cast-alive-dead-character-status-doomsday/",
+      "quelle": "Just Jared"
+     }
+    ]
+   },
+   "kronen zeitung": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
+      "url": "https://www.nzz.ch/international/explosion-in-serbischer-sprengstofffabrik-der-amerikanische-geheimdienst-beschuldigt-laut-einem-bericht-russland-der-sabotage-ld.10097650",
+      "quelle": "NZZ"
+     }
+    ]
+   },
+   "dune 3": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "quelle": "CNBC"
+     }
+    ]
+   },
+   "classement deportivo – real madrid": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
+      "url": "https://www.eurosport.fr/football/la-liga/2026-2027/la-corogne-real-madrid_mtc21891494/live-commentary.shtml",
+      "quelle": "Eurosport"
+     }
+    ]
+   },
+   "kylian mbappé": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
+      "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "luke littler": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "World Darts Championship: Luke Littler to face funeral home worker Adam Sevada in second round",
+      "url": "https://www.bbc.com/sport/darts/articles/c6e9k9ynypgpo",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "dr nice": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
+      "url": "https://www.prisma.de/news/tv/Dr-Nice-Das-Weihnachtswunder-Kritik-zum-Special-mit-Patrick-Kalupa-im-ZDF,58606474",
+      "quelle": "Prisma"
+     }
+    ]
+   },
+   "beau greaves": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "World Darts Championship results: Beau Greaves' has incredible comeback to make third round as Luke Littler wins",
+      "url": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "atalanta – naples": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
+      "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
+      "quelle": "Football Italia"
      }
     ]
    }
