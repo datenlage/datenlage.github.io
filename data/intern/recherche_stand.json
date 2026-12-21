@@ -1,17 +1,19 @@
 {
- "naechstes_jahr": 2024,
+ "naechstes_jahr": 2023,
  "untergrenze": 2000,
  "offene_nachrecherche": [
-  "Staufen AG, 6. Februar 2026 (laut Stop Femizid) – keine Quelle gefunden (erneut gesucht 20.12.2026)",
-  "Faoug VD, 15. Mai 2026 (laut Stop Femizid) – keine Quelle gefunden (erneut gesucht 20.12.2026)",
-  "Gümligen (Muri bei Bern) BE, ca. 17. Januar 2025: versuchter Femizid laut contre-les-feminicides.ch – keine Polizei-/Medienquelle gefunden",
   "2025: contre-les-feminicides.ch zählt einen Fall Nr. 26 (zwischen Mitte September und Anfang November 2025), der nicht identifiziert werden konnte",
   "2025: Versuchte Femizide nur lückenhaft recherchiert (v. a. Februar–März und August–Dezember sowie Kantone TI, GR, GE, NE, JU, VS) – Suchbudget aufgebraucht",
-  "2025: Verfahrensstand prüfen – Bülach ZH 17.02.2025 (Gerichtsverhandlung 19.08.2026, Urteil nicht gefunden), Obermumpf AG, Emmen LU, Egerkingen/Hägendorf SO, Brittnau AG",
-  "2025: Grenzfälle Biel BE, Feldbrunnen SO, Bellinzona TI, Winterthur ZH – siehe Issue #3"
+  "2025: Verfahrensstand prüfen – Obermumpf AG und Brittnau AG (Anklage erhoben, Urteil offen), Emmen LU, Egerkingen/Hägendorf SO (Ermittlung)",
+  "2025: Grenzfälle Biel BE, Feldbrunnen SO, Bellinzona TI, Winterthur ZH – siehe Issue #3",
+  "2024: Grenzfälle Mendrisiotto TI (13.08.2024), Winterthur ZH (19.06.2024), Muri/Merenschwand AG (April 2024), Basel (27.11.2024), Staufen AG (06.02.2026), Gümligen BE (17.01.2025) – siehe Issue #4",
+  "2024: Versuchte Femizide lückenhaft (nur 4 gefunden), v. a. Romandie und Tessin; mehrere Medienseiten (24heures, 20min, Tages-Anzeiger, Le Temps) waren nicht abrufbar",
+  "2024: Verfahrensstand prüfen – Allaman VD (evtl. Suizidhilfe?), Schaffhausen SH (Frau tot im Rhein bei Laufen-Uhwiesen; Tatort/Verfahren unklar), Vevey VD 16.03.2024, Männedorf ZH (Entscheid Bezirksgericht Meilen), Sursee LU, Bülach ZH 06.10.2024, Ried-Brig VS, Renens VD, Morbio Inferiore TI",
+  "2024: Hinweise ohne Beleg aus einer Aktion des Feministischen Streiks: Fälle in Chur und Bussigny (Jahr unklar)"
  ],
  "erledigt": [
   2026,
-  2025
+  2025,
+  2024
  ]
 }
