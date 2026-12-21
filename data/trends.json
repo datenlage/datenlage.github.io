@@ -1,6 +1,29 @@
 {
- "aktualisiert": "2026-12-21T01:48:03+00:00",
+ "aktualisiert": "2026-12-21T03:09:24+00:00",
  "aktuell": [
+  {
+   "begriff": "trump",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 18:10:00 -0800",
+   "news": [
+    {
+     "titel": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+     "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+     "quelle": "Fox News"
+    },
+    {
+     "titel": "Local Officials Privately Trashed Trump’s ‘Lake America’ While Ignoring Federal Name Change",
+     "url": "https://www.washingtonsun.com/us-news/trump-lake-ontario-renamed-lake-america",
+     "quelle": "NOTUS"
+    },
+    {
+     "titel": "RAW: FILE: LAWSUIT OVER TRUMP RENAMING LAKE ONTARIO",
+     "url": "https://www.local3news.com/regional-national/raw-file-lawsuit-over-trump-renaming-lake-ontario/video_85344e62-7630-56e9-a35e-c7ddb00a1165.html",
+     "quelle": "Local 3 News"
+    }
+   ]
+  },
   {
    "begriff": "abschiebung",
    "traffic": 2000,
@@ -31,19 +54,19 @@
    "seit": "Sun, 20 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "titel": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’",
-     "url": "https://www.justjared.com/2026/12/20/avengers-secret-wars-cast-alive-dead-character-status-doomsday/",
-     "quelle": "Just Jared"
+     "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
+     "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
+     "quelle": "ComicBook.com"
     },
     {
-     "titel": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
-     "url": "https://collider.com/marvel-avengers-secret-wars-production-update/",
-     "quelle": "Collider"
+     "titel": "Avengers: Secret Wars: 5 Battleworld Regions Confirmed For The Movie — And What To Expect From Them",
+     "url": "https://comicbookmovie.com/avengers/avengers-secret-wars/avengers-secret-wars-5-battleworld-regions-confirmed-for-the-movie-and-what-to-expect-from-them-a231602",
+     "quelle": "ComicBookMovie.com"
     },
     {
-     "titel": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
-     "url": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
-     "quelle": "SlashFilm"
+     "titel": "God Emperor Doom’s Battleworld In Avengers: Doomsday: Who Is Helios’ Nomad?",
+     "url": "https://fugitives.com/god-emperor-doom-battleworld-in-avengers-doomsday-2026/",
+     "quelle": "Film Fugitives"
     }
    ]
   },
@@ -82,9 +105,9 @@
      "quelle": "CNBC"
     },
     {
-     "titel": "‘Dunesday’ movie battle sets Hollywood record",
-     "url": "https://www.staradvertiser.com/2026/12/20/breaking-news/dunesday-movie-battle-sets-hollywood-record/",
-     "quelle": "Honolulu Star-Advertiser"
+     "titel": "'Dunesday' movie battle sets Hollywood record",
+     "url": "https://www.reuters.com/lifestyle/dunesday-movie-battle-sets-hollywood-record-2026-12-20/",
+     "quelle": "Reuters"
     },
     {
      "titel": "'Dunesday' helps smash US box office record with $465m weekend",
@@ -128,14 +151,37 @@
      "quelle": "BBC"
     },
     {
-     "titel": "Licensable video: Only Huijsen and Asencio miss Real Madrid's final training session before Riazor",
-     "url": "https://www.reutersconnect.com/item/only-huijsen-and-asencio-miss-real-madrids-final-training-session-before-riazor/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzE3ODgzMDAx",
-     "quelle": "Reuters Connect"
+     "titel": "European football: Mbappé scores twice in Real Madrid win, Napoli draw piles pressure on Allegri",
+     "url": "https://www.theguardian.com/football/2026/dec/20/european-football-kylian-mbappe-scores-twice-loanee-scores-penalty-at-parent-club",
+     "quelle": "The Guardian"
     },
     {
      "titel": "TOP 10 PLAYERS: Deportivo La Coruña 0-3 Real Madrid",
      "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116933/top-10-players-deportivo-la-coruna-0-3-real-madrid",
      "quelle": "Managing Madrid"
+    }
+   ]
+  },
+  {
+   "begriff": "sturm diane portugal",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 20 Dec 2026 13:20:00 -0800",
+   "news": [
+    {
+     "titel": "How big are the Nazaré waves from Storm Diane? Portugal's coast on red warning until Sunday afternoon",
+     "url": "https://www.nacionale.com/en/articles/how-big-are-nazare-waves-storm-diane-portugal-red-warning-praia-do-norte",
+     "quelle": "Nacionale"
+    },
+    {
+     "titel": "Storm Diane brings rough seas and strong winds to Portugal",
+     "url": "https://www.portugalresident.com/storm-diane-brings-rough-seas-and-strong-winds-to-portugal/",
+     "quelle": "Portugal Resident"
+    },
+    {
+     "titel": "Licensable video: Wind and heavy waves batter the coast of A Coruña",
+     "url": "https://www.reutersconnect.com/item/wind-and-heavy-waves-batter-the-coast-of-a-coruna/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzE3ODc5MDAx",
+     "quelle": "Reuters Connect"
     }
    ]
   },
@@ -182,52 +228,6 @@
      "titel": "Wo wurde „Dr. Nice – Das Weihnachtswunder“ gedreht? In Berlin und Flensburg, mit Kunstschnee im März",
      "url": "https://www.nacionale.com/de/articles/dr-nice-das-weihnachtswunder-drehort-wo-wurde-gedreht-kunstschnee-hallervorden",
      "quelle": "Nacionale"
-    }
-   ]
-  },
-  {
-   "begriff": "beau greaves",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 12:50:00 -0800",
-   "news": [
-    {
-     "titel": "World Darts Championship results: Beau Greaves' has incredible comeback to make third round as Luke Littler wins",
-     "url": "https://www.bbc.com/sport/darts/articles/cwx22yn6jdzeo",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "PDC World Darts second round: Luke Littler through after Beau Greaves’ stunning win – as it happened",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/20/pdc-world-darts-second-round-beau-greaves-and-luke-littler-in-action-live",
-     "quelle": "The Guardian"
-    },
-    {
-     "titel": "World Darts Championship: Jermaine Wattimena explains issues with Alexandra Palace crowd during win over Ricky Evans",
-     "url": "https://www.skysports.com/darts/live-blog/13625576/world-darts-championship-beau-greaves-luke-littler-and-ricky-evans-all-in-second-round-action-at-alexandra-palace",
-     "quelle": "Sky Sports"
-    }
-   ]
-  },
-  {
-   "begriff": "atalanta – naples",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 20 Dec 2026 12:20:00 -0800",
-   "news": [
-    {
-     "titel": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
-     "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
-     "quelle": "Football Italia"
-    },
-    {
-     "titel": "Atalanta hold Napoli to 2-2 draw in Serie A",
-     "url": "https://www.aa.com.tr/en/sports/atalanta-hold-napoli-to-2-2-draw-in-serie-a/4165459",
-     "quelle": "Anadolu Ajansı"
-    },
-    {
-     "titel": "Nicola Zalewski leads Serie A assists chart with eight",
-     "url": "https://karlobag.eu/en/sports/nicola-zalewski-at-the-top-of-the-serie-a-assists-chart-after-his-decisive-pass-bn2r5/",
-     "quelle": "KarloBag.eu"
     }
    ]
   }
@@ -1454,7 +1454,7 @@
   "2026-12-21": {
    "abschiebung": {
     "traffic": 2000,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "München: Mutter und Tochter sitzen nach Abschiebe-Versuch fest",
@@ -1465,18 +1465,18 @@
    },
    "avengers secret wars": {
     "traffic": 100,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
-      "titel": "‘Avengers: Secret Wars’ Cast: Who’s Alive, Who’s Dead, & Every Character’s Status After ‘Doomsday’",
-      "url": "https://www.justjared.com/2026/12/20/avengers-secret-wars-cast-alive-dead-character-status-doomsday/",
-      "quelle": "Just Jared"
+      "titel": "5 Marvel Comic Characters That We Won’t See in Avengers: Doomsday and Secret Wars",
+      "url": "https://comicbook.com/comics/list/5-marvel-comic-characters-that-we-wont-see-in-avengers-doomsday-and-secret-wars/",
+      "quelle": "ComicBook.com"
      }
     ]
    },
    "kronen zeitung": {
     "traffic": 100,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Explosion in serbischer Fabrik: Russland laut US-Bericht der Sabotage beschuldigt",
@@ -1487,7 +1487,7 @@
    },
    "dune 3": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
@@ -1498,7 +1498,7 @@
    },
    "classement deportivo – real madrid": {
     "traffic": 500,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Suivez La Corogne - Real Madrid En direct - Liga - 17e journée",
@@ -1509,7 +1509,7 @@
    },
    "kylian mbappé": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
@@ -1520,7 +1520,7 @@
    },
    "luke littler": {
     "traffic": 200,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "World Darts Championship: Luke Littler to face funeral home worker Adam Sevada in second round",
@@ -1531,7 +1531,7 @@
    },
    "dr nice": {
     "traffic": 100,
-    "gesehen": 1,
+    "gesehen": 2,
     "news": [
      {
       "titel": "\"Dr. Nice – Das Weihnachtswunder\": Kritik zum Special mit Patrick Kalupa im ZDF",
@@ -1559,6 +1559,28 @@
       "titel": "Serie A Liveblog: Atalanta-Napoli, Fiorentina-Bologna, Torino-Cagliari and more",
       "url": "https://football-italia.net/serie-a-liveblog-atalanta-napoli-fiorentina-bo/",
       "quelle": "Football Italia"
+     }
+    ]
+   },
+   "trump": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+      "url": "https://www.foxnews.com/politics/trump-faces-new-lawsuit-renaming-lake-ontario-lake-america",
+      "quelle": "Fox News"
+     }
+    ]
+   },
+   "sturm diane portugal": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "How big are the Nazaré waves from Storm Diane? Portugal's coast on red warning until Sunday afternoon",
+      "url": "https://www.nacionale.com/en/articles/how-big-are-nazare-waves-storm-diane-portugal-red-warning-praia-do-norte",
+      "quelle": "Nacionale"
      }
     ]
    }
