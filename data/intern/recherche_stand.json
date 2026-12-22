@@ -1,9 +1,9 @@
 {
- "naechstes_jahr": 2022,
+ "naechstes_jahr": 2021,
  "untergrenze": 2000,
  "offene_nachrecherche": [
-  "2022: NICHT abgeschlossen – erster Durchgang über alle Monate (Jan–Dez), aber Suchbudget aufgebraucht und stopfemizid.ch nicht abrufbar. 14 Fälle erfasst (11 Femizide); Stop Femizid zählt 16, BFS 15 in Partnerschaften getötete Frauen. Fortsetzen: Liste stopfemizid.ch 2022 abgleichen; Kantone kaum abgedeckt: GE, VS, FR, NE, JU, TI, GR, LU, SZ, ZG, SG, TG, BS; versuchte Femizide fast ganz fehlend (BFS: 61 versuchte Tötungen im häuslichen Bereich)",
-  "2022: Verfahrensstand prüfen – Rapperswil-Jona SG (März), Vevey VD (Okt.), Avegno TI (Massnahme?), Winterthur ZH (Versuch, Juli), Büren a. A. BE (Bundesgericht?), Bergdietikon AG (Obergericht?), Zürich Nov. (Obergericht?), Renens VD (Urteil Nîmes rechtskräftig?)",
+  "2022: zweiter Durchgang abgeschlossen, aber lückenhaft – 14 vollendete Tötungen (12 Femizide, 2 mögliche) und 5 Versuche erfasst; Stop Femizid zählt 16 Femizide, BFS 13 in Partnerschaften getötete Frauen. stopfemizid.ch war erneut nicht abrufbar: Liste 2022 abgleichen (ca. 2 Fälle fehlen vermutlich). Versuchte Femizide weiterhin lückenhaft (BFS: 61 versuchte Tötungen im häuslichen Bereich), v. a. GE, VD, FR, TI, GR, LU, BS/BL; Hinweis ohne Tatdatum: «Versuchter Femizid» eines Mannes aus dem Schwarzbubenland SO (bz Basel, 8,5 Jahre Haft) – Tatjahr prüfen",
+  "2022: Verfahrensstand prüfen – Rapperswil-Jona SG (März), Vevey VD (Okt.), Avegno TI (Massnahme?), Winterthur ZH (Versuch, Juli), Büren a. A. BE (Bundesgericht?), Bergdietikon AG (Obergericht?), Zürich Nov. (Obergericht?), Renens VD (Urteil Nîmes rechtskräftig?), Zürich Jan. (Obergericht?), La Chaux-de-Fonds/Roches-de-Moron NE (Versuch; nach Bestätigung durch Cour pénale rechtskräftig?), Boudry/Areuse NE (Versuch; Bundesgericht angekündigt), Rickenbach ZH (Versuch; Urteil BG Winterthur 2025 rechtskräftig?)",
   "2022/2023?: Hinweise ohne Datum – Bulle FR (Frau vom Ehemann «zu Tode geschüttelt», Freispruch vom Tötungsvorwurf; Tatjahr unklar), Basel (Frau sprang nach Würgen aus Todesangst vom Balkon; Tatjahr unklar)",
   "2023: Erlen TG – Urteil (neue Hauptverhandlung BG Weinfelden, evtl. Aug. 2025; Bundesgerichtsentscheid) noch nicht gefunden",
   "2025: contre-les-feminicides.ch zählt einen Fall Nr. 26 (zwischen Mitte September und Anfang November 2025), der nicht identifiziert werden konnte",
@@ -23,6 +23,7 @@
   2026,
   2025,
   2024,
-  2023
+  2023,
+  2022
  ]
 }

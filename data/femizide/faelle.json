@@ -2503,6 +2503,85 @@
    "begruendung": null
   },
   {
+   "id": "r2022-19",
+   "datum": "2022-11-21",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "Martigny",
+   "kanton": "VS",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Ast (Schläge auf Kopf und Körper)",
+   "verfahren": "verurteilt (rechtskräftig)",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.watson.ch/fr/suisse/justice/891420581-10-ans-de-prison-pour-avoir-tente-de-tuer-son-epouse",
+    "https://www.watson.ch/fr/suisse/justice/849852186-dix-ans-de-prison-pour-avoir-tente-de-tuer-son-epouse",
+    "https://www.blick.ch/fr/suisse/romande/martigny-un-homme-condamne-pour-une-tentative-dassassinat/76m5424"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-22T03:41:01+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2022-18",
+   "datum": "2022-10-30",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "Rickenbach",
+   "kanton": "ZH",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 63,
+   "alter_taeter": 22,
+   "beziehung": "Unbekannter",
+   "tatwaffe": null,
+   "verfahren": "verurteilt (nicht rechtskräftig)",
+   "weitere_opfer": null,
+   "berichte": [
+    "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2022/10/221031k_stadel_gewaltdelikt.html",
+    "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2022/11/221107_rickenbach_nachtrag.html",
+    "https://www.bluewin.ch/en/news/switzerland/woman-63-raped-and-almost-killed-man-24-sent-to-prison-for-18-years-li.2557759"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-22T03:41:01+00:00",
+   "einstufung": "moeglich",
+   "begruendung": "Der Tatverdächtige war der Frau unbekannt und griff sie auf einem Spaziergang an; verurteilt wurde er wegen versuchten Mordes zusammen mit schweren Sexualdelikten. Ein geschlechtsbezogenes Motiv liegt nahe, eine Beziehung bestand aber nicht."
+  },
+  {
+   "id": "r2022-17",
+   "datum": "2022-10-20",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "Boudry",
+   "kanton": "NE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 48,
+   "alter_taeter": null,
+   "beziehung": "Ex-Partner",
+   "tatwaffe": "Brennbare Flüssigkeit (Opfer angezündet)",
+   "verfahren": "verurteilt (nicht rechtskräftig)",
+   "weitere_opfer": "Ein mutmasslicher Mittäter wurde ebenfalls verurteilt; der Ex-Partner soll die Tat in Auftrag gegeben haben.",
+   "berichte": [
+    "https://www.ne.ch/autorites/DESC/PONE/medias/Documents/20221021_agression_Areuse.pdf",
+    "https://latele.ch/articles/ex-compagne-brulee-vive-a-neuchatel-proces-en-appel",
+    "https://www.bluewin.ch/en/news/woman-set-on-fire-while-still-alive-18-year-prison-sentence-upheld-li.3675641",
+    "https://www.letemps.ch/suisse/l-instigateur-d-une-tentative-de-feminicide-condamne-a-18-ans-de-prison-a-neuchatel"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-22T03:41:01+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
    "id": "r2022-12",
    "datum": "2022-10-15",
    "datum_ungefaehr": false,
@@ -2549,6 +2628,32 @@
    ],
    "erfasst": "Recherche",
    "aktualisiert": "2026-12-22T00:35:37+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2022-16",
+   "datum": "2022-09-14",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Rorschacherberg",
+   "kanton": "SG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 56,
+   "alter_taeter": 61,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Täter tot / kein Verfahren",
+   "weitere_opfer": "Der Tatverdächtige starb laut Polizei kurz nach der Tat eines natürlichen Todes (Herzinfarkt).",
+   "berichte": [
+    "https://www.sg.ch/news/sgch_kantonspolizei/2022/09/rorschacherberg--toetungsdelikt-.html",
+    "https://rorschacherecho.ch/2022/09/16/rorschacherberg-toetungsdelikt/",
+    "https://www.tagblatt.ch/ostschweiz/stgallen/femizid-in-rorschacherberg-wir-haben-mit-einem-schlag-alles-verloren-61-jaehriger-toetet-seine-ehefrau-und-stirbt-danach-an-einem-herzinfarkt-sohn-und-tochter-schockiert-ld.2344789"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-22T03:41:01+00:00",
    "einstufung": "femizid",
    "begruendung": null
   },
@@ -2779,6 +2884,33 @@
    "begruendung": null
   },
   {
+   "id": "r2022-15",
+   "datum": "2022-02-15",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "La Chaux-de-Fonds",
+   "kanton": "NE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Auto (absichtlicher Sturz über eine Felswand), Messer",
+   "verfahren": "verurteilt (nicht rechtskräftig)",
+   "weitere_opfer": "Ein Sohn wurde beim Versuch, die Frau zu verteidigen, mit einem Messer verletzt; der Tatverdächtige überlebte den Sturz ebenfalls.",
+   "berichte": [
+    "https://www.blick.ch/fr/suisse/declarations-lors-du-proces-tentative-feminicide-le-prevenu-neuchatelois-voulait-mourir-avec-sa-femme-id19100155.html",
+    "https://www.blick.ch/fr/suisse/mesure-dinternement-demandee-plus-de-14-ans-de-prison-requis-pour-une-tentative-de-feminicide-a-neuchatel-id19102274.html",
+    "https://www.nau.ch/news/schweiz/mann-wegen-versuchter-totung-seiner-ehefrau-verurteilt-66642578",
+    "https://www.letemps.ch/suisse/neuchatel/la-cour-penale-neuchateloise-confirme-la-peine-d-un-homme-qui-a-tente-de-se-suicider-et-de-tuer-son-epouse"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2026-12-22T03:41:01+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
    "id": "r2022-01",
    "datum": "2022-01-23",
    "datum_ungefaehr": false,
@@ -2805,5 +2937,5 @@
    "begruendung": null
   }
  ],
- "aktualisiert": "2026-12-22T00:36:45+00:00"
+ "aktualisiert": "2026-12-22T03:41:01+00:00"
 }
