@@ -1,201 +1,233 @@
 {
- "aktualisiert": "2026-12-21T19:10:17+00:00",
+ "aktualisiert": "2026-12-22T02:13:12+00:00",
  "aktuell": [
   {
-   "begriff": "amriswil",
+   "begriff": "doppelname",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 11:00:00 -0800",
+   "seit": "Mon, 21 Dec 2026 15:50:00 -0800",
    "news": [
     {
-     "titel": "19-Jähriger rast mit 110 km/h innerorts durch Amriswil TG",
-     "url": "https://www.swissinfo.ch/ger/19-j%C3%A4hriger-rast-mit-110-km%2Fh-innerorts-durch-amriswil-tg/92578158",
-     "quelle": "SWI swissinfo.ch"
+     "titel": "AHV, Serafe und Co: Das ändert sich für dich ab 2027",
+     "url": "https://www.beobachter.ch/gesetze-recht/diese-gesetze-gelten-neu-ab-2027-986935",
+     "quelle": "Beobachter"
     },
     {
-     "titel": "Amriswil TG: Raser mit 110 km/h innerorts – Ausweis weg",
-     "url": "https://www.nau.ch/ort/amriswil/amriswil-tg-raser-mit-110-kmh-innerorts-ausweis-weg-67218079",
-     "quelle": "Nau.ch"
-    },
-    {
-     "titel": "19-Jähriger rast mit 110 km/h innerorts durch Amriswil TG",
-     "url": "https://www.radiocentral.ch/news/international/19-jaehriger-rast-mit-110-kmh-innerorts-durch-amriswil-tg-166321225",
-     "quelle": "Radio Central"
-    }
-   ]
-  },
-  {
-   "begriff": "hockey club sierre",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 10:50:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "feu",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "titel": "Un feu de maison détruit en partie un pavillon dans une commune située près de Parthenay en Deux-Sèvres",
-     "url": "https://www.ouest-france.fr/faits-divers/incendie/un-feu-de-maison-detruit-en-partie-un-pavillon-dans-une-commune-situee-pres-de-parthenay-en-deux-sevres-abd50470-fd5f-11f1-a606-fb5dc38b9a4b",
-     "quelle": "Ouest-France"
-    },
-    {
-     "titel": "Une maison partiellement détruite par un incendie à La Peyratte",
-     "url": "https://www.lanouvellerepublique.fr/deux-sevres/commune/la-peyratte/une-maison-partiellement-detruite-par-un-incendie-a-la-peyratte-1797875882",
-     "quelle": "lanouvellerepublique.fr"
-    },
-    {
-     "titel": "« Une partie de la maison est partie en fumée » : une habitation prend feu près de Parthenay : des animaux morts, les locataires relogés",
-     "url": "https://www.ouest-france.fr/faits-divers/incendie/une-bonne-partie-de-la-maison-est-en-fumee-une-habitation-prend-feu-pres-de-parthenay-des-animaux-morts-les-locataires-reloges-fbd30448-fd66-11f1-ac39-07ca3283b1bc",
-     "quelle": "Ouest-France"
-    }
-   ]
-  },
-  {
-   "begriff": "discarica",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "titel": "Discarica abusiva di 2.000 metri quadrati sequestrata a Laces",
-     "url": "https://www.telepacetrento.it/2026/12/21/discarica-abusiva-di-2-000-metri-quadrati-sequestrata-a-laces/",
-     "quelle": "Telepace Trento"
-    },
-    {
-     "titel": "Discarica di rifiuti pericolosi a Laces. Sull'area anche animali d'allevamento",
-     "url": "https://www.rainews.it/tgr/bolzano/articoli/2026/12/discarica-di-rifiuti-pericolosi-a-laces-sullarea-anche-animali-dallervamento-2a482c47-4b41-42c8-a575-d4f2a49c3747.html",
-     "quelle": "RaiNews"
-    },
-    {
-     "titel": "Alto Adige, discarica abusiva con auto e trattori fuori uso ma anche cavalli, capre e mucche al pascolo: «Rifiuti pericolosi stoccati senza licenza»",
-     "url": "https://corrieredellaltoadige.corriere.it/notizie/cronaca/26_dicembre_21/alto-adige-discarica-abusiva-con-auto-e-trattori-fuori-uso-ma-anche-cavalli-capre-e-mucche-al-pascolo-rifiuti-pericolosi-f13268d1-fd24-469a-ad0f-370168004xlk.shtml",
-     "quelle": "Corriere Alto Adige"
-    }
-   ]
-  },
-  {
-   "begriff": "horoskop",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 10:20:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "rio ave – benfica",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
-   "news": [
-    {
-     "titel": "Rio Ave-Benfica: águias tentam 'pressionar' dragões",
-     "url": "https://www.abola.pt/futebol/jogo/rio-ave-benfica-11216383/liveblog",
-     "quelle": "A Bola"
-    },
-    {
-     "titel": "Marco Silva assegura “zero pensamento” no dérbi antes do Rio Ave",
-     "url": "https://www.correiodamanhacanada.com/marco-silva-assegura-zero-pensamento-no-derbi-antes-do-rio-ave/",
-     "quelle": "Correio da Manhã Canadá"
-    },
-    {
-     "titel": "Ouça o relato do Rio Ave-Benfica na CM Rádio",
-     "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-rio-ave-benfica-na-cm-radio",
-     "quelle": "Record"
-    }
-   ]
-  },
-  {
-   "begriff": "stadion",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
-   "news": [
-    {
-     "titel": "Der Slalom von Alta Badia live im Ticker",
-     "url": "https://www.blick.ch/sport/ski/slalom-von-alta-badia-live-im-ticker/p6vff13",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Lastwagenfahrerin bewegt vom Abschied",
-     "url": "https://www.blick.ch/schweiz/ostschweiz/thurgau/lastwagenfahrerin-bewegt-vom-abschied/91rlp2n",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Ski: Andri Ragettli erfüllt sich Traum und baut eigenen Snowpark",
-     "url": "https://www.blick.ch/sport/wintersport/ski-freestyle/ski-andri-ragettli-erfuellt-sich-traum-und-baut-eigenen-snowpark/st9flcp",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "bauer sucht frau (rtl)",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 21 Dec 2026 10:00:00 -0800",
-   "news": [
-    {
-     "titel": "Bauer sucht Frau 2026: Verlobungs-Hammer beim Wiedersehen! Matthias steckt Sandra einen Ring an",
-     "url": "https://www.rtl.de/sendungen/bauer-sucht-frau/bauer-sucht-frau-2026-verlobungs-hammer-beim-wiedersehen-matthias-steckt-sandra-einen-ring-an-id31662775.html",
-     "quelle": "RTL.de"
-    },
-    {
-     "titel": "\"Bauer sucht Frau\"-Paar verlobt sich beim Wiedersehen",
-     "url": "https://www.t-online.de/unterhaltung/tv/id_101587602/-bauer-sucht-frau-auf-rtl-paar-verlobt-sich-beim-wiedersehen.html",
-     "quelle": "T-Online"
-    },
-    {
-     "titel": "\"Bauer sucht Frau\": Erst muss Tanja im Hotel schlafen, dann folgt die Abfuhr",
-     "url": "https://www.prisma.de/news/tv/Bauer-sucht-Frau-Erst-muss-Tanja-im-Hotel-schlafen-dann-folgt-die-Abfuhr,58607712",
-     "quelle": "Prisma"
-    }
-   ]
-  },
-  {
-   "begriff": "verletzt",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 09:50:00 -0800",
-   "news": [
-    {
-     "titel": "Mühlhausen (Thüringen): 17-Jähriger sticht in Schule Menschen nieder",
-     "url": "https://www.bild.de/regional/thueringen/muehlhausen-thueringen-17-jaehriger-sticht-in-schule-menschen-nieder-6b29304a9418357c2b2fb5ba",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "Mühlhausen: 17-Jähriger wird nach Gewalttat an Thüringer Grundschule festgenommen",
-     "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/messerangriff-muehlhausen-schule-thueringen",
-     "quelle": "DIE ZEIT"
-    },
-    {
-     "titel": "Thüringen: Drei Verletzte bei Gewalttat an Schule",
-     "url": "https://www.blick.ch/ausland/thueringen-zwei-kinder-und-vater-an-grundschule-verletzt/epg4cez",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "boris becker",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 21 Dec 2026 09:30:00 -0800",
-   "news": [
-    {
-     "titel": "Boris Becker: Geplante Augen-OP sorgt für blaues Auge",
-     "url": "https://www.bild.de/unterhaltung/stars-und-leute/boris-becker-geplante-augen-op-sorgt-fuer-blaues-auge-6b28ecb2b95cbfb855ace5e5",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "«Als hätte ich gegen Mike Tyson geboxt»: Boris Becker hatte OP",
-     "url": "https://www.20min.ch/story/boris-becker-bestaetigt-geplante-augen-op-in-mailand-103689430",
+     "titel": "Neue Regeln 2027: A-Post-Brief kostet 1.40 Franken, Serafe sinkt auf 312 Franken",
+     "url": "https://www.20min.ch/story/ab-januar-2027-weniger-serafe-mehr-ahv-diese-aenderungen-gelten-im-neuen-jahr-103685812",
      "quelle": "20 Minuten"
     },
     {
-     "titel": "Aus Boris Beckers „Sicht“ alles gut verlaufen",
-     "url": "https://www.stern.de/lifestyle/leute/boris-becker--geplante-augenoperation-in-mailand-gut-verlaufen-38730996.html",
+     "titel": "Doppelnamen sind wieder möglich",
+     "url": "https://aarau24.ch/articles/427337-doppelnamen-sind-wieder-moeglich",
+     "quelle": "Aarau24"
+    }
+   ]
+  },
+  {
+   "begriff": "vollmond dezember 2026",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 14:20:00 -0800",
+   "news": [
+    {
+     "titel": "Dieser Supermond im Dezember 2026 ist anders – und das hat einen Grund",
+     "url": "https://www.stern.de/panorama/wissen/kosmos/supermond-an-heiligabend--was-den-vollmond-so-besonders-macht-38701234.html",
      "quelle": "STERN.de"
+    },
+    {
+     "titel": "Weisse Weihnachten? Zumindest am Himmel wird es hell",
+     "url": "https://www.watson.ch/wissen/astronomie/103664683-vollmond-am-24-dezember-2026-seltener-supermond-an-heiligabend",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Vergleichbare Bedingungen zuletzt wohl 1787 Was den Supermond an Heiligabend so besonders macht",
+     "url": "https://www.tagesspiegel.de/wissen/vergleichbare-bedingungen-zuletzt-wohl-1787-was-den-supermond-an-heiligabend-so-besonders-macht-16438021.html",
+     "quelle": "Tagesspiegel"
+    }
+   ]
+  },
+  {
+   "begriff": "caminada",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 13:50:00 -0800",
+   "news": [
+    {
+     "titel": "Caminada x Cerea! Gipfeltreffen der Spitzenköche in St. Moritz",
+     "url": "https://www.gaultmillau.ch/starchefs/vierhander-zum-geburtstag-caminada-x-cerea-993893",
+     "quelle": "www.gaultmillau.ch"
+    },
+    {
+     "titel": "«Es wird knallen!» Ein junger Spitzenkoch meldet sich spektakulär zurück",
+     "url": "https://www.gaultmillau.ch/starchefs/joel-ellenberger-comeback-es-wird-knallen-993852",
+     "quelle": "Gault Millau"
+    },
+    {
+     "titel": "«Wie schmeckt dir der Pilz im Dessert?» Caminada ist zurück in Bad Ragaz",
+     "url": "https://www.wundo.ch/artikel/wie-schmeckt-dir-der-pilz-im-dessert-caminada-ist-zurueck-in-bad-ragaz/",
+     "quelle": "wundo.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "unfall lastwagen",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "titel": "Unfall im Kreis Heidenheim: Lastwagen mit Sägemehl droht umzukippen - B466 gesperrt",
+     "url": "https://www.zeit.de/news/2026-12/21/lastwagen-mit-saegemehl-droht-umzukippen-b466-gesperrt",
+     "quelle": "DIE ZEIT"
+    },
+    {
+     "titel": "Polizei-News Ulm, 21.12.26: Sattelzug landet wegen Glätte im Graben bei Steinheim am Albuch",
+     "url": "https://www.news.de/lokales/860288626/blaulicht-news-polizei-einsatz-ulm-21-12-26-verkehrsunfall-in-ulm-heute/1/",
+     "quelle": "News.de"
+    },
+    {
+     "titel": "Lkw rutscht mit 20 Tonne Sägemehl in den Graben und droht umzukippen",
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/swr-lkw-rutscht-mit-20-tonne-saegemehl-in-den-graben-und-droht-umzukippen-100.html",
+     "quelle": "tagesschau.de"
+    }
+   ]
+  },
+  {
+   "begriff": "taranto",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "Cantieri BRT e lavori stradali, prorogate fino al 31 marzo le agevolazioni per la sosta a Taranto",
+     "url": "https://www.tarantotoday.it/attualita/agevolazioni-sosta-taranto.html",
+     "quelle": "TarantoToday"
+    },
+    {
+     "titel": "BRT e parcheggi, l’Adoc attacca: «Misure tardive, una beffa per i consumatori»",
+     "url": "https://www.cronachetarantine.it/index.php/attualita/19766-brt-e-parcheggi-ladoc-attacca-misure-tardive-una-beffa-per-i-consumatori",
+     "quelle": "Cronache Tarantine"
+    },
+    {
+     "titel": "Via Mazzini, ‘Taranto al Centro’ chiede il rinvio dei lavori AQP",
+     "url": "https://www.corriereditaranto.it/2026/12/21/via-mazzini-taranto-al-centro-chiede-il-rinvio-dei-lavori-aqp/",
+     "quelle": "Corriere di Taranto"
+    }
+   ]
+  },
+  {
+   "begriff": "spacex",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 21 Dec 2026 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "Live updates: Starship notches key milestones in test flight as SpaceX aims for the ‘holy grail’ of rocketry",
+     "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
+     "quelle": "CNN"
+    },
+    {
+     "titel": "Live coverage: SpaceX aims to launch Starship Flight 16 following ‘significant leak’ in propellant loading system",
+     "url": "https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/",
+     "quelle": "Spaceflight Now"
+    },
+    {
+     "titel": "SpaceX Starship Flight 16 live updates: Starship Flight 16 coasting in orbit after Starlink satellite deployment",
+     "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt",
+     "quelle": "Space"
+    }
+   ]
+  },
+  {
+   "begriff": "archie self",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 13:00:00 -0800",
+   "news": [
+    {
+     "titel": "PDC World Darts Championship results: Archie Self, 17, wins thriller but Nathan Aspinall out",
+     "url": "https://www.bbc.com/sport/darts/articles/ck4ggl3r5209o",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "World Darts Championship: Ally Pally ERUPTS as Archive Self seals epic comeback in thriller against Joe Hunt!",
+     "url": "https://www.skysports.com/darts/video/13626631/world-darts-championships-ally-pally-erupts-as-archive-self-seals-epic-comeback-in-thriller-against-joe-hunt",
+     "quelle": "Sky Sports"
+    },
+    {
+     "titel": "World Darts Championship: Nathan Aspinall out, as 17-year-old Archie Self storms into third round",
+     "url": "https://www.independent.ie/sport/other-sports/darts/world-darts-championship-nathan-aspinall-out-as-17-year-old-archie-self-storms-into-third-round/a/166607089.html",
+     "quelle": "Irish Independent"
+    }
+   ]
+  },
+  {
+   "begriff": "clement noel",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 13:00:00 -0800",
+   "news": [
+    {
+     "titel": "Licensable picture: WINTER SPORTS - Alpine Skiing - AUDI FIS Ski World Cup - Men - Slalom",
+     "url": "https://www.reutersconnect.com/item/winter-sports-alpine-skiing-audi-fis-ski-world-cup-men-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRzVDQVE",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "Licensable picture: VOLLEYBALL - Super League Serie A - Rana Verona vs. Cisterna Volley",
+     "url": "https://www.reutersconnect.com/item/volleyball-super-league-serie-a-rana-verona-vs-cisterna-volley/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRVkwQlM",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "Licensable picture: WINTER SPORTS - Alpine Skiing - AUDI FIS Ski World Cup - Men - Slalom",
+     "url": "https://www.reutersconnect.com/item/winter-sports-alpine-skiing-audi-fis-ski-world-cup-men-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRzVCUTg",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "eduard hallberg",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 21 Dec 2026 13:00:00 -0800",
+   "news": [
+    {
+     "titel": "APTOPIX Italy World Cup Alpine Skiing",
+     "url": "https://www.gazettextra.com/apgstate/aptopix-italy-world-cup-alpine-skiing/image_13f1cfed-1c5c-5581-94dd-f0df7a45cbef.html",
+     "quelle": "GazetteXtra"
+    },
+    {
+     "titel": "Italy World Cup Alpine Skiing",
+     "url": "http://www.idahopress.com/sports/national/italy-world-cup-alpine-skiing/image_ce7309bd-0d22-521a-be47-749386cd46a6.html",
+     "quelle": "Idaho Press"
+    },
+    {
+     "titel": "Italy World Cup Alpine Skiing",
+     "url": "https://www.couriernews.com/sports/italy-world-cup-alpine-skiing/image_e5010dd9-6f4a-5002-b513-ce1e372abae0.html",
+     "quelle": "couriernews.com"
+    }
+   ]
+  },
+  {
+   "begriff": "loic meillard",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 21 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "titel": "Meillard on Track for His First Win of the Season",
+     "url": "https://www.bluewin.ch/en/sport/meillard-on-track-for-his-first-win-of-the-season-li.3724543",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Meillard keeps head to grab Slalom victory and ‘little revenge’ in Alta Badia",
+     "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/meillard-keeps-head-to-secure-first-slalom-victory-of-season-in-alta-badia",
+     "quelle": "International Ski and Snowboard Federation (FIS)"
+    },
+    {
+     "titel": "Licensable picture: Audi FIS Ski World Cup Alta Badia - Men's Giant Slalom",
+     "url": "https://www.reutersconnect.com/item/audi-fis-ski-world-cup-alta-badia-mens-giant-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFI1NERSQQ",
+     "quelle": "Reuters Connect"
     }
    ]
   }
@@ -2174,6 +2206,118 @@
       "titel": "Boris Becker: Geplante Augen-OP sorgt für blaues Auge",
       "url": "https://www.bild.de/unterhaltung/stars-und-leute/boris-becker-geplante-augen-op-sorgt-fuer-blaues-auge-6b28ecb2b95cbfb855ace5e5",
       "quelle": "BILD"
+     }
+    ]
+   }
+  },
+  "2026-12-22": {
+   "doppelname": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "AHV, Serafe und Co: Das ändert sich für dich ab 2027",
+      "url": "https://www.beobachter.ch/gesetze-recht/diese-gesetze-gelten-neu-ab-2027-986935",
+      "quelle": "Beobachter"
+     }
+    ]
+   },
+   "vollmond dezember 2026": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Dieser Supermond im Dezember 2026 ist anders – und das hat einen Grund",
+      "url": "https://www.stern.de/panorama/wissen/kosmos/supermond-an-heiligabend--was-den-vollmond-so-besonders-macht-38701234.html",
+      "quelle": "STERN.de"
+     }
+    ]
+   },
+   "caminada": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Caminada x Cerea! Gipfeltreffen der Spitzenköche in St. Moritz",
+      "url": "https://www.gaultmillau.ch/starchefs/vierhander-zum-geburtstag-caminada-x-cerea-993893",
+      "quelle": "www.gaultmillau.ch"
+     }
+    ]
+   },
+   "unfall lastwagen": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Unfall im Kreis Heidenheim: Lastwagen mit Sägemehl droht umzukippen - B466 gesperrt",
+      "url": "https://www.zeit.de/news/2026-12/21/lastwagen-mit-saegemehl-droht-umzukippen-b466-gesperrt",
+      "quelle": "DIE ZEIT"
+     }
+    ]
+   },
+   "taranto": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Cantieri BRT e lavori stradali, prorogate fino al 31 marzo le agevolazioni per la sosta a Taranto",
+      "url": "https://www.tarantotoday.it/attualita/agevolazioni-sosta-taranto.html",
+      "quelle": "TarantoToday"
+     }
+    ]
+   },
+   "spacex": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Live updates: Starship notches key milestones in test flight as SpaceX aims for the ‘holy grail’ of rocketry",
+      "url": "https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt",
+      "quelle": "CNN"
+     }
+    ]
+   },
+   "archie self": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "PDC World Darts Championship results: Archie Self, 17, wins thriller but Nathan Aspinall out",
+      "url": "https://www.bbc.com/sport/darts/articles/ck4ggl3r5209o",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "clement noel": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Licensable picture: WINTER SPORTS - Alpine Skiing - AUDI FIS Ski World Cup - Men - Slalom",
+      "url": "https://www.reutersconnect.com/item/winter-sports-alpine-skiing-audi-fis-ski-world-cup-men-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDRzVDQVE",
+      "quelle": "Reuters Connect"
+     }
+    ]
+   },
+   "eduard hallberg": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "APTOPIX Italy World Cup Alpine Skiing",
+      "url": "https://www.gazettextra.com/apgstate/aptopix-italy-world-cup-alpine-skiing/image_13f1cfed-1c5c-5581-94dd-f0df7a45cbef.html",
+      "quelle": "GazetteXtra"
+     }
+    ]
+   },
+   "loic meillard": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Meillard on Track for His First Win of the Season",
+      "url": "https://www.bluewin.ch/en/sport/meillard-on-track-for-his-first-win-of-the-season-li.3724543",
+      "quelle": "blue News"
      }
     ]
    }
