@@ -1,233 +1,233 @@
 {
- "aktualisiert": "2026-12-22T09:09:48+00:00",
+ "aktualisiert": "2026-12-22T17:36:29+00:00",
  "aktuell": [
   {
-   "begriff": "flasche",
+   "begriff": "eintracht frankfurt",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 22 Dec 2026 09:20:00 -0800",
+   "news": [
+    {
+     "titel": "Nächster Personal-Knall bei Eintracht Frankfurt!",
+     "url": "https://sportbild.bild.de/fussball/eintracht-frankfurt/naechster-personal-knall-bei-eintracht-frankfurt-6b2a4ebbfdf90f269f74bcdd",
+     "quelle": "Sport Bild"
+    },
+    {
+     "titel": "Eintracht verkündet Hardung-Abschied - Nachfolger steht schon fest",
+     "url": "https://www.n-tv.de/sport/fussball/transfermarkt/Transfer-Ticker-Eintracht-Frankfurt-trennt-sich-von-Timmo-Hardung-Michael-Bischof-soll-uebernehmen-id31672706.html",
+     "quelle": "n-tv.de"
+    },
+    {
+     "titel": "Adi Hütter bekommt einen neuen Sportdirektor",
+     "url": "https://fan.at/news/6b2a5fb50021b6e1fbd07a0a",
+     "quelle": "fan.at"
+    }
+   ]
+  },
+  {
+   "begriff": "adana 01 - amed",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 22 Dec 2026 09:10:00 -0800",
+   "news": [
+    {
+     "titel": "Adana 01 - Amed SK Maçı 1-3 Sona Erdi",
+     "url": "https://www.ensondakika.com.tr/adana-01-amed-sk-maci-1-3-sona-erdi/767927/",
+     "quelle": "https://www.ensondakika.com.tr/"
+    },
+    {
+     "titel": "Adana 01 FK 1-3 Amedspor (Ziraat Türkiye Kupası 5. Eleme Turu)",
+     "url": "https://www.hurriyet.com.tr/sporarena/adana-01-fk-1-3-amedspor-ziraat-turkiye-kupasi-5-eleme-turu-43422613",
+     "quelle": "Hürriyet"
+    },
+    {
+     "titel": "CANLI GOL | Adana 01 1-0 Amed SK - Mehmet Ali Buyuksayar (23. dakika)",
+     "url": "https://www.canligaste.com/canli-gol-adana-01-1-0-amed-sk-mehmet-ali-buyuksayar-23-dakika/977686/",
+     "quelle": "Canlı Gaste"
+    }
+   ]
+  },
+  {
+   "begriff": "xbox störung",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 22 Dec 2026 09:10:00 -0800",
+   "news": [
+    {
+     "titel": "Xbox Network-Störung: Serverdown, Status und wann die Server wieder gehen im Live-Ticker",
+     "url": "https://www.gamepro.de/artikel/xbox-network-stoerung-dezember-2026,3465559.html",
+     "quelle": "GamePro"
+    },
+    {
+     "titel": "Xbox Network : Hunderte Spieler melden Xbox-Ausfall",
+     "url": "https://www.xboxdynasty.de/news/xbox-network/hunderte-spieler-melden-xbox-ausfall/",
+     "quelle": "XboxDynasty"
+    },
+    {
+     "titel": "Microsoft-Störung: Probleme bei Microsoft 365, Xbox und weiteren Diensten",
+     "url": "https://www.teltarif.de/microsoft-stoerung-2212/news/107621.html",
+     "quelle": "Teltarif"
+    }
+   ]
+  },
+  {
+   "begriff": "vol de données",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Tue, 22 Dec 2026 01:00:00 -0800",
+   "seit": "Tue, 22 Dec 2026 09:00:00 -0800",
    "news": [
     {
-     "titel": "Dieb klaut Handy aus Paket – und legt PET-Flasche hinein",
-     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/frecher-diebstahl-dieb-klaut-handy-aus-paket-und-legt-pet-flasche-hinein",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Darum haben Sie Ihre Weinflaschen schon immer falsch aufs Kassenband gelegt",
-     "url": "https://www.falstaff.com/at/news/darum-haben-sie-ihre-weinflaschen-schon-immer-falsch-aufs-kassenband-gelegt",
-     "quelle": "Falstaff"
-    },
-    {
-     "titel": "Flaschen aufs Kassenband: Experte erklärt, warum Sie den Boden nach vorne legen müssen",
-     "url": "https://www.fr.de/verbraucher/flaschen-aufs-kassenband-warum-der-boden-nach-vorne-muss-94648765.html",
-     "quelle": "Frankfurter Rundschau"
-    }
-   ]
-  },
-  {
-   "begriff": "loteria de navidad 2026",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 01:00:00 -0800",
-   "news": [
-    {
-     "titel": "Lotería de Navidad 2026, en directo el sorteo: Comienza el sorteo de Lotería de Navidad en el Teatro Real",
-     "url": "https://www.rtve.es/rtve/20261222/loteria-navidad-2026-directo-sorteo-resumen/17361541.shtml",
-     "quelle": "RTVE.es"
-    },
-    {
-     "titel": "Las mejores apps para comprobar si tu décimo tiene premio en la Lotería de Navidad",
-     "url": "https://www.20minutos.es/tecnologia/aplicaciones/mejores-apps-comprobar-decimo-premiado-loteria-navidad_5086545_0.html",
-     "quelle": "20 Minutos"
-    },
-    {
-     "titel": "Los cuartos premios del sorteo de Navidad 2026",
-     "url": "https://elpais.com/loteria-de-navidad/2026-12-22/los-cuartos-premios-del-sorteo-de-navidad.html",
-     "quelle": "EL PAÍS"
-    }
-   ]
-  },
-  {
-   "begriff": "wettingen",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "titel": "Senior gerät bei Wettingen auf die Gegenfahrbahn – zwei Autos total beschädigt",
-     "url": "https://www.badenertagblatt.ch/aargau/baden/76-jaehriger-kollidiert-bei-wettingen-mit-gegenverkehr-ld.4288785",
-     "quelle": "Badener Tagblatt"
-    },
-    {
-     "titel": "Wettingen: Auf Gegenfahrbahn geraten und verunfallt",
-     "url": "https://www.fricktal.info/news/polizeimeldungen/wettingen-auf-gegenfahrbahn-geraten-und-verunfallt.html",
-     "quelle": "Fricktal.info"
-    },
-    {
-     "titel": "Skoda gerät auf Gegenfahrbahn und kracht in Toyota – beide Autos haben Totalschaden",
-     "url": "https://polizei.news/2026/12/21/skoda-geraet-auf-gegenfahrbahn-und-kracht-in-toyota-beide-autos-haben-totalschaden/",
-     "quelle": "Polizei.news"
-    }
-   ]
-  },
-  {
-   "begriff": "bkw aktie",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Tue, 22 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "BKW senkt Gewinnprognose für 2026 deutlich",
-     "url": "https://www.srf.ch/news/wirtschaft/schlechtere-wetterbedingungen-bkw-senkt-gewinnprognose-fuer-2026-deutlich",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "BKW senkt Prognose zum Betriebsgewinn deutlich",
-     "url": "https://www.swissinfo.ch/ger/bkw-senkt-prognose-zum-betriebsgewinn-deutlich/92581791",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "BKW kappt Jahresziel",
-     "url": "https://www.cash.ch/news/top-news/bkw-kappt-jahresziel-994411",
-     "quelle": "Cash"
-    }
-   ]
-  },
-  {
-   "begriff": "cabane de l'a neuve",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "Valais : fermeture immédiate de la Cabane de l'A Neuve pour raisons de sécurité",
-     "url": "https://www.20min.ch/fr/story/valais-le-canton-ferme-avec-effet-immediat-un-refuge-de-montagne-103689800",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Lacunes de sécurité incendie: un refuge fermé avec effet immédiat en Valais",
-     "url": "https://www.lematin.ch/story/valais-lacunes-de-securite-incendie-un-refuge-ferme-avec-effet-immediat-103689925",
+     "titel": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA",
+     "url": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
      "quelle": "Le Matin"
     },
     {
-     "titel": "Une cabane valaisanne du CAS ferme du jour au lendemain, juste avant ses 100 ans",
-     "url": "https://www.24heures.ch/valais-la-cabane-de-la-neuve-ferme-avec-effet-immediat-399486719546",
+     "titel": "Des pirates utilisent l’IA pour dérober des données à la Vaudoise Assurances",
+     "url": "https://www.24heures.ch/vaudoise-assurances-donnees-volees-lors-dune-cyberattaque-113568854242",
      "quelle": "24 Heures"
+    },
+    {
+     "titel": "Finance: Des données clients de la Vaudoise volées par des hackers",
+     "url": "https://www.blick.ch/fr/economie/finance-des-donnees-clients-de-la-vaudoise-volees-par-des-hackers/47hr6nl",
+     "quelle": "Blick"
     }
    ]
   },
   {
-   "begriff": "kongress der vereinigten staaten",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 00:20:00 -0800",
+   "begriff": "hacker",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Tue, 22 Dec 2026 08:30:00 -0800",
    "news": [
     {
-     "titel": "USA: US-Kongress erschwert Chiplieferungen nach China",
-     "url": "https://www.zeit.de/politik/ausland/2026-12/exportkontrollen-ki-chips-usa-kongress-repraesentantenhaus-nvidia-china-match-act",
-     "quelle": "DIE ZEIT"
+     "titel": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+     "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+     "quelle": "Unit 42"
     },
     {
-     "titel": "«Stoppschild für Jensen Huang und Nvidia»: US-Kongress will KI-Chips von China fernhalten",
-     "url": "https://www.20min.ch/story/us-kongress-keine-ki-chips-mehr-fuer-china-peking-droht-mit-massnahmen-103689932",
-     "quelle": "20 Minuten"
+     "titel": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+     "quelle": "Microsoft"
     },
     {
-     "titel": "Nach Nvidia-Skandal: US-Kongress beschliesst härtere Chip-Kontrollen gegen China",
-     "url": "https://www.fuw.ch/chip-exportkontrollen-us-parlament-stimmt-331-zu-0-fuer-gesetz-470046034703",
-     "quelle": "Finanz und Wirtschaft"
+     "titel": "Exclusive | He Built an AI Tool to Fix Networks. Hackers Turned It Into a Weapon.",
+     "url": "https://www.wsj.com/tech/cybersecurity/how-artex-became-the-open-source-weapon-for-global-hackers-543613fc",
+     "quelle": "WSJ"
     }
    ]
   },
   {
-   "begriff": "jost kobusch",
+   "begriff": "corinne suter",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Tue, 22 Dec 2026 00:00:00 -0800",
+   "seit": "Tue, 22 Dec 2026 08:20:00 -0800",
    "news": [
     {
-     "titel": "Rückschlag für Extrem-Bergsteiger: Jost Kobusch aus Borgholzhausen im Krankenhaus",
-     "url": "https://www.nw.de/lokal/kreis_guetersloh/borgholzhausen/24487271_Rueckschlag-fuer-Extrem-Bergsteiger-Jost-Kobusch-aus-Borgholzhausen-im-Krankenhaus.html",
-     "quelle": "Neue Westfälische"
-    },
-    {
-     "titel": "Ohne Sauerstoff: Deutscher will Everest im Winter bezwingen",
-     "url": "https://www.blick.ch/ausland/jost-kobusch-allein-im-winter-auf-den-everest-ohne-sauerstoff/8yzn925",
+     "titel": "Skistar Corinne Suter zwischen Abfahrt und Modewelt (B+)",
+     "url": "https://www.blick.ch/sport/ski/skistar-corinne-suter-zwischen-abfahrt-und-modewelt/3fqvhyc",
      "quelle": "Blick"
     },
     {
-     "titel": "Mount Everest im Winter: Jost Kobusch vor Besteigung im Interview",
-     "url": "https://www.faz.net/aktuell/sport/wintersport/mount-everest-im-winter-jost-kobusch-vor-besteigung-im-interview-accg-201783941.html",
+     "titel": "Ski Alpin: Cornelia Hütter wird nie mehr in St. Moritz starten",
+     "url": "https://sport.ch/skialpin/1683939/conny-huetters-nasser-abschied-von-st-moritz-fuer-mich-geschichte",
+     "quelle": "sport.ch"
+    },
+    {
+     "titel": "Konsternation in St. Moritz - OK-Präsident Miozzari: «Zwei von drei Absagen ist extrem»",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-frauen/konsternation-in-st-moritz-ok-praesident-miozzari-zwei-von-drei-absagen-ist-extrem",
+     "quelle": "SRF"
+    }
+   ]
+  },
+  {
+   "begriff": "gegenoffensive",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 22 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "titel": "Krieg in der Ukraine - Ukraine: Weitere 100 Quadratkilometer im Osten zurückerobert",
+     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-weitere-100-quadratkilometer-im-osten-zurueckerobert",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Ukraine erreicht bei Operation «Vivaldi» den Zherebets",
+     "url": "https://www.blick.ch/ausland/ukraine-erreicht-bei-operation-vivaldi-den-zherebets/1brcq3y",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Kommandeur erwartet \"Schlacht, die das Schicksal des Krieges entscheiden wird\"",
+     "url": "https://www.n-tv.de/politik/Kommandeur-erwartet-Schlacht-die-Kriegsschicksal-entscheiden-wird-id31669408.html",
+     "quelle": "n-tv.de"
+    }
+   ]
+  },
+  {
+   "begriff": "coinbase",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 22 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html",
+     "quelle": "Yahoo Finance"
+    },
+    {
+     "titel": "Crypto firms join forces to protect Ethereum against quantum computing threats",
+     "url": "https://www.aa.com.tr/en/economy/crypto-firms-join-forces-to-protect-ethereum-against-quantum-computing-threats/4167653",
+     "quelle": "Anadolu Ajansı"
+    },
+    {
+     "titel": "Ethereum Post-Quantum Security: Institutional Alliance Advances",
+     "url": "https://en.cryptonomist.ch/2026/12/22/ethereum-post-quantum-security/",
+     "quelle": "The Cryptonomist"
+    }
+   ]
+  },
+  {
+   "begriff": "schulden",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 22 Dec 2026 07:20:00 -0800",
+   "news": [
+    {
+     "titel": "Schuldenstand: Öffentliche Schulden steigen im dritten Quartal weiter",
+     "url": "https://www.zeit.de/politik/deutschland/2026-12/oeffentliche-schulden-deutschland-statistisches-bundesamt-bund-laender-gemeinden-gxe",
+     "quelle": "DIE ZEIT"
+    },
+    {
+     "titel": "Schulden öffentlicher Haushalte Deutschlands steigen im 3Q um 1,9%",
+     "url": "https://www.finanzen.ch/nachrichten/aktien/schulden-oeffentlicher-haushalte-deutschlands-steigen-im-3q-um-1-9percent-1036849882",
+     "quelle": "Finanzen.ch"
+    },
+    {
+     "titel": "Deutsche Staatsschulden bei 2807 Milliarden Euro: Schuldenquote steigt bis 2030 auf 78 Prozent",
+     "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-staatsschulden-bei-2807-milliarden-euro-schuldenquote-steigt-bis-2030-auf-78-prozent-201799195.html",
      "quelle": "FAZ"
     }
    ]
   },
   {
-   "begriff": "ev zug",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 00:00:00 -0800",
+   "begriff": "incidente stradale",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 22 Dec 2026 07:00:00 -0800",
    "news": [
     {
-     "titel": "Brendan Lemieux – Prag statt Davos und Zug?",
-     "url": "https://www.watson.ch/sport/eismeister-zaugg/481706709-brendan-lemieux-koennte-nach-prag-wechseln-das-koennte-der-ev-zug-machen",
-     "quelle": "Watson"
+     "titel": "Incidente in A1, tir esce e sfiora la ferrovia",
+     "url": "https://www.teletruria.it/notizie/cronaca/incidente-in-a1-tir-esce-e-sfiora-la-ferrovia/",
+     "quelle": "Teletruria"
     },
     {
-     "titel": "Eishockey, HC Davos: Alston nennt die Gründe für die Trennung von Lemieux und Nussbaumer",
-     "url": "https://sport.ch/hc-davos/1684003/sportchef-alston-spricht-ueber-die-faelle-lemieux-und-nussbaumer",
-     "quelle": "sport.ch"
+     "titel": "Arezzo, autoarticolato si ribalta in autostrada: 33enne in codice rosso",
+     "url": "https://www.sr71.it/2026/12/22/arezzo-autoarticolato-si-ribalta-in-autostrada-33enne-in-codice-rosso/",
+     "quelle": "Sr 71"
     },
     {
-     "titel": "Vorzeitige Nussbaumer-Rückkehr nach Genf stockt am Geld",
-     "url": "https://www.swisshabs.ch/de/artikel/vorzeitige-nussbaumer-ruckkehr-nach-genf-stockt-am-geld",
-     "quelle": "SwissHabs"
-    }
-   ]
-  },
-  {
-   "begriff": "vol",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 21 Dec 2026 23:40:00 -0800",
-   "news": [
-    {
-     "titel": "Zurich-Florence: Un vol Swiss atterrit à 100 km de sa destination initiale",
-     "url": "https://www.lematin.ch/story/zurich-florence-un-vol-swiss-atterrit-a-100-km-de-sa-destination-initiale-103689938",
-     "quelle": "Le Matin"
-    },
-    {
-     "titel": "Un vol Swiss pour Florence se pose à Bologne à cause de la météo",
-     "url": "https://www.24heures.ch/swiss-un-avion-deroute-de-florence-vers-bologne-355320380674",
-     "quelle": "24 Heures"
-    },
-    {
-     "titel": "Une odeur suspecte lors d’un vol Swiss force les pilotes à émettre un signal d’urgence",
-     "url": "https://www.24heures.ch/swiss-odeur-suspecte-et-alerte-sur-un-vol-zurich-athenes-628005953043",
-     "quelle": "24 Heures"
-    }
-   ]
-  },
-  {
-   "begriff": "florence schnydrig moser",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Mon, 21 Dec 2026 23:40:00 -0800",
-   "news": [
-    {
-     "titel": "ZKB-Private-Banking-Chefin tritt zurück - per sofort!",
-     "url": "https://www.blick.ch/wirtschaft/zkb-private-banking-chefin-tritt-zurueck-per-sofort/3jsg2fc",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Führungsbeben bei der ZKB: Private-Banking-Chefin tritt per sofort zurück",
-     "url": "https://www.tagesanzeiger.ch/zuercher-kantonalbank-private-banking-chefin-tritt-zurueck-750655182895",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Zürcher Kantonalbank: Private-Banking-Chefin tritt sofort zurück",
-     "url": "https://www.swissinfo.ch/ger/z%C3%BCrcher-kantonalbank%3A-private-banking-chefin-tritt-sofort-zur%C3%BCck/92581690",
-     "quelle": "SWI swissinfo.ch"
+     "titel": "Mezzo pesante esce dalla corsia A1 e si ribalta: grave un 33enne",
+     "url": "https://www.arezzonotizie.it/cronaca/incidente-stradale/mezzo-pesante-ribaltato-ferito-33enne.html",
+     "quelle": "ArezzoNotizie"
     }
    ]
   }
@@ -2428,6 +2428,116 @@
       "titel": "ZKB-Private-Banking-Chefin tritt zurück - per sofort!",
       "url": "https://www.blick.ch/wirtschaft/zkb-private-banking-chefin-tritt-zurueck-per-sofort/3jsg2fc",
       "quelle": "Blick"
+     }
+    ]
+   },
+   "eintracht frankfurt": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nächster Personal-Knall bei Eintracht Frankfurt!",
+      "url": "https://sportbild.bild.de/fussball/eintracht-frankfurt/naechster-personal-knall-bei-eintracht-frankfurt-6b2a4ebbfdf90f269f74bcdd",
+      "quelle": "Sport Bild"
+     }
+    ]
+   },
+   "adana 01 - amed": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Adana 01 - Amed SK Maçı 1-3 Sona Erdi",
+      "url": "https://www.ensondakika.com.tr/adana-01-amed-sk-maci-1-3-sona-erdi/767927/",
+      "quelle": "https://www.ensondakika.com.tr/"
+     }
+    ]
+   },
+   "xbox störung": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Xbox Network-Störung: Serverdown, Status und wann die Server wieder gehen im Live-Ticker",
+      "url": "https://www.gamepro.de/artikel/xbox-network-stoerung-dezember-2026,3465559.html",
+      "quelle": "GamePro"
+     }
+    ]
+   },
+   "vol de données": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Cyberattaque chez la Vaudoise: des données sensibles dérobées par IA",
+      "url": "https://www.lematin.ch/story/cyberattaque-la-vaudoise-assurances-victime-d-un-vol-de-donnees-par-ia-103690233",
+      "quelle": "Le Matin"
+     }
+    ]
+   },
+   "hacker": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "quelle": "Unit 42"
+     }
+    ]
+   },
+   "corinne suter": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Skistar Corinne Suter zwischen Abfahrt und Modewelt (B+)",
+      "url": "https://www.blick.ch/sport/ski/skistar-corinne-suter-zwischen-abfahrt-und-modewelt/3fqvhyc",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "gegenoffensive": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Krieg in der Ukraine - Ukraine: Weitere 100 Quadratkilometer im Osten zurückerobert",
+      "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-ukraine-weitere-100-quadratkilometer-im-osten-zurueckerobert",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "coinbase": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitmine-immersion-technologies-bmnr-ties-110855333.html",
+      "quelle": "Yahoo Finance"
+     }
+    ]
+   },
+   "schulden": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Schuldenstand: Öffentliche Schulden steigen im dritten Quartal weiter",
+      "url": "https://www.zeit.de/politik/deutschland/2026-12/oeffentliche-schulden-deutschland-statistisches-bundesamt-bund-laender-gemeinden-gxe",
+      "quelle": "DIE ZEIT"
+     }
+    ]
+   },
+   "incidente stradale": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Incidente in A1, tir esce e sfiora la ferrovia",
+      "url": "https://www.teletruria.it/notizie/cronaca/incidente-in-a1-tir-esce-e-sfiora-la-ferrovia/",
+      "quelle": "Teletruria"
      }
     ]
    }
