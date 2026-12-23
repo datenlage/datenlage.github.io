@@ -1,212 +1,233 @@
 {
- "aktualisiert": "2026-12-22T23:17:01+00:00",
+ "aktualisiert": "2026-12-23T06:14:22+00:00",
  "aktuell": [
   {
-   "begriff": "radio télévision suisse",
+   "begriff": "погода",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 14:10:00 -0800",
+   "seit": "Tue, 22 Dec 2026 22:00:00 -0800",
    "news": [
     {
-     "titel": "National League : Bienne battu 4-2 à Davos, 8e revers de rang",
-     "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-bienne-battu-4-2-a-davos-8e-revers-de-rang-29456813.html",
-     "quelle": "rts.ch"
+     "titel": "Погода на январь 2027 года по приметам: когда будут морозы, снегопады и оттепели",
+     "url": "https://newizv.ru/news/2026-12-22/pogoda-na-yanvar-2027-goda-po-primetam-kogda-budut-morozy-snegopady-i-ottepeli-450734",
+     "quelle": "newizv.ru"
     },
     {
-     "titel": "Hockey: Toujours pas de victoire pour le Bienne d'Olli Jokinen",
-     "url": "https://www.blick.ch/fr/sport/hockey/national-league/hockey-toujours-pas-de-victoire-pour-le-bienne-dolli-jokinen/fbn342d",
+     "titel": "Синоптики прогнозируют аномальное тепло в России на Новый год — Новости Карелии и Петрозаводска",
+     "url": "https://karelinform.ru/news/2026-12-21/sinoptiki-prognoziruyut-anomalnoe-teplo-v-rossii-na-novyy-god-5763776",
+     "quelle": "karelinform.ru"
+    },
+    {
+     "titel": "В Поволжье прогнозируют теплый январь и сухую погоду в ближайшие две недели",
+     "url": "https://www.business-gazeta.ru/news/718802",
+     "quelle": "БИЗНЕС Online — Новости Казани"
+    }
+   ]
+  },
+  {
+   "begriff": "beobachter",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 22 Dec 2026 21:20:00 -0800",
+   "news": [
+    {
+     "titel": "Mit über 10’000 Franken privilegiert – trotzdem wird es eng",
+     "url": "https://www.beobachter.ch/geld/es-schockiert-mich-wie-schnell-das-geld-weggeht-980110",
+     "quelle": "Beobachter"
+    },
+    {
+     "titel": "«Am Limit»: Schwyzer Familie lebt von 6350 Fr. im Monat",
+     "url": "https://www.beobachter.ch/geld/wir-leben-zu-dritt-von-6350-franken-und-sind-am-limit-980407",
+     "quelle": "Beobachter"
+    },
+    {
+     "titel": "Kirche ärgert sich über Beobachter-Ratgeber",
+     "url": "https://www.beobachter.ch/gesellschaft/ratgeber-zu-kirchenaustritt-erzurnt-glaubige-994232",
+     "quelle": "Beobachter"
+    }
+   ]
+  },
+  {
+   "begriff": "galaxus",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 22 Dec 2026 21:20:00 -0800",
+   "news": [
+    {
+     "titel": "Kunden ärgern sich über Riesen-Kartons der Online-Händler (B+)",
+     "url": "https://www.blick.ch/wirtschaft/galaxus-und-landi-aerger-ueber-zu-grosse-pakete/1y829f1",
      "quelle": "Blick"
     },
     {
-     "titel": "Le nouveau coach de Bienne a-t-il déjà baissé les bras?",
-     "url": "https://www.watson.ch/fr/sport/hockey-sur-glace/117410501-le-nouveau-coach-de-bienne-a-t-il-deja-baisse-les-bras",
+     "titel": "Versandhandel: Forscher aus Bayern suchen nach der optimalen Paketgröße - Bayern - SZ.de",
+     "url": "https://www.sueddeutsche.de/bayern/online-shopping-pakete-versand-umwelt-forschung-li.3600067",
+     "quelle": "SZ.de"
+    },
+    {
+     "titel": "Pakete: Ein bisschen Luft muss rein",
+     "url": "https://www.deutschlandfunknova.de/beitrag/pakete-ein-bisschen-luft-muss-rein",
+     "quelle": "Deutschlandfunk Nova"
+    }
+   ]
+  },
+  {
+   "begriff": "ukraine",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 22 Dec 2026 20:40:00 -0800",
+   "news": [
+    {
+     "titel": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+     "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+     "quelle": "The Guardian"
+    },
+    {
+     "titel": "What we know about Ukraine's new ballistic missile",
+     "url": "https://www.bbc.com/news/videos/c9lyylzgen4xo",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "Ukraine's success with new military weapon is 'great,' US ambassador to NATO says",
+     "url": "https://www.foxnews.com/video/6410057871112",
+     "quelle": "Fox News"
+    }
+   ]
+  },
+  {
+   "begriff": "ramon zenhäusern",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Tue, 22 Dec 2026 20:00:00 -0800",
+   "news": [
+    {
+     "titel": "Ramon Zenhäusern wird nach seinem Exploit in Alta Badia in Madonna di Campiglio wieder in den Top 30 starten",
+     "url": "https://sport.ch/skialpin/1684900/ramon-zenhaeusern-profitiert-bereits-am-mittwoch-von-seinem-exploit-in-alta-badia",
+     "quelle": "sport.ch"
+    },
+    {
+     "titel": "Dreieinhalb WM-Limiten - Dank Meillard, Zenhäusern und Co.: Die Slalom-Asse machen Freude",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/dreieinhalb-wm-limiten-dank-meillard-zenhaeusern-und-co-die-slalom-asse-machen-freude",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Zenhäusern glaubt jetzt fest an Teilnahme an Heim-WM: «Wenn ich das nicht schaffe …»",
+     "url": "https://www.watson.ch/sport/wintersport/929045967-ramon-zenhaeusern-glaenzt-nach-leidenszeit-jetzt-will-er-an-die-heim-wm",
      "quelle": "Watson"
     }
    ]
   },
   {
-   "begriff": "henry coates",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 22 Dec 2026 13:40:00 -0800",
-   "news": [
-    {
-     "titel": "World Darts Championship: Gian van Veen breezes into third round as Gary Anderson, Raymond van Barneveld impress",
-     "url": "https://www.skysports.com/darts/news/13626876/world-darts-championship-gian-van-veen-breezes-into-third-round-as-gary-anderson-raymond-van-barneveld-impress",
-     "quelle": "Sky Sports"
-    },
-    {
-     "titel": "Henry Coates issued urgent ban by family at World Darts Championship",
-     "url": "https://www.express.co.uk/sport/othersport/2276319/henry-coates-ban-world-darts-championship",
-     "quelle": "Daily Express"
-    },
-    {
-     "titel": "Anderson dominates as five-time champion rolls back the years",
-     "url": "https://www.flashscore.com/news/pdc-world-darts-championship-day-twelve-live-updates-december-22/2B5nD9t0/",
-     "quelle": "Flashscore.com"
-    }
-   ]
-  },
-  {
-   "begriff": "gary anderson",
+   "begriff": "novak djokovic",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 13:00:00 -0800",
+   "seit": "Tue, 22 Dec 2026 19:50:00 -0800",
    "news": [
     {
-     "titel": "Anderson and Smith Renew Rivalry at Alexandra Palace",
-     "url": "https://cwibc.co.id/en/anderson-smith-alexandra-palace-rivalry",
-     "quelle": "cwibc.co.id"
+     "titel": "Novak Djokovic’s 25th Grand Slam: Former World No. 2 Explains Why the Door Isn’t Closed",
+     "url": "https://www.yardbarker.com/tennis/articles/novak_djokovics_25th_grand_slam_former_world_no_2_explains_why_the_door_isnt_closed/s1_17730_44748454",
+     "quelle": "Yardbarker"
     },
     {
-     "titel": "PDC Darts | Darts Live Scores, Darts Results & Darts Tickets",
-     "url": "https://www.pdc.tv/news/2026/december/22/michael-smith-relishing-return-to-world-championship-limelight/",
-     "quelle": "PDC"
+     "titel": "‘Shutting us all up’ – Rafael Nadal defended after Novak Djokovic Grand Slam furore",
+     "url": "https://www.tennis365.com/tennis-news/shutting-up-rafael-nadal-defended-novak-djokovic-grand-slam-furore",
+     "quelle": "Tennis365"
     },
     {
-     "titel": "Birthday boy Gary Anderson routs Michael Smith at World Darts Championship",
-     "url": "https://www.espn.co.uk/darts/story/_/id/50861734/gary-anderson-michael-smith-world-darts-championship",
-     "quelle": "ESPN"
+     "titel": "Why 'complete unknown' Djokovic could still win 25th major",
+     "url": "https://www.tntsports.co.uk/tennis/why-novak-djokovic-win-25th-grand-slam-alex-corretja-agrees-rafael-nadal_sto23365552/story.shtml",
+     "quelle": "TNT Sports"
     }
    ]
   },
   {
-   "begriff": "colturi",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 13:00:00 -0800",
+   "begriff": "clint eastwood",
+   "traffic": 5000,
+   "traffic_text": "5000+",
+   "seit": "Tue, 22 Dec 2026 18:10:00 -0800",
    "news": [
     {
-     "titel": "Lara Colturi commands the lead at World Cup slalom in Courchevel",
-     "url": "https://www.nbcsports.com/watch/lara-colturi-commands-the-lead-at-world-cup-slalom-in-courchevel",
-     "quelle": "NBC Sports"
+     "titel": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+     "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+     "quelle": "WSJ"
     },
     {
-     "titel": "Mikaela Shiffrin to Skip Night Slalom World Cup at Courchevel, France",
-     "url": "https://snowbrains.com/mikaela-shiffrin-to-skip-night-slalom-world-cup-at-courchevel-2026/",
-     "quelle": "SnowBrains"
+     "titel": "Celebrities pay tribute to Clint Eastwood after his death at 96",
+     "url": "https://www.ksbw.com/article/the-rock-clint-eastwood-morgan-freeman-death-at-96/74777419",
+     "quelle": "KSBW"
     },
     {
-     "titel": "APTOPIX France World Cup Alpine Skiing",
-     "url": "https://www.newsbreak.com/the-daily-sun-1591630/5085897289044-aptopix-france-world-cup-alpine-skiing",
-     "quelle": "NewsBreak: Local News & Alerts"
+     "titel": "The Ultimate American Cowboy",
+     "url": "https://www.theatlantic.com/culture/2026/12/clint-eastwood-appreciation/689942/",
+     "quelle": "The Atlantic"
     }
    ]
   },
   {
-   "begriff": "srf st moritz",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Tue, 22 Dec 2026 12:50:00 -0800",
+   "begriff": "christmas 2026",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Tue, 22 Dec 2026 15:40:00 -0800",
    "news": [
     {
-     "titel": "Food Waste am White Turf in St. Moritz «tut weh»",
-     "url": "https://www.nau.ch/news/schweiz/food-waste-am-white-turf-in-st-moritz-tut-weh-67218301",
-     "quelle": "Nau.ch"
+     "titel": "White Christmas: See If Your City Is Forecast for Snow",
+     "url": "https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html",
+     "quelle": "The New York Times"
     },
     {
-     "titel": "Die wildesten Storys aus der SRF-Doku über St. Moritz",
-     "url": "https://www.blick.ch/people-tv/schweiz/srf-die-wildesten-storys-aus-der-st-moritz-doku/gy0fl5w",
+     "titel": "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
+     "url": "https://www.foxweather.com/weather-news/exclusive-fox-weather-white-christmas-forecast-regions-2026",
+     "quelle": "FOX Weather"
+    },
+    {
+     "titel": "White Christmas forecast hinges on a holiday week storm",
+     "url": "https://weather.com/2026/12/22/holiday/christmas/white-christmas-forecast-el-nino-2026",
+     "quelle": "The Weather Channel"
+    }
+   ]
+  },
+  {
+   "begriff": "weihnachten",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Tue, 22 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "titel": "Wo du an Weihnachten noch einkaufen kannst",
+     "url": "https://www.blick.ch/wirtschaft/coop-migros-aldi-das-sind-die-oeffnungszeiten-ueber-weihnachten/t8bjvq8",
      "quelle": "Blick"
     },
     {
-     "titel": "SRF-Serie «Inside High Society St. Moritz»: Frauen bleiben Staffage",
-     "url": "https://www.bluewin.ch/de/lifestyle/maenner-als-siebesieche-frauen-als-staffage-inklusive-anzueglicher-sprueche-li.3720357",
-     "quelle": "bluewin.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "shiffrin",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 22 Dec 2026 12:50:00 -0800",
-   "news": [
-    {
-     "titel": "Serena Williams, Simone Biles & Other American Olympics Legends Getting Left Out of Top-10 GOAT List Angers Rennae Stubbs",
-     "url": "https://sports.yahoo.com/tennis/articles/serena-williams-simone-biles-other-130332572.html",
-     "quelle": "Yahoo Sports"
+     "titel": "Drei Tage in Folge geschlossen: Die Weihnachts-Öffnungszeiten von Migros, Coop und Co.",
+     "url": "https://www.watson.ch/schweiz/konsum/769867777-so-sind-die-oeffnungszeiten-von-migros-coop-und-co-ueber-weihnachten",
+     "quelle": "Watson"
     },
     {
-     "titel": "‘Winningest skier ever’: Rennae Stubbs defends Serena Williams, Simone Biles, Mikaela Shiffrin and Lindse",
-     "url": "https://timesofindia.indiatimes.com/sports/international-sports/winningest-skier-ever-rennae-stubbs-defends-serena-williams-simone-biles-mikaela-shiffrin-and-lindsey-vonn-in-goat-debate/articleshow/136962942.cms",
-     "quelle": "The Times of India"
+     "titel": "Heiligabend und Silvester: So früh schliessen die Detailhändler ihre Läden",
+     "url": "https://www.20min.ch/story/frueher-feierabend-zeit-fuer-die-familie-laeden-schliessen-an-den-festtagen-frueher-103686511",
+     "quelle": "20 Minuten"
     }
    ]
   },
   {
-   "begriff": "lugano ambri",
+   "begriff": "radio télévision suisse",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Tue, 22 Dec 2026 12:40:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "julia roberts",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 22 Dec 2026 12:40:00 -0800",
+   "seit": "Tue, 22 Dec 2026 14:10:00 -0800",
    "news": [
     {
-     "titel": "Julia Roberts’ Broadway comeback has fans paying more for less",
-     "url": "https://www.thenews.com.pk/latest/1428564-julia-roberts-broadway-comeback-has-fans-paying-more-for-less",
-     "quelle": "The News International"
+     "titel": "Clint Eastwood, acteur, réalisateur et légende du cinéma américain, est mort à 96 ans",
+     "url": "https://www.letemps.ch/culture/ecrans/clint-eastwood-geant-de-hollywood-est-mort",
+     "quelle": "Le Temps"
     },
     {
-     "titel": "Julia Roberts' Broadway Comeback After 20 Years Features a Near-Silent Role and Tickets Near $1,000",
-     "url": "https://www.ibtimes.co.uk/julia-roberts-broadway-return-small-mouth-sounds-1840121",
-     "quelle": "International Business Times UK"
+     "titel": "Clint Eastwood, l’acteur légendaire et titan d’Hollywood, est mort à 96 ans",
+     "url": "https://www.lepoint.fr/culture/clint-eastwood-lacteur-legendaire-et-titan-dhollywood-est-mort-a-96-ans-EVGG43MEARAA5JKL3VCUK5GEFA/",
+     "quelle": "Le Point"
     },
     {
-     "titel": "EXCLUSIVE: Julia Roberts' Broadway Return Could Leave Fans Disappointed as Insiders Claim Expensive Tickets Will Buy Them Very Little Dialogue",
-     "url": "https://radaronline.com/p/julia-roberts-broadway-return-expensive-tickets-limited-dialogue/",
-     "quelle": "RadarOnline"
-    }
-   ]
-  },
-  {
-   "begriff": "inter",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Tue, 22 Dec 2026 12:30:00 -0800",
-   "news": [
-    {
-     "titel": "Inter Milan vs Lazio: Italian Super Cup stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ckx28817nrqqt",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "No More Titles for Akanji: Inter Falls to Lazio in the Final",
-     "url": "https://www.bluewin.ch/en/sport/football/no-more-titles-for-akanji-inter-falls-to-lazio-in-the-final-li.3725936",
-     "quelle": "bluewin.ch"
-    },
-    {
-     "titel": "Licensable picture: FC Internazionale v SS Lazio - Supercoppa Italiana Final",
-     "url": "https://www.reutersconnect.com/item/fc-internazionale-v-ss-lazio-supercoppa-italiana-final/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMDRNTlAzUQ",
-     "quelle": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "begriff": "sporting – estoril",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Tue, 22 Dec 2026 12:20:00 -0800",
-   "news": [
-    {
-     "titel": "Sporting-Estoril: leão não quer perder terreno antes do dérbi",
-     "url": "https://www.abola.pt/futebol/jogo/sporting-estoril-11216381/liveblog",
-     "quelle": "A Bola"
-    },
-    {
-     "titel": "▶️ De cabeça após cruzamento de Zalazar, Ioannidis assina o 3-1 para o Sporting CP",
-     "url": "https://www.sporttv.pt/noticias/920740/-de-cabeca-apos-cruzamento-de-zalazar-ioannidis-assina-o-3-1-para-o-sporting-cp",
-     "quelle": "Sport TV"
-    },
-    {
-     "titel": "Yanis Begraoui abre o placar e Estoril sai na frente em Alvalade",
-     "url": "https://www.tufutbolero.com/pt/noticias/yanis-begraoui-abre-o-placar-e-estoril-sai-na-frente-em-491aeb",
-     "quelle": "Tu Futbolero"
+     "titel": "Clint Eastwood, acteur et réalisateur à la carrière hors norme, est mort",
+     "url": "https://www.lemonde.fr/disparitions/article/2026/12/23/clint-eastwood-acteur-et-realisateur-a-la-carriere-hors-norme-est-mort_6824734_3382.html",
+     "quelle": "Le Monde.fr"
     }
    ]
   }
@@ -2621,6 +2642,118 @@
       "titel": "Sporting-Estoril: leão não quer perder terreno antes do dérbi",
       "url": "https://www.abola.pt/futebol/jogo/sporting-estoril-11216381/liveblog",
       "quelle": "A Bola"
+     }
+    ]
+   }
+  },
+  "2026-12-23": {
+   "погода": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Погода на январь 2027 года по приметам: когда будут морозы, снегопады и оттепели",
+      "url": "https://newizv.ru/news/2026-12-22/pogoda-na-yanvar-2027-goda-po-primetam-kogda-budut-morozy-snegopady-i-ottepeli-450734",
+      "quelle": "newizv.ru"
+     }
+    ]
+   },
+   "beobachter": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Mit über 10’000 Franken privilegiert – trotzdem wird es eng",
+      "url": "https://www.beobachter.ch/geld/es-schockiert-mich-wie-schnell-das-geld-weggeht-980110",
+      "quelle": "Beobachter"
+     }
+    ]
+   },
+   "galaxus": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Kunden ärgern sich über Riesen-Kartons der Online-Händler (B+)",
+      "url": "https://www.blick.ch/wirtschaft/galaxus-und-landi-aerger-ueber-zu-grosse-pakete/1y829f1",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "ukraine": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ukraine war briefing: Kyiv strikes Russia with first locally made ballistic missile; IMF warns of mounting debt",
+      "url": "https://www.theguardian.com/world/2026/dec/23/ukraine-war-briefing-kyiv-strikes-russia-with-first-locally-made-ballistic-missile-imf-warns-of-mounting-debt",
+      "quelle": "The Guardian"
+     }
+    ]
+   },
+   "ramon zenhäusern": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ramon Zenhäusern wird nach seinem Exploit in Alta Badia in Madonna di Campiglio wieder in den Top 30 starten",
+      "url": "https://sport.ch/skialpin/1684900/ramon-zenhaeusern-profitiert-bereits-am-mittwoch-von-seinem-exploit-in-alta-badia",
+      "quelle": "sport.ch"
+     }
+    ]
+   },
+   "novak djokovic": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Novak Djokovic’s 25th Grand Slam: Former World No. 2 Explains Why the Door Isn’t Closed",
+      "url": "https://www.yardbarker.com/tennis/articles/novak_djokovics_25th_grand_slam_former_world_no_2_explains_why_the_door_isnt_closed/s1_17730_44748454",
+      "quelle": "Yardbarker"
+     }
+    ]
+   },
+   "clint eastwood": {
+    "traffic": 5000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Clint Eastwood, Hollywood Giant, Quiet Tough Guy, Dies at 96",
+      "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c",
+      "quelle": "WSJ"
+     }
+    ]
+   },
+   "christmas 2026": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "White Christmas: See If Your City Is Forecast for Snow",
+      "url": "https://www.nytimes.com/interactive/2026/12/22/weather/white-christmas-2026.html",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "weihnachten": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wo du an Weihnachten noch einkaufen kannst",
+      "url": "https://www.blick.ch/wirtschaft/coop-migros-aldi-das-sind-die-oeffnungszeiten-ueber-weihnachten/t8bjvq8",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "radio télévision suisse": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Clint Eastwood, acteur, réalisateur et légende du cinéma américain, est mort à 96 ans",
+      "url": "https://www.letemps.ch/culture/ecrans/clint-eastwood-geant-de-hollywood-est-mort",
+      "quelle": "Le Temps"
      }
     ]
    }
