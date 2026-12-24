@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2018,
+ "naechstes_jahr": 2017,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Fälle aus der Liste von stopfemizid.ch ohne auffindbare Quelle: Wilchingen SH (23.02.2021, Opfer 80), Aeugst am Albis ZH (15.03.2021, Opfer 77)",
@@ -27,7 +27,12 @@
   "2019: Erste Recherche abgeschlossen – 13 vollendete Tötungen (11 Femizide, 2 mögliche) und 4 Versuche erfasst; BFS zählt 14 in Paarbeziehungen getötete Frauen (erfasst: 9 Partnerinnen/Ex-Partnerinnen) und 50 versuchte Tötungen im häuslichen Bereich. Lücken: Kanton BE (Statistik: 2 vollendete, 5 versuchte Tötungen im häuslichen Bereich, kein Fall identifiziert), SZ («Beziehungsdelikt» laut swissinfo 30.08.2019), SG (3. häusliches Tötungsdelikt laut Kapo-Statistik), TI (3. weibliches Opfer laut Polizeistatistik, wohl Versuch), Stadt Zürich Aug.–Dez. 2019, NE, VS. Archive von CH Media, Tamedia, 20min, telebasel waren nicht abrufbar",
   "2019: Unklare Hinweise prüfen – Bulle FR 14./15.09.2019 (Frau 41, «mort suspecte», Partner anwesend), La Sarraz VD 31.05.2019 (Frau 25 schwer am Hals verletzt, Mann 24 tot – Versuch mit Suizid?), Balsthal SO 25.06.2019 (Ehefrau vom Ehemann mittelschwer verletzt – versuchte Tötung?), Basel Im Rheinacker 24.04.2019 (Frau 45 vom Bruder niedergestochen – Anklage?), Locarno 31.12.2019 (Frau 52 tot, Bekannter freigelassen, vermutlich kein Tötungsdelikt)",
   "2019: Verfahrensstand prüfen – Dübendorf ZH (Urteil/Massnahme?), Rapperswil-Jona SG (Urteil?), Dietikon ZH (Datum/Rechtskraft Urteil BG Dietikon), St. Gallen (Rechtskraft KG 2022), Genf Pâquis (Versuch, Berufung?), Chêne-Bourg GE (Berufung?), Morges VD (Versuch, Rechtskraft), Arzo/Mendrisio TI (Versuch, Rechtskraft), Effretikon ZH (Versuch, Berufung), Yverdon VD (neuer Entscheid Verwahrung)",
-  "2019: Grenzfälle Küsnacht ZH, Apples VD, Mollis GL, Versuch an Kleinkind AG – siehe Issue #10"
+  "2019: Grenzfälle Küsnacht ZH, Apples VD, Mollis GL, Versuch an Kleinkind AG – siehe Issue #10",
+  "2018: Erste Recherche abgeschlossen – 9 vollendete Tötungen (5 Femizide, 4 mögliche) und 11 Versuche erfasst (Femizide: 13, mögliche: 7). Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet (Suchbudget für 2018 verwendet)",
+  "2018: Lücken laut Kriminalstatistiken – ZH (5 vollendete, 13 versuchte Tötungen im häuslichen Bereich; nur Europaallee und Winterthur gefunden), BE (3 vollendete, 1 Versuch häuslich; nur Frutigen), BL (2. häuslicher Versuch fehlt), BS (1 häuslicher Versuch, weibliches Opfer), SO (2. Versuch mit weiblichem Opfer), LU (3 häusliche Versuche), GR (2 Tötungsdelikte), ZG (3), TI (mehrere familiäre Versuche), NE (2 Versuche mit weiblichen Opfern), GE (Anstieg versuchter Tötungen). Archive von Tamedia, CH Media, Le Temps, Stadtpolizei Zürich und kapo.tg.ch waren nicht abrufbar",
+  "2018: Hinweise ohne Quelle – Ostermundigen BE (Blick-Artikel id8424040: «Beziehungsdelikt, tote Frau in Wohnung, Täter (38) stellt sich», Datum/Urteil unbekannt); Rorschach SG (Tötungsversuch bei Beziehungsdelikt laut Tagblatt-Statistikbericht); Le-Temps-Artikel «un drame endeuille Carouge», «meurtre Saint-Léonard», «un meurtre familial Porrentruy» (Jahr unklar)",
+  "2018: Verfahrensstand prüfen – Hausen AG (Bundesgericht?), Payerne VD (Rechtskraft nach Cour d'appel 2022), Yverdon VD (neuer Entscheid nach BGer 6B_162/2024), Wil SG (Rechtskraft), Thal SG (Rechtskraft Massnahme), Caslano TI (Rechtskraft), Frauenfeld TG (Urteil?), Sementina TI und Sent/Scuol GR (Versuche, Urteil?), Winterthur ZH (Versuch, Bundesgericht nach OG 2020?), Tramelan BE (Rechtskraft), Bellinzonese TI (Versuch), Mendrisiotto TI (Versuch; umfasst das Urteil den Angriff vom Dez. 2018?), GE Mutter/Sohn (genaues Datum, Gemeinde geschwärzt)",
+  "2018: Grenzfälle Clarens VD, Valangin NE, Freiburg (Anstiftung), Näfels GL, Gossau SG – siehe Issue #11"
  ],
  "erledigt": [
   2026,
@@ -37,6 +42,7 @@
   2022,
   2021,
   2020,
-  2019
+  2019,
+  2018
  ]
 }
