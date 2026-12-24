@@ -1,56 +1,194 @@
 {
- "aktualisiert": "2026-12-23T20:00:04+00:00",
+ "aktualisiert": "2026-12-24T00:29:30+00:00",
  "aktuell": [
   {
-   "begriff": "weather tomorrow",
+   "begriff": "ard programm",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 23 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "titel": "Ende von tagesschau24 und neue Sender von ARD und ZDF",
+     "url": "https://karlobag.eu/de/unterhaltung/das-ende-von-tagesschau24-nach-fast-30-jahren-und-die-neuen-fernsehangebote-von-c9bo3/",
+     "quelle": "KarloBag.eu"
+    },
+    {
+     "titel": "tagesschau24 - Rückblick auf fast 30 Jahre Sendergeschichte von tagesschau24 - hier anschauen",
+     "url": "https://www.ardmediathek.de/video/tagesschau24/rueckblick-auf-fast-30-jahre-sendergeschichte-von-tagesschau24/tagesschau24/Y3JpZDovL3RhZ2Vzc2NoYXUuZGUvOWU3YzNlNWMtMTJiMi00ZDEwLTlhY2UtOTdjMDQ3YTYyNzQ5",
+     "quelle": "ARD Mediathek"
+    },
+    {
+     "titel": "Ende des Senders tagesschau24",
+     "url": "https://www.tagesschau.de/video/video-1706384.html",
+     "quelle": "tagesschau.de"
+    }
+   ]
+  },
+  {
+   "begriff": "lhc",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Wed, 23 Dec 2026 13:20:00 -0800",
+   "news": [
+    {
+     "titel": "Syster till NHL-svensken – Djurgårdens stora framtidsnamn",
+     "url": "https://hockeysverige.se/nyheter/tom-bianca-willander-syster-djurgarden-sdhl-u18-vm-saltsjobaden-aaDJw7d81b1m/",
+     "quelle": "Hockeysverige"
+    },
+    {
+     "titel": "Elofsson kontrakterad",
+     "url": "https://www.frolundahockey.com/article/b9ratqe-24601/view",
+     "quelle": "Frölunda HC"
+    },
+    {
+     "titel": "Malou Hassinen uttagen till U18-VM",
+     "url": "https://www.sdehockeydam.se/article/0ofatqi-3ni31/view",
+     "quelle": "SDE Dam"
+    }
+   ]
+  },
+  {
+   "begriff": "tanguy nef",
    "traffic": 500,
    "traffic_text": "500+",
+   "seit": "Wed, 23 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "titel": "Madonna di Campiglio : Tanguy Nef prend la 3e place du slalom",
+     "url": "https://www.rts.ch/sport/ski/2026/article/madonna-di-campiglio-tanguy-nef-prend-la-3e-place-du-slalom-29458278.html",
+     "quelle": "rts.ch"
+    },
+    {
+     "titel": "Ski alpin: Podium pour Tanguy Nef, Loïc Meillard enfourche",
+     "url": "https://www.20min.ch/fr/story/ski-alpin-suivez-en-direct-avec-nous-le-slalom-nocturne-masculin-103678237",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Déjà en tête après la première manche, Paco Rassat résiste à Lucas Pinheiro Braathen et remporte le slalom de Madonna di Campiglio",
+     "url": "https://www.lequipe.fr/Ski/Actualites/Paco-rassat-remporte-le-slalom-de-madonna-di-campiglio/1752967",
+     "quelle": "L'Équipe"
+    }
+   ]
+  },
+  {
+   "begriff": "paco rassat",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Wed, 23 Dec 2026 12:50:00 -0800",
+   "news": [
+    {
+     "titel": "Rassat Wins, Nef on the Podium",
+     "url": "https://www.bluewin.ch/en/sport/rassat-wins-nef-on-the-podium-li.3727028",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Licensable picture: Audi FIS Ski World Cup Madonna di Campiglio - Men's Slalom",
+     "url": "https://www.reutersconnect.com/item/audi-fis-ski-world-cup-madonna-di-campiglio-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFk1OVNZUw",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "Licensable picture: Audi FIS Ski World Cup Madonna di Campiglio - Men's Slalom",
+     "url": "https://www.reutersconnect.com/item/audi-fis-ski-world-cup-madonna-di-campiglio-mens-slalom/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFk1QTkxSA",
+     "quelle": "Reuters Connect"
+    }
+   ]
+  },
+  {
+   "begriff": "corvatsch lawinenunglück",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Wed, 23 Dec 2026 11:50:00 -0800",
+   "news": [
+    {
+     "titel": "Silvaplana: Skifahrer nach Lawinenunfall verstorben",
+     "url": "https://www.srf.ch/news/schweiz/am-corvatsch-in-silvaplana-skifahrer-stirbt-nach-lawinenunglueck",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Josef C. (†29) stirbt nach Lawinenunfall in Silvaplana GR",
+     "url": "https://www.blick.ch/schweiz/graubuenden/silvaplana-gr-italiener-stirbt-bei-lawinenunfall/1wh178v",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Lawinenunfall in Silvaplana: 29-jähriger Wintersportler stirbt nach Lawinenabgang am Corvatsch",
+     "url": "https://www.tagesanzeiger.ch/lawine-am-corvatsch-29-jaehriger-italiener-stirbt-820439497622",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "reto mächler",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Wed, 23 Dec 2026 11:40:00 -0800",
    "news": [
     {
-     "titel": "High Wind Warning and Lake Effect Snow Warning Posted for Lewis and Jefferson Counties",
-     "url": "https://flackbroadcasting.com/news/high-wind-warning-and-lake-effect-snow-warning-posted-for-lewis-and-jefferson-counties",
-     "quelle": "Flack Broadcasting"
+     "titel": "Resultate – Sport",
+     "url": "https://www.srf.ch/sport/resultcenter/live/ski/1854437",
+     "quelle": "SRF"
     },
     {
-     "titel": "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY",
-     "url": "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny",
-     "quelle": "WSTM"
+     "titel": "Nachtslalom in Madonna di Campiglio – wie schlagen sich Meillard, Nef, Yule und Co.?",
+     "url": "https://www.watson.ch/sport/liveticker/375625610-schlaegt-meillard-in-madonna-di-campiglio-wieder-zu-skirennen-im-ticker",
+     "quelle": "Watson"
     },
     {
-     "titel": "Wind advisory issued as strong winds could gust to 55 mph in St. Lawrence County",
-     "url": "https://northcountrynow.com/stories/wind-advisory-issued-as-strong-winds-could-gust-to-55-mph-in-st-lawrence-county,406030",
-     "quelle": "North Country Now"
+     "titel": "Tanguy Nef fährt aufs Slalom-Podest – Franzose gewinnt",
+     "url": "https://www.20min.ch/story/madonna-di-campiglio-tanguy-nef-faehrt-aufs-slalom-podest-franzose-gewinnt-103690800",
+     "quelle": "20 Minuten"
     }
    ]
   },
   {
    "begriff": "economia",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Wed, 23 Dec 2026 11:40:00 -0800",
    "news": [
     {
-     "titel": "Italia economia n° 51 del 23 dicembre 2026",
-     "url": "https://www.spes.academy/2026/12/23/italia-economia-n-51-del-23-dicembre-2026/",
-     "quelle": "SPES Academy"
+     "titel": "Lo «shock cinese 2.0» si abbatte sulla Svizzera",
+     "url": "https://www.cdt.ch/news/economia/lo-shock-cinese-20-si-abbatte-sulla-svizzera-447889",
+     "quelle": "Corriere del Ticino"
     },
     {
-     "titel": "Italia economia n° 51 del 23 dicembre 2026",
-     "url": "https://www.vetrinatv.it/italia-economia-n-51-del-23-dicembre-2026/",
-     "quelle": "vetrina tv"
+     "titel": "\"China shock 2.0\" raggiunge Svizzera, deficit commerciale da record",
+     "url": "https://www.swissinfo.ch/ita/%22china-shock-2.0%22-raggiunge-svizzera%2C-deficit-commerciale-da-record/92589498",
+     "quelle": "SWI swissinfo.ch"
     },
     {
-     "titel": "Italia economia n° 51 del 23 dicembre 2026",
-     "url": "https://www.senzalinea.it/giornale/italia-economia-n-51-del-23-dicembre-2026/",
-     "quelle": "Senza Linea"
+     "titel": "Perché la Cina ci fa così tanta paura",
+     "url": "https://lavoce.info/archives/116818/perche-la-cina-ci-fa-cosi-tanta-paura/",
+     "quelle": "Lavoce.info"
+    }
+   ]
+  },
+  {
+   "begriff": "weather tomorrow",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Wed, 23 Dec 2026 11:40:00 -0800",
+   "news": [
+    {
+     "titel": "Wind-whipped snow showers overnight ahead of bitter cold Christmas Eve",
+     "url": "https://www.rockfordnewsfirst.com/2026/12/23/wind-whipped-snow-showers-overnight-ahead-bitter-cold-christmas-eve/",
+     "quelle": "WIFR"
+    },
+    {
+     "titel": "🚨Weather Alert: Holiday week begins with snow, wind, and slick roads Monday morning",
+     "url": "https://www.newsbreak.com/news/5085082341040-weather-alert-holiday-week-begins-with-snow-wind-and-slick-roads-monday-morning",
+     "quelle": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "titel": "New Forecast Map Shows 8 States Facing 14 Inches of Snow Before Christmas",
+     "url": "https://www.mensjournal.com/news/new-forecast-map-shows-8-states-facing-14-inches-of-snow-before-christmas",
+     "quelle": "Men's Journal"
     }
    ]
   },
   {
    "begriff": "russland wirtschaft",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Wed, 23 Dec 2026 11:30:00 -0800",
    "news": [
     {
@@ -72,162 +210,24 @@
   },
   {
    "begriff": "2023",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 1000,
+   "traffic_text": "1000+",
    "seit": "Wed, 23 Dec 2026 11:10:00 -0800",
    "news": [
     {
-     "titel": "KB Home Sales Fall as Housing Market Worsens",
-     "url": "https://www.wsj.com/business/earnings/kb-home-sales-fall-as-housing-market-worsens-1132645a",
-     "quelle": "WSJ"
+     "titel": "how'd you spend your NYE 2023?",
+     "url": "https://www.yahoo.com/entertainment/videos/howd-spend-nye-2023-190209347.html",
+     "quelle": "Yahoo"
     },
     {
-     "titel": "KBH: Q4 softness pressured margins and orders; cost cuts target a difficult start to 2027",
-     "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4137955:0-kbh-q4-softness-pressured-margins-and-orders-cost-cuts-target-a-difficult-start-to-2027/",
-     "quelle": "TradingView"
+     "titel": "4 charged in 2023 death of Jonathan Logan in Renfrew, Ont.",
+     "url": "https://www.cbc.ca/news/canada/ottawa/4-charged-in-2023-death-of-jonathan-logan-in-renfrew-ont-9.7473600",
+     "quelle": "CBC"
     },
     {
-     "titel": "KB Home, BWX Technologies And 3 Stocks To Watch Heading Into Wednesday",
-     "url": "https://www.benzinga.com/trading-ideas/long-ideas/26/12/64396784/kb-home-bwx-technologies-and-3-stocks-to-watch-heading-into-wednesday",
-     "quelle": "Benzinga"
-    }
-   ]
-  },
-  {
-   "begriff": "cliff booth",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 23 Dec 2026 11:00:00 -0800",
-   "news": [
-    {
-     "titel": "The Most Important Details in ‘Cliff Booth’ Are the Ones You Can’t See",
-     "url": "https://www.indiewire.com/features/craft/cliff-booth-set-decorator-jan-pascale-interview-1235236811/",
-     "quelle": "IndieWire"
-    },
-    {
-     "titel": "All Dressed Up for Trouble: Costume Designer Trish Summerville on Brad Pitt's Return as Cliff Booth",
-     "url": "https://www.motionpictures.org/2026/12/all-dressed-up-for-trouble-costume-designer-trish-summerville-on-brad-pitts-return-as-cliff-booth/",
-     "quelle": "Motion Picture Association"
-    },
-    {
-     "titel": "Pitt, Tarantino, Fincher: The Hollywood Dream Team Behind ‘Cliff Booth’",
-     "url": "https://www.wsj.com/arts-culture/film/tarantino-fincher-interview-cliff-booth-netflix-ba57a3a2",
-     "quelle": "WSJ"
-    }
-   ]
-  },
-  {
-   "begriff": "tatort",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Wed, 23 Dec 2026 10:50:00 -0800",
-   "news": [
-    {
-     "titel": "\"Über Produktionsbedingungen haben wir uns genug geärgert\": Neuhauser und Krassnitzer zum \"Tatort\"-Abschied",
-     "url": "https://www.derstandard.de/story/3000000353569/ueber-produktionsbedingungen-haben-wir-uns-genug-geaergert-neuhauser-und-krassnitzer-zum-tatort-abschied",
-     "quelle": "derStandard.de"
-    },
-    {
-     "titel": "Aus aktuellem Anlass: ARD ändert ihr Programm",
-     "url": "https://www.kino.de/news/aus-aktuellem-anlass-ard-aendert-ihr-programm--01MAEEQHGWK23G7SPY0TJ64HC9",
-     "quelle": "KINO.DE"
-    },
-    {
-     "titel": "Harald Krassnitzer: Wiener „Tatort“-Abschied „ohne Wehmut und Schmerz“",
-     "url": "https://www.bunte.de/entertainment/serien/harald-krassnitzer-wiener-tatort-abschied-ohne-wehmut-und-schmerz_b2279362-9141-4840-bd7b-848f34f8da44.html",
-     "quelle": "BUNTE.de"
-    }
-   ]
-  },
-  {
-   "begriff": "tv programm heute",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 23 Dec 2026 10:50:00 -0800",
-   "news": [
-    {
-     "titel": "Markus Lanz gestern: Das waren die ZDF-Talkshow-Gäste am Donnerstag",
-     "url": "https://www.stern.de/kultur/tv/markus-lanz-gestern--das-waren-die-zdf-talkshow-gaeste-am-donnerstag-38712024.html",
-     "quelle": "STERN.de"
-    },
-    {
-     "titel": "Markus Lanz heute: Wagenknecht über die AfD-Regierung in Sachsen-Anhalt",
-     "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/markus-lanz-heute-wagenknecht-ueber-die-afd-regierung-in-sachsen-anhalt-6b21644b0a225cf940a83159",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "Lanz, Illner, Maischberger, Miosga und Klamroth: Das sind die häufigsten Talkshow-Gäste bei ARD und ZDF 2026",
-     "url": "https://rp-online.de/panorama/fernsehen/das-sind-die-haeufigste-talkshow-gaeste-bei-ard-und-zdf-in-2026_aid-160294541",
-     "quelle": "RP Online"
-    }
-   ]
-  },
-  {
-   "begriff": "jürg buschor",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 23 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "titel": "Journalist, Verleger und Unternehmer: Jürg Buschor stirbt mit nur 55 Jahren",
-     "url": "https://www.alpin.de/home/news/64966/artikel_outdoorbranche_trauert_um_juerg_buschor.html",
-     "quelle": "Alpin"
-    },
-    {
-     "titel": "Der MTB-Sport verliert mit Jürg Buschor eines seiner Zugpferde",
-     "url": "https://www.ride-mtb.com/de/news/der-mtb-sport-verliert-mit-juerg-buschor-eines-seiner-zugpferde",
-     "quelle": "Ride MTB"
-    },
-    {
-     "titel": "Schweizer Bike- und Outdoor-Visionär Jürg Buschor gestorben",
-     "url": "https://www.bike-magazin.de/fahrraeder/mountainbike/ride-on-juerg-schweizer-bike-und-outdoor-visionaer-juerg-buschor-gestorben/",
-     "quelle": "BIKE - das Mountainbike Magazin"
-    }
-   ]
-  },
-  {
-   "begriff": "königin mette-marit von norwegen",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Wed, 23 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "titel": "Das Weihnachtsfoto der norwegischen Royals wirft Fragen auf",
-     "url": "https://www.blick.ch/people-tv/royals/mette-marit-norwegische-koenigin-fehlt-auf-weihnachtskarte/9f66xg1",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Kranke Königin: Haakon hatte grosse Angst um Mette-Marit",
-     "url": "https://www.bluewin.ch/de/people/royals/kranke-koenigin-haakon-hatte-grosse-angst-um-mette-marit-li.3726401",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "Mette-Marits Sohn Marius Borg Høiby sorgt vor Weihnachten für Wirbel",
-     "url": "https://www.aargauerzeitung.ch/international/mette-marits-sohn-marius-borg-hoiby-sorgt-vor-weihnachten-fuer-wirbel-ld.4289151",
-     "quelle": "Aargauer Zeitung"
-    }
-   ]
-  },
-  {
-   "begriff": "corona",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Wed, 23 Dec 2026 10:30:00 -0800",
-   "news": [
-    {
-     "titel": "Spitäler teils am Limit - Corona vor Weihnachten auf Mehrjahreshoch",
-     "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Coronawelle erreicht Mehrjahreshoch – Grippezahlen steigen steil an",
-     "url": "https://www.swissinfo.ch/ger/coronawelle-erreicht-mehrjahreshoch-grippezahlen-steigen-steil-an/92588751",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "Corona und Grippe auf dem Vormarsch: Tausende verbringen die Festtage krank",
-     "url": "https://www.tagesanzeiger.ch/coronawelle-1517-covid-faelle-in-einer-woche-in-der-schweiz-631882576235",
-     "quelle": "Tages-Anzeiger"
+     "titel": "Four people charged in 2023 shooting death of Renfrew man",
+     "url": "https://www.mybarrysbaynow.com/42932/news/police/opp/four-people-charged-in-2023-shooting-death-of-renfrew-man/",
+     "quelle": "My Barry's Bay Now"
     }
    ]
   }
@@ -2974,6 +2974,118 @@
       "titel": "Spitäler teils am Limit - Corona vor Weihnachten auf Mehrjahreshoch",
       "url": "https://www.srf.ch/news/schweiz/spitaeler-teils-am-limit-corona-vor-weihnachten-auf-mehrjahreshoch",
       "quelle": "SRF"
+     }
+    ]
+   }
+  },
+  "2026-12-24": {
+   "ard programm": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ende von tagesschau24 und neue Sender von ARD und ZDF",
+      "url": "https://karlobag.eu/de/unterhaltung/das-ende-von-tagesschau24-nach-fast-30-jahren-und-die-neuen-fernsehangebote-von-c9bo3/",
+      "quelle": "KarloBag.eu"
+     }
+    ]
+   },
+   "lhc": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Syster till NHL-svensken – Djurgårdens stora framtidsnamn",
+      "url": "https://hockeysverige.se/nyheter/tom-bianca-willander-syster-djurgarden-sdhl-u18-vm-saltsjobaden-aaDJw7d81b1m/",
+      "quelle": "Hockeysverige"
+     }
+    ]
+   },
+   "tanguy nef": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Madonna di Campiglio : Tanguy Nef prend la 3e place du slalom",
+      "url": "https://www.rts.ch/sport/ski/2026/article/madonna-di-campiglio-tanguy-nef-prend-la-3e-place-du-slalom-29458278.html",
+      "quelle": "rts.ch"
+     }
+    ]
+   },
+   "paco rassat": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Rassat Wins, Nef on the Podium",
+      "url": "https://www.bluewin.ch/en/sport/rassat-wins-nef-on-the-podium-li.3727028",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "corvatsch lawinenunglück": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Silvaplana: Skifahrer nach Lawinenunfall verstorben",
+      "url": "https://www.srf.ch/news/schweiz/am-corvatsch-in-silvaplana-skifahrer-stirbt-nach-lawinenunglueck",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "reto mächler": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Resultate – Sport",
+      "url": "https://www.srf.ch/sport/resultcenter/live/ski/1854437",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "economia": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lo «shock cinese 2.0» si abbatte sulla Svizzera",
+      "url": "https://www.cdt.ch/news/economia/lo-shock-cinese-20-si-abbatte-sulla-svizzera-447889",
+      "quelle": "Corriere del Ticino"
+     }
+    ]
+   },
+   "weather tomorrow": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wind-whipped snow showers overnight ahead of bitter cold Christmas Eve",
+      "url": "https://www.rockfordnewsfirst.com/2026/12/23/wind-whipped-snow-showers-overnight-ahead-bitter-cold-christmas-eve/",
+      "quelle": "WIFR"
+     }
+    ]
+   },
+   "russland wirtschaft": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "„Putin stellt Russlands wirtschaftliche Situation ziemlich realistisch dar“",
+      "url": "https://www.welt.de/wirtschaft/article6b2a9ec3690a1123deaaa531/krieg-gegen-die-ukraine-putin-stellt-russlands-wirtschaftliche-situation-ziemlich-realistisch-dar.html",
+      "quelle": "WELT"
+     }
+    ]
+   },
+   "2023": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "how'd you spend your NYE 2023?",
+      "url": "https://www.yahoo.com/entertainment/videos/howd-spend-nye-2023-190209347.html",
+      "quelle": "Yahoo"
      }
     ]
    }
