@@ -6,52 +6,52 @@
   "quelle": "Google Trends (trends.google.com)"
  },
  "co2": {
-  "letzter_versuch": "2026-12-24T12:46:54+00:00",
+  "letzter_versuch": "2026-12-25T12:35:24+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:46:54+00:00",
+  "letzter_erfolg": "2026-12-25T12:35:24+00:00",
   "quelle": "NOAA Mauna Loa"
  },
  "temperatur_global": {
-  "letzter_versuch": "2026-12-24T12:46:54+00:00",
+  "letzter_versuch": "2026-12-25T12:35:24+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:46:54+00:00",
+  "letzter_erfolg": "2026-12-25T12:35:24+00:00",
   "quelle": "NASA GISTEMP"
  },
  "temperatur_schweiz": {
-  "letzter_versuch": "2026-12-24T12:46:56+00:00",
+  "letzter_versuch": "2026-12-25T12:35:25+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:46:56+00:00",
+  "letzter_erfolg": "2026-12-25T12:35:25+00:00",
   "quelle": "Open-Meteo"
  },
  "strompreise": {
-  "letzter_versuch": "2026-12-24T12:47:16+00:00",
+  "letzter_versuch": "2026-12-25T12:35:44+00:00",
   "ok": false,
   "letzter_erfolg": "2026-12-23T12:40:28+00:00",
   "quelle": "Energy-Charts / Fraunhofer ISE",
-  "fehler": "Abruf fehlgeschlagen: https://api.energy-charts.info/price?bzn=CH&start=2026-12-17&end=2026-12-25 (HTTP Error 503: Service Unavailable)"
+  "fehler": "Abruf fehlgeschlagen: https://api.energy-charts.info/price?bzn=CH&start=2026-12-18&end=2026-12-26 (HTTP Error 503: Service Unavailable)"
  },
  "gletscher": {
-  "letzter_versuch": "2026-12-24T12:47:17+00:00",
+  "letzter_versuch": "2026-12-25T12:35:46+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:47:17+00:00",
+  "letzter_erfolg": "2026-12-25T12:35:46+00:00",
   "quelle": "GLAMOS"
  },
  "welt_femizide": {
-  "letzter_versuch": "2026-12-24T12:47:59+00:00",
+  "letzter_versuch": "2026-12-25T12:36:02+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:47:59+00:00",
+  "letzter_erfolg": "2026-12-25T12:36:02+00:00",
   "quelle": "UNODC / Weltbank"
  },
  "femizid_kandidaten": {
-  "letzter_versuch": "2026-12-24T12:48:02+00:00",
+  "letzter_versuch": "2026-12-25T12:36:05+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:48:02+00:00",
+  "letzter_erfolg": "2026-12-25T12:36:05+00:00",
   "quelle": "Google News (Schweizer Medien)"
  },
  "bfs_haeuslich": {
-  "letzter_versuch": "2026-12-24T12:47:34+00:00",
+  "letzter_versuch": "2026-12-25T12:36:01+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-24T12:47:34+00:00",
+  "letzter_erfolg": "2026-12-25T12:36:01+00:00",
   "quelle": "BFS, Polizeiliche Kriminalstatistik"
  }
 }

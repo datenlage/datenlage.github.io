@@ -1,36 +1,36 @@
 {
- "aktualisiert": "2026-12-24T12:46:56+00:00",
+ "aktualisiert": "2026-12-25T12:35:25+00:00",
  "quelle": "Open-Meteo (open-meteo.com), Modelldaten ERA5; Normwert 1991-2020",
  "aktuell": [
   {
    "ort": "Zürich",
-   "temp": 7.9,
-   "zeit": "2026-12-24T13:45"
+   "temp": 9.7,
+   "zeit": "2026-12-25T13:30"
   },
   {
    "ort": "Bern",
-   "temp": 9.1,
-   "zeit": "2026-12-24T13:45"
+   "temp": 9.7,
+   "zeit": "2026-12-25T13:30"
   },
   {
    "ort": "Genf",
-   "temp": 7.4,
-   "zeit": "2026-12-24T13:45"
+   "temp": 8.8,
+   "zeit": "2026-12-25T13:30"
   },
   {
    "ort": "Lugano",
-   "temp": 9.0,
-   "zeit": "2026-12-24T13:45"
+   "temp": 12.6,
+   "zeit": "2026-12-25T13:30"
   },
   {
    "ort": "Davos",
-   "temp": 2.1,
-   "zeit": "2026-12-24T13:45"
+   "temp": 3.0,
+   "zeit": "2026-12-25T13:30"
   },
   {
    "ort": "Jungfraujoch",
-   "temp": -10.6,
-   "zeit": "2026-12-24T13:45"
+   "temp": -5.4,
+   "zeit": "2026-12-25T13:30"
   }
  ],
  "zuerich_monate": [
