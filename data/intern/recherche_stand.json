@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2016,
+ "naechstes_jahr": 2015,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Fälle aus der Liste von stopfemizid.ch ohne auffindbare Quelle: Wilchingen SH (23.02.2021, Opfer 80), Aeugst am Albis ZH (15.03.2021, Opfer 77)",
@@ -37,7 +37,11 @@
   "2017: Unklare Hinweise – Steinmaur ZH, 10.08.2017 (Mann 48 erschossen, Frau 48 mit Schussverletzungen; wer schoss, unklar); St. Gallen Messerangriff Aug. 2017 und Rheineck SG Nov. 2017 (Opfergeschlecht unbekannt); Wohlen AG «sticht seine Frau in den Hals» (Jahr unklar)",
   "2017: Verfahrensstand prüfen – Chêne-Bougeries GE (Täter später verstorben? nur Schlagzeile «décès du meurtrier»), Fribourg Jan. (Urteil?), Yverdon VD (Urteil Assises du Doubs 2019 rechtskräftig?), Reconvilier BE (Berufung?), Peseux NE (Versuch; Rechtskraft nach Cour pénale 2020), Ascona TI, Bellinzona TI (Bundesgericht?), Les Verrières NE, Genf Versuch Aug., La Chaux-de-Fonds NE, Affoltern a. A. ZH (Obergericht), Adliswil ZH, Suberg/Grossaffoltern BE, Genf Grottes Nov.",
   "2017: Grenzfälle Locarno TI (Versuch, Juli) und Oberwallis VS (Versuch, März) – siehe Issue #13",
-  "2016 (für den nächsten Lauf): Saint-Légier/Corsier-sur-Vevey VD – Frau 70 seit 17.12.2016 vermisst, Leiche am 21.04.2017 gefunden, Ehemann 79 geständig (https://www.vd.ch/actualites/actualite/news/8764i-la-police-vaudoise-elucide-la-mort-violente-de-corsier-sur-vevey); Sullens VD, Ende Nov. 2016 (Frau 18 erstochen, Leiche in Frankreich gefunden, Tatort unklar)"
+  "2016: Erste Recherche abgeschlossen – 19 vollendete Tötungen (15 Femizide, 4 mögliche) und 10 Versuche (9 Femizide, 1 möglicher) erfasst. PKS Schweiz 2016: 19 vollendete Tötungen im häuslichen Bereich (18 Frauen, 1 Knabe), 52 Versuche; 81 weibliche Opfer von (versuchten) Tötungsdelikten insgesamt. Versuchte Femizide sicher lückenhaft. Lücken laut kantonalen Statistiken: AG (2 vollendete, 13 versuchte Tötungen, keiner identifiziert), BE (8 weibliche Opfer, 4 identifiziert), LU (4 weibliche Opfer, 2 identifiziert), TI (7 weibliche Opfer, 3 häusliche Versuche), GR (3 häusliche Versuche), SG (5 vollendete Tötungsdelikte), VD (3 häusliche Versuche), ZH (10 Opfer vollendeter Tötungen), Stadt Zürich, VS, FR, SZ, UR. Archive von CH Media, Tamedia, 20min, Blick, Le Nouvelliste, arcinfo, La Liberté und kapo.tg.ch waren nicht abrufbar",
+  "2016: Unklare Hinweise – A2-Raststätte Eggberg bei Egerkingen SO, 22.12.2016 (Frau bei Streit mit Stichwaffe schwer verletzt, Mann 25 in Frankreich verhaftet; Beziehung/Urteil?); Boppelsen ZH, 10.03.2016 (Frau 76 lebensgefährlich verletzt, Mitbewohner 21 verhaftet); Tessin, Leventina/Lugano (Partner, versuchte Tötung in 2 von 5 Episoden zwischen Jan. 2016 und März 2017, 7 Jahre, Assise 07.12.2018 – Tatdatum?); Sierre VS (Ehemann tötete Frau mit 46 Messerstichen, 10 Jahre – Tatjahr?); Martigny VS (6 Jahre, «avoir voulu écraser sa femme» – Tatjahr?); bz Basel «Mann würgt Partnerin an der Basler Fasnacht fast zu Tode» (Jahr?); Langenthal BE «Tötungsdelikt, zwei Brüder verhaftet» (Jahr/Opfer?); GE AARP/23/2019 (P/4171/2016, Inhalt?)",
+  "2016: Gemeinde fehlt – SG 26.10.2016 (Region Wil, Ehefrau erwürgt; BGer 6B_187/2020), LU Versuch Mai/Juni 2016 (Tag unbekannt), NE Versuch 04.06.2016 (Gemeinde im Urteil geschwärzt)",
+  "2016: Verfahrensstand prüfen – Wagenhausen TG (Bundesgericht nach OG 2019?), Dardagny GE (Berufung?), Tägerwilen TG (Rechtskraft OG 2021), Bellinzona/Monte Carasso TI (Rechtskraft 16 Jahre), Stabio TI (Berufung?), Zug (Verfahren gegen überlebenden Ehemann?), Saint-Légier VD (Berufung bestätigt – rechtskräftig?), Orpund BE (Berufung?), Küsnacht ZH (neue Strafzumessung OG nach BGer 2025), Zürich-Balgrist (Bundesgericht nach OG 2024?), Sullens VD (Cour de cassation, Frankreich), Versuche Uster ZH, Kloten ZH, Zürich-Altstetten ZH (Massnahme?), Brügg BE (Berufung?), Thun BE, LU (Kantonsgericht), Delémont JU, NE, Genf Aug.",
+  "2016: Grenzfälle Orbe VD (Freispruch, Tötung nicht erwiesen) und Genf 01.07.2016 (Versuch, Anstiftung durch Schwägerin) – siehe Issue #14; Oberengstringen ZH 27.01.2016 nicht aufgenommen (Täterin)"
  ],
  "erledigt": [
   2026,
@@ -49,6 +53,7 @@
   2020,
   2019,
   2018,
-  2017
+  2017,
+  2016
  ]
 }
