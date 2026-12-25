@@ -1,11 +1,156 @@
 {
- "aktualisiert": "2026-12-24T23:04:10+00:00",
+ "aktualisiert": "2026-12-25T06:23:59+00:00",
  "aktuell": [
   {
-   "begriff": "australien schnee",
+   "begriff": "weather",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Thu, 24 Dec 2026 14:50:00 -0800",
+   "seit": "Thu, 24 Dec 2026 22:10:00 -0800",
+   "news": [
+    {
+     "titel": "NWS San Angelo releases Christmas Eve, Christmas Day forecast: What to know",
+     "url": "https://www.conchovalleyhomepage.com/weather/nws-san-angelo-releases-christmas-eve-christmas-day-forecast-what-to-know/",
+     "quelle": "ConchoValleyHomepage.com"
+    },
+    {
+     "titel": "Temperatures in the 40s this afternoon, dropping into the 20s overnight",
+     "url": "https://www.kltv.com/video/2026/12/24/temperatures-40s-this-afternoon-dropping-into-20s-overnight/",
+     "quelle": "KLTV.com"
+    },
+    {
+     "titel": "The Ledger — Thursday, December 24, 2026",
+     "url": "https://lubbocklights.com/ledger-2026-12-24/",
+     "quelle": "lubbocklights.com"
+    }
+   ]
+  },
+  {
+   "begriff": "cyberattaque",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 24 Dec 2026 21:50:00 -0800",
+   "news": [
+    {
+     "titel": "McDrogerie et Benu.ch victimes d'une fuite de données",
+     "url": "https://www.rfj.ch/rfj/Actualite/economie/20261224-McDrogerie-et-Benu-ch-victimes-d-une-fuite-de-donnees.html",
+     "quelle": "RFJ"
+    },
+    {
+     "titel": "McDrogerie et Benu.ch victimes d’une fuite de données",
+     "url": "https://www.swissinfo.ch/fre/mcdrogerie-et-benu.ch-victimes-d%27une-fuite-de-donn%C3%A9es/92595028",
+     "quelle": "SWI swissinfo.ch"
+    },
+    {
+     "titel": "Pharmacies en ligne: Encore une cyberattaque en Suisse",
+     "url": "https://www.watson.ch/fr/suisse/technologie/576815854-pharmacies-en-ligne-encore-une-cyberattaque-en-suisse",
+     "quelle": "Watson"
+    }
+   ]
+  },
+  {
+   "begriff": "svizzera",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 24 Dec 2026 21:10:00 -0800",
+   "news": [
+    {
+     "titel": "Media: accordo sui salari minimi e sulle condizioni di lavoro",
+     "url": "https://www.swissinfo.ch/ita/media%3A-accordo-sui-salari-minimi-e-sulle-condizioni-di-lavoro/92595147",
+     "quelle": "SWI swissinfo.ch"
+    },
+    {
+     "titel": "Salari minimi e nuove tutele per i professionisti dei media in Ticino e nella Svizzera tedesca",
+     "url": "https://www.bluewin.ch/it/attualita/svizzera/salari-minimi-e-nuove-tutele-per-i-giornalisti-del-ticino-e-della-svizzera-tedesca-li.3727864",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Media, raggiunto l'accordo: salario minimo di 5'300 franchi al mese",
+     "url": "https://www.tio.ch/svizzera/economia/1970367/accordo-intesa-svizzera-raggiunto-franchi-media-salario-mese",
+     "quelle": "Ticinonline"
+    }
+   ]
+  },
+  {
+   "begriff": "jürg buschor",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 24 Dec 2026 20:50:00 -0800",
+   "news": [
+    {
+     "titel": "Journalist, Verleger und Unternehmer: Jürg Buschor stirbt mit nur 55 Jahren",
+     "url": "https://www.alpin.de/home/news/64966/artikel_outdoorbranche_trauert_um_juerg_buschor.html",
+     "quelle": "Alpin"
+    },
+    {
+     "titel": "Der MTB-Sport verliert mit Jürg Buschor eines seiner Zugpferde",
+     "url": "https://www.ride-mtb.com/de/news/der-mtb-sport-verliert-mit-juerg-buschor-eines-seiner-zugpferde",
+     "quelle": "Ride MTB"
+    },
+    {
+     "titel": "Todesfall: Outdoor-Verleger Jürg Buschor ist gestorben",
+     "url": "https://www.persoenlich.com/medien/outdoor-verleger-jurg-buschor-ist-gestorben",
+     "quelle": "persoenlich.com"
+    }
+   ]
+  },
+  {
+   "begriff": "lotto suisse",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 24 Dec 2026 20:10:00 -0800",
+   "news": [
+    {
+     "titel": "Une rente de cinq ans grâce à l'Eurodreams",
+     "url": "https://www.rfj.ch/rfj/Actualite/Suisse/20261224-Une-rente-de-cinq-ans-grace-a-l-Eurodreams-69.html",
+     "quelle": "RFJ"
+    },
+    {
+     "titel": "La veille de Noël, une rente de 2222 francs par mois tombe en Suisse",
+     "url": "https://www.blick.ch/fr/suisse/resultats-eurodreams-une-rente-de-2222-francs-par-mois-tombe/4bzn046",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Résultats FDJ du 24 décembre 2026 : le récapitulatif du Keno et d’EuroDreams",
+     "url": "https://www.economiematin.fr/resultats-fdj-tirages-24-decembre-2026-numeros-gagnants",
+     "quelle": "Économie Matin"
+    }
+   ]
+  },
+  {
+   "begriff": "schweiz",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 24 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "titel": "«Langsame Berner, arrogante Zürcher – das ist nicht per se falsch»",
+     "url": "https://www.tagesanzeiger.ch/baenz-friedli-ueber-dialekte-und-das-wesen-der-schweiz-410112115252",
+     "quelle": "Tages-Anzeiger"
+    },
+    {
+     "titel": "Heimat auf der Zunge - Bänz Friedli bleibt dem Berndeutsch treu",
+     "url": "https://www.plattformj.ch/artikel/249786/",
+     "quelle": "Plattform J"
+    },
+    {
+     "titel": "Abtreibungen in Liechtenstein: Die Abstimmung, die nie stattfand",
+     "url": "https://www.swissinfo.ch/ger/globale-wahlen/abtreibungen-in-liechtenstein-die-abstimmung-die-nie-stattfand/92560108",
+     "quelle": "SWI swissinfo.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "interdiscount hacker",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 24 Dec 2026 17:10:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "schnee australien",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 24 Dec 2026 16:10:00 -0800",
    "news": [
     {
      "titel": "Weisse Weihnachten in Australien – mitten im Sommer",
@@ -18,9 +163,32 @@
      "quelle": "Tages-Anzeiger"
     },
     {
-     "titel": "Schnee in Australien: In den Snowy Mountains schneit es nach Hitzewelle",
-     "url": "https://www.20min.ch/story/weihnachten-im-sommer-erst-die-hitzewelle-jetzt-faellt-in-australien-schnee-103691607",
-     "quelle": "20 Minuten"
+     "titel": "Weisse Weihnachten für Australien mitten im Sommer",
+     "url": "https://www.bluewin.ch/de/news/weisse-weihnachten-fuer-australien-mitten-im-sommer-li.3727581",
+     "quelle": "blue News"
+    }
+   ]
+  },
+  {
+   "begriff": "schneesturm",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 24 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "titel": "Wintersturm stört Weihnachtsverkehr in den USA",
+     "url": "https://www.srf.ch/play/tv/srf-news-videos/video/wintersturm-stoert-weihnachtsverkehr-in-den-usa?urn=urn:srf:video:17a17be6-0d50-4e70-930c-65dfbffd58d3",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Sturzfluten und Stürme treffen US-Ostküste an Weihnachten",
+     "url": "https://www.watson.ch/international/usa/749596423-stuerme-und-sturzfluten-an-der-us-ostkueste-ueber-weihnachten",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Schneechaos durchkreuzt Weihnachts-Reisepläne von Millionen Menschen",
+     "url": "https://www.bluewin.ch/de/news/schneechaos-durchkreuzt-weihnachts-reiseplaene-von-millionen-menschen-li.3727586",
+     "quelle": "blue News"
     }
    ]
   },
@@ -31,203 +199,19 @@
    "seit": "Thu, 24 Dec 2026 14:30:00 -0800",
    "news": [
     {
-     "titel": "Neuschnee sorgt für Straßensperren & Kettenpflicht",
-     "url": "https://www.oe24.at/a/neuschnee-sorgt-fuer-strassensperren-kettenpflicht-900144462",
-     "quelle": "oe24"
+     "titel": "Ganz privat – so ticken Polit-Granden unterm Christbaum",
+     "url": "https://www.heute.at/s/ganz-privat-so-ticken-polit-granden-unterm-christbaum-120300034",
+     "quelle": "Heute"
     },
     {
-     "titel": "Schnee und Lawinengefahr: Wo gibt es weisse Weihnachten 2026?",
-     "url": "https://www.srf.ch/news/schweiz/schneelage-in-der-schweiz-viel-neuschnee-im-sueden-wo-gibt-es-weisse-weihnachten",
-     "quelle": "SRF"
+     "titel": "Politik inoffiziell - Auf Ruhe zu Weihnachten folgt das Wahljahr 2027",
+     "url": "https://www.krone.at/4425475",
+     "quelle": "Kronen Zeitung"
     },
     {
-     "titel": "WetterTicker: Milder, windiger und nasser Heiligabend",
-     "url": "https://www.wetteronline.de/wetterticker/wetterticker-milder-windiger-und-nasser-heiligabend--c0af59b5-35af-4746-84cd-94be776a6c5c",
-     "quelle": "WetterOnline"
-    }
-   ]
-  },
-  {
-   "begriff": "helene fischer",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Thu, 24 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "Die Helene-Fischer-Show: Helene Fischer feiert Weihnachten mit musikalischem Hochadel",
-     "url": "https://www.n-tv.de/leute/Helene-Fischer-feiert-Weihnachten-mit-musikalischem-Hochadel-id31659793.html",
-     "quelle": "n-tv.de"
-    },
-    {
-     "titel": "Die spektakulärste Weihnachtsshow ist 2026 endlich zurück: Alle wichtigen Infos zu \"Die Helene Fischer Show\" auf einen Blick",
-     "url": "https://www.filmstarts.de/tvstarts/nachrichten/1000235409.html",
-     "quelle": "Filmstarts"
-    },
-    {
-     "titel": "TV-Programm am 1. Weihnachtsfeiertag 2026: Welche Klassiker laufen am 25. Dezember im Fernsehen?",
-     "url": "https://www.augsburger-allgemeine.de/panorama/tv/tv-programm-am-1-weihnachtsfeiertag-2026-filme-shows-im-fernsehprogramm-115921843",
-     "quelle": "Augsburger Allgemeine"
-    }
-   ]
-  },
-  {
-   "begriff": "unfall autobahn a1",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Thu, 24 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "titel": "Autobahn A1: Lastwagen überrollen Person",
-     "url": "https://www.blick.ch/schweiz/mittelland/solothurn/lkws-ueberrollen-person-auf-autobahn-a1-bei-derendingen/86qwetc",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Derendingen SO: Person auf A1 von zwei Sattelschleppern überrollt",
-     "url": "https://www.20min.ch/story/derendingen-so-person-auf-a1-von-zwei-sattelschleppern-ueberrollt-103691512",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Person wird auf Autobahn A1 von 2 Sattelschleppern überrollt – tot",
-     "url": "https://www.watson.ch/schweiz/polizeirapport/635080996-unfall-auf-autobahn-a1-person-von-zwei-lastwagen-ueberfahren",
-     "quelle": "Watson"
-    }
-   ]
-  },
-  {
-   "begriff": "sihlbrugg",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Thu, 24 Dec 2026 12:30:00 -0800",
-   "news": [
-    {
-     "titel": "Sihlbrugg: Frontalkollision fordert drei Verletzte",
-     "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261224b_sihlbrugg_vukoe.html",
-     "quelle": "Kanton Zürich"
-    },
-    {
-     "titel": "Frontalcrash in Sihlbrugg: Drei Menschen landen im Spital",
-     "url": "https://www.tagesanzeiger.ch/sihlbrugg-zh-frontalkollision-auf-sihltalstrasse-3-verletzte-767528379155",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Drei Verletzte bei Frontalkollision bei Sihlbrugg ZH",
-     "url": "https://www.blick.ch/schweiz/zuerich/drei-verletzte-bei-frontalkollision-bei-sihlbrugg-zh/y3kzf1n",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "weather tomorrow",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 24 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "Freeze warning for Las Vegas and Lower Colorado Valley",
-     "url": "https://www.newsbreak.com/las-vegas-nv-daily-brief-375425538/5088727379838-freeze-warning-for-las-vegas-and-lower-colorado-valley",
-     "quelle": "NewsBreak: Local News & Alerts"
-    },
-    {
-     "titel": "Lake Wind Advisory issued December 23 at 12:15PM PST until December 23 at 6:00PM PST by NWS Las Vegas NV",
-     "url": "https://kesq.com/weather/alerts-weather/2026/12/23/lake-wind-advisory-issued-december-23-at-1215pm-pst-until-december-23-at-600pm-pst-by-nws-las-vegas-nv/",
-     "quelle": "KESQ"
-    },
-    {
-     "titel": "Vanessa's Forecast: Cold Temps Staying for Christmas",
-     "url": "https://www.ktnv.com/weather/vanessas-forecast-cold-temps-staying-for-christmas",
-     "quelle": "KTNV Las Vegas"
-    }
-   ]
-  },
-  {
-   "begriff": "heidi abel",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 24 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "ZSC blamiert sich gegen Schlusslicht – Ajoie gewinnt Bundesrat-Duell",
-     "url": "https://www.blick.ch/sport/eishockey/nl/national-league-heutige-resultate-und-aktuelle-tabelle/t7410jn",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Bei den britischen Royals steht die Waage bereit",
-     "url": "https://www.blick.ch/people-tv/royals/bei-den-britischen-royals-steht-die-waage-berei/l1xx075",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Chris Egli über verrückte Partie gegen Rapperswil-Jona",
-     "url": "https://www.blick.ch/sport/eishockey/nl/chris-egli-ueber-verrueckte-partie-gegen-rapperswil-jona/69t8zmk",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "bruce willis",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Thu, 24 Dec 2026 11:30:00 -0800",
-   "news": [
-    {
-     "titel": "My husband Bruce Willis has FTD. We don't know who else does | Opinion",
-     "url": "https://www.usatoday.com/story/opinion/2026/12/22/bruce-willis-dementia-die-hard-christmas-movie/93296235007/",
-     "quelle": "USA Today"
-    },
-    {
-     "titel": "Bruce Willis Can No Longer Say His Famous Movie Line",
-     "url": "https://www.bluewin.ch/en/people/bruce-willis-can-no-longer-say-his-famous-movie-line-li.3727811",
-     "quelle": "bluewin.ch"
-    },
-    {
-     "titel": "Licensable video: Bruce Willis ne peut plus prononcer cette phrase culte de «Piège de cristal",
-     "url": "https://www.reutersconnect.com/item/bruce-willis-ne-peut-plus-prononcer-cette-phrase-culte-de-piege-de-cristal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XU0hCQzEyMjAzNjQ",
-     "quelle": "Reuters Connect"
-    }
-   ]
-  },
-  {
-   "begriff": "dazn",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 24 Dec 2026 11:10:00 -0800",
-   "news": [
-    {
-     "titel": "Sports streamer DAZN explores sale, other options, sources say",
-     "url": "https://www.reuters.com/legal/transactional/sports-streamer-dazn-explores-sale-other-options-sources-say-2026-12-23/",
-     "quelle": "Reuters"
-    },
-    {
-     "titel": "DAZN, amid big financial losses, explores possibility of sale",
-     "url": "https://www.boxingscene.com/articles/dazn-amid-big-financial-losses-explores-possibility-of-sale",
-     "quelle": "BoxingScene"
-    },
-    {
-     "titel": "Exclusive | Sports Streamer DAZN Expects $6.3 Billion in 2026 Revenue",
-     "url": "https://www.wsj.com/business/earnings/sports-streamer-dazn-expects-6-3-billion-in-2026-revenue-b1ffc59e",
-     "quelle": "WSJ"
-    }
-   ]
-  },
-  {
-   "begriff": "ebikon",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Thu, 24 Dec 2026 10:50:00 -0800",
-   "news": [
-    {
-     "titel": "Muni verletzt Mann schwer",
-     "url": "https://www.bote.ch/nachrichten/zentralschweiz/ebikon-muni-verletzt-mann-beim-verladen-schwer-art-1738809",
-     "quelle": "www.bote.ch"
-    },
-    {
-     "titel": "Geflüchteter Stier verletzt Mann in Ebikon schwer",
-     "url": "https://www.zentralplus.ch/news/gefluechteter-stier-verletzt-mann-in-ebikon-schwer-2920941/",
-     "quelle": "zentralplus"
-    },
-    {
-     "titel": "Muni verletzt Mann schwer in Ebikon",
-     "url": "https://www.luzernerzeitung.ch/zentralschweiz/stadt-region-luzern/ebikon-muni-verletzt-mann-beim-verladen-schwer-ld.4289982",
-     "quelle": "Luzerner Zeitung"
+     "titel": "Lugner City, Wild und Saxophon: So feiern Van der Bellen, Stocker und Co. Weihnachten",
+     "url": "https://www.meinbezirk.at/c-politik/so-feiern-van-der-bellen-stocker-und-co-weihnachten_a9084408",
+     "quelle": "MeinBezirk.at"
     }
    ]
   }
@@ -3405,6 +3389,112 @@
       "titel": "Muni verletzt Mann schwer",
       "url": "https://www.bote.ch/nachrichten/zentralschweiz/ebikon-muni-verletzt-mann-beim-verladen-schwer-art-1738809",
       "quelle": "www.bote.ch"
+     }
+    ]
+   }
+  },
+  "2026-12-25": {
+   "weather": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "NWS San Angelo releases Christmas Eve, Christmas Day forecast: What to know",
+      "url": "https://www.conchovalleyhomepage.com/weather/nws-san-angelo-releases-christmas-eve-christmas-day-forecast-what-to-know/",
+      "quelle": "ConchoValleyHomepage.com"
+     }
+    ]
+   },
+   "cyberattaque": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "McDrogerie et Benu.ch victimes d'une fuite de données",
+      "url": "https://www.rfj.ch/rfj/Actualite/economie/20261224-McDrogerie-et-Benu-ch-victimes-d-une-fuite-de-donnees.html",
+      "quelle": "RFJ"
+     }
+    ]
+   },
+   "svizzera": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Media: accordo sui salari minimi e sulle condizioni di lavoro",
+      "url": "https://www.swissinfo.ch/ita/media%3A-accordo-sui-salari-minimi-e-sulle-condizioni-di-lavoro/92595147",
+      "quelle": "SWI swissinfo.ch"
+     }
+    ]
+   },
+   "jürg buschor": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Journalist, Verleger und Unternehmer: Jürg Buschor stirbt mit nur 55 Jahren",
+      "url": "https://www.alpin.de/home/news/64966/artikel_outdoorbranche_trauert_um_juerg_buschor.html",
+      "quelle": "Alpin"
+     }
+    ]
+   },
+   "lotto suisse": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Une rente de cinq ans grâce à l'Eurodreams",
+      "url": "https://www.rfj.ch/rfj/Actualite/Suisse/20261224-Une-rente-de-cinq-ans-grace-a-l-Eurodreams-69.html",
+      "quelle": "RFJ"
+     }
+    ]
+   },
+   "schweiz": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«Langsame Berner, arrogante Zürcher – das ist nicht per se falsch»",
+      "url": "https://www.tagesanzeiger.ch/baenz-friedli-ueber-dialekte-und-das-wesen-der-schweiz-410112115252",
+      "quelle": "Tages-Anzeiger"
+     }
+    ]
+   },
+   "interdiscount hacker": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": []
+   },
+   "schnee australien": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Weisse Weihnachten in Australien – mitten im Sommer",
+      "url": "https://www.blick.ch/ausland/schnee-in-australien-und-das-mitten-im-sommer/p6vfnrc",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "schneesturm": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wintersturm stört Weihnachtsverkehr in den USA",
+      "url": "https://www.srf.ch/play/tv/srf-news-videos/video/wintersturm-stoert-weihnachtsverkehr-in-den-usa?urn=urn:srf:video:17a17be6-0d50-4e70-930c-65dfbffd58d3",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "oe24": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ganz privat – so ticken Polit-Granden unterm Christbaum",
+      "url": "https://www.heute.at/s/ganz-privat-so-ticken-polit-granden-unterm-christbaum-120300034",
+      "quelle": "Heute"
      }
     ]
    }
