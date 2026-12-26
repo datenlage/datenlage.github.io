@@ -1,217 +1,233 @@
 {
- "aktualisiert": "2026-12-26T11:04:41+00:00",
+ "aktualisiert": "2026-12-26T17:44:15+00:00",
  "aktuell": [
   {
-   "begriff": "bosco gurin skigebiet",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 02:40:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "fabrice herzog",
+   "begriff": "hull – liverpool",
    "traffic": 1000,
    "traffic_text": "1000+",
-   "seit": "Sat, 26 Dec 2026 02:20:00 -0800",
+   "seit": "Sat, 26 Dec 2026 09:00:00 -0800",
    "news": [
     {
-     "titel": "Hockey sur glace. Herzog signe à Fribourg pour les deux prochaines saisons",
-     "url": "https://www.laliberte.ch/articles/sports/hockey-sur-glace/herzog-signe-a-fribourg-pour-les-deux-prochaines-saisons-1513847",
-     "quelle": "La Liberté"
+     "titel": "Team news: Confirmed Liverpool line-up v Hull City",
+     "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+     "quelle": "Liverpool FC"
     },
     {
-     "titel": "National League : Fabrice Herzog signe à Fribourg pour 2 ans",
-     "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-fabrice-herzog-signe-a-fribourg-pour-2-ans-29459404.html",
-     "quelle": "rts.ch"
+     "titel": "Hull City v Liverpool: Premier League – live",
+     "url": "https://www.theguardian.com/football/live/2026/dec/26/hull-city-v-liverpool-premier-league-live",
+     "quelle": "The Guardian"
     },
     {
-     "titel": "Fribourg-Gottéron frappe fort avec la signature d'un vice-champion du monde suisse",
-     "url": "https://www.24heures.ch/fabrice-herzog-le-vice-champion-du-monde-signe-a-fribourg-553668603424",
-     "quelle": "24 Heures"
+     "titel": "[(LIVE.EPL)] Hull City vs Liverpool LIVE STREAMS On TV",
+     "url": "https://steady.page/en/live-epl-hull-city-vs-liverpool-live-streams-on-tv/posts/a00eee54-2fe4-4002-a80f-f3f1622dea64",
+     "quelle": "Steady"
     }
    ]
   },
   {
-   "begriff": "dameuse",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 01:40:00 -0800",
+   "begriff": "kassensturz",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 26 Dec 2026 08:50:00 -0800",
    "news": [
     {
-     "titel": "La station de ski de Bosco Gurin, au Tessin, ferme ses portes suite à un différend concernant une dameuse",
-     "url": "https://www.bluewin.ch/fr/infos/suisse/la-station-de-ski-tessinoise-de-bosco-gurin-ferme-ses-portes-en-raison-d-un-differend-concernant-une-dameuse-li.3728639",
+     "titel": "Konsumentjournalismus: Wenn Kassensturz-Recherchen Wirkung zeigen",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/konsumentjournalismus-hilft-wenn-kassensturz-recherchen-wirkung-zeigen",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Xhaka-Ärztin soll Arztzeugnisse gegen Bargeld ausgestellt haben - Kassensturz Espresso",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/arztzeugnisse-xhaka-aerztin-soll-arztzeugnisse-gegen-bargeld-ausgestellt-haben",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Xhakas Ärztin soll gesunde Menschen gegen Geld krankgeschrieben haben",
+     "url": "https://www.bluewin.ch/de/news/schweiz/xhakas-aerztin-soll-arztzeugnisse-gegen-geld-ausgestellt-haben-li.3726363",
      "quelle": "blue News"
-    },
-    {
-     "titel": "Suisse: Les skieurs privés de pistes à cause d'une querelle de dameuse",
-     "url": "https://www.lematin.ch/story/tessin-les-skieurs-prives-de-pistes-a-cause-d-une-querelle-de-dameuse-103691880",
-     "quelle": "Le Matin"
-    },
-    {
-     "titel": "Une dameuse sauvage provoque la fermeture d’une station tessinoise",
-     "url": "https://www.24heures.ch/tessin-piste-de-ski-fermees-a-cause-dune-dameuse-sauvage-324895714168",
-     "quelle": "24 Heures"
     }
    ]
   },
   {
-   "begriff": "die guten leute",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 01:20:00 -0800",
-   "news": [
-    {
-     "titel": "Tatort - Die guten Leute (2026) - hier anschauen",
-     "url": "https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
-     "quelle": "ARD Mediathek"
-    },
-    {
-     "titel": "Krimi wie ein gutes Mischbrot: Beim Kölner \"Tatort\" ist diesmal richtig was gebacken",
-     "url": "https://www.n-tv.de/leute/tv/Beim-Koelner-Tatort-ist-diesmal-richtig-was-gebacken-id31667701.html",
-     "quelle": "n-tv.de"
-    },
-    {
-     "titel": "Kölner Weihnachts-«Tatort»: Drama in einer scheinbar makellosen Bäckerfamilie",
-     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565",
-     "quelle": "NZZ"
-    }
-   ]
-  },
-  {
-   "begriff": "mutter",
+   "begriff": "müllabfuhr",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Sat, 26 Dec 2026 01:10:00 -0800",
+   "seit": "Sat, 26 Dec 2026 08:30:00 -0800",
    "news": [
     {
-     "titel": "Bundespolizei scheitert, Syrerin und Tochter abzuschieben – Linken-Politikerin fordert Blockade",
-     "url": "https://www.welt.de/politik/deutschland/article6b2ea8175a25007e0a36b522/entgegen-un-forderung-bundespolizei-scheitert-syrerin-und-tochter-abzuschieben-linken-politikerin-fordert-blockade.html",
-     "quelle": "WELT"
-    },
-    {
-     "titel": "Migration: UN-Ausschuss fordert Stopp von Abschiebung an Münchner Flughafen",
-     "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
-     "quelle": "DIE ZEIT"
-    },
-    {
-     "titel": "Rückführung nach Syrien: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
-     "url": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
-     "quelle": "SZ.de"
-    }
-   ]
-  },
-  {
-   "begriff": "bmw rückrufaktion",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sat, 26 Dec 2026 01:00:00 -0800",
-   "news": [
-    {
-     "titel": "BMW-Rückruf wegen Brandgefahr: Stilllegung droht, Teile fehlen",
-     "url": "https://www.wiwo.de/unternehmen/auto/bmw-rueckruf-wegen-brandgefahr-stilllegung-droht-teile-fehlen/100272436.html",
-     "quelle": "WirtschaftsWoche"
-    },
-    {
-     "titel": "BMW ruft 213.600 Autos zurück: Brandgefahr und Frist bis 2027",
-     "url": "https://www.aktien.news/bmw-ruft-213600-autos-zuruck-brandgefahr-und-frist-bis-2027",
-     "quelle": "aktien.news"
-    },
-    {
-     "titel": "BMW-Rückruf: Ohne neuen Starter droht ab 15. Januar die Stilllegung",
-     "url": "https://www.drweb.de/bmw-rueckruf-starter-stilllegung-januar/",
-     "quelle": "www.drweb.de"
-    }
-   ]
-  },
-  {
-   "begriff": "politiker",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "titel": "Ex-SP-Politiker entschuldigt sich nach Grüsel-Kommentaren: «Gehackt»",
-     "url": "https://www.nau.ch/news/schweiz/sp-politiker-entschuldigt-sich-nach-grusel-kommentaren-gehackt-67219341",
+     "titel": "Müllabfuhr muss 40 Säcke vor Berner Haus mitnehmen – darf man das?",
+     "url": "https://www.nau.ch/news/schweiz/mullabfuhr-muss-40-sacke-vor-berner-haus-mitnehmen-darf-man-das-67216715",
      "quelle": "Nau.ch"
     },
     {
-     "titel": "16-Jährige wehrt sich gegen Grüsel-Kommentare",
-     "url": "https://www.nau.ch/news/schweiz/16-jahrige-wehrt-sich-gegen-grusel-kommentare-67219200",
-     "quelle": "Nau.ch"
+     "titel": "«Manchmal rennen uns Leute hinter­her und geben uns Schoggi»",
+     "url": "https://www.bernerzeitung.ch/muellabfuhr-muensingen-ein-tag-auf-dem-kehrichtwagen-144384608860",
+     "quelle": "Berner Zeitung"
     },
     {
-     "titel": "Wie Glaube die Zürcher Politik prägt – eine ungefilterte Diskussion",
-     "url": "https://www.nzz.ch/zuerich/das-war-beleidigend-und-verletzend-ich-weiss-nicht-was-sie-von-mir-verlangen-eine-ungefilterte-diskussion-ueber-religion-in-der-zuercher-politik-ld.10093002",
-     "quelle": "NZZ"
+     "titel": "Müllabfuhr und Wertstoffhöfe im Kreis Günzburg: Das gilt rund um Weihnachten und Silvester",
+     "url": "https://www.augsburger-allgemeine.de/krumbach/muellabfuhr-im-landkreis-guenzburg-wann-wird-ueber-die-feiertage-geleert-11-115895065",
+     "quelle": "Augsburger Allgemeine"
     }
    ]
   },
   {
-   "begriff": "kuba",
+   "begriff": "patrice aminati",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 00:30:00 -0800",
+   "seit": "Sat, 26 Dec 2026 08:30:00 -0800",
    "news": [
     {
-     "titel": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-     "quelle": "The New York Times"
+     "titel": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/patrice-aminati-neue-metastasen-krebs-rueckschlag-fuer-patrice-aminati-6b25327227544939c2f0e423",
+     "quelle": "BILD"
     },
     {
-     "titel": "US warship spotted off the coast of Cuba",
-     "url": "https://www.cnn.com/2026/12/25/world/video/digivid-uswarship-offcuba",
-     "quelle": "CNN"
+     "titel": "Patrice Aminati spricht über Metastasen und Gehirn-OP",
+     "url": "https://www.spiegel.de/panorama/leute/patrice-aminati-spricht-ueber-metastasen-und-gehirn-op-a-7a4131a9-925b-4172-946a-3b03abae63b1",
+     "quelle": "Spiegel"
     },
     {
-     "titel": "Trump downplays immediate Cuba operation",
-     "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
-     "quelle": "Politico"
+     "titel": "Patrice Aminati: Neue Metastasen in Lunge, Gehirn und ums Herz",
+     "url": "https://www.focus.de/kultur/stars/patrice-aminati-neue-metastasen-in-lunge-gehirn-und-ums-herz_67492a71-86ab-4094-b90e-d6672a081c5c.html",
+     "quelle": "FOCUS online"
     }
    ]
   },
   {
-   "begriff": "lebron james",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "titel": "LeBron James Defeats His Son and Former Team",
-     "url": "https://www.bluewin.ch/en/sport/lebron-james-defeats-his-son-and-former-team-li.3728610",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
-     "url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
-     "quelle": "AP News"
-    },
-    {
-     "titel": "TST Images: 76ers defeat Lakers, 126-104, at Crypto.com Arena",
-     "url": "https://sports.yahoo.com/nba/articles/tst-images-76ers-defeat-lakers-010847309.html",
-     "quelle": "Yahoo Sports"
-    }
-   ]
-  },
-  {
-   "begriff": "schwingen",
+   "begriff": "zug, feldstrasse",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Sat, 26 Dec 2026 00:20:00 -0800",
+   "seit": "Sat, 26 Dec 2026 08:20:00 -0800",
    "news": [
     {
-     "titel": "Schwingen: Baugerüst rettete Vater von Odermatt das Leben",
-     "url": "https://www.blick.ch/sport/schwingen/schwingen-baugeruest-rettete-der-familie-odermatt-das-leben/0esxs9g",
+     "titel": "«Es wird einfach immer mehr»: Wasser überflutet Quartier in Zug – sogar ein Linienbus bleibt stecken",
+     "url": "https://www.20min.ch/story/feuerwehr-im-einsatz-es-wird-einfach-immer-mehr-zuger-quartier-steht-unter-wasser-103691945",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Wasserleitungsbruch in Zug: Feldstrasse unter Wasser",
+     "url": "https://www.blick.ch/schweiz/zentralschweiz/zug/wasserleitungsbruch-in-zug-feldstrasse-unter-wasser/f8n16kn",
      "quelle": "Blick"
     },
     {
-     "titel": "Schwingen: Baugerüst rettete Vater von Eidgenosse Adrian Odermatt das Leben",
-     "url": "https://sport.ch/schwingen/1685788/baugeruest-rettete-vater-von-eidgenosse-odermatt-das-leben",
-     "quelle": "sport.ch"
+     "titel": "Zuger Quartier unter Wasser: Einsatz an der Feldstrasse",
+     "url": "https://www.zugerzeitung.ch/zentralschweiz/zug/zuger-quartier-unter-wasser-einsatz-an-der-feldstrasse-ld.4290174",
+     "quelle": "Zuger Zeitung"
+    }
+   ]
+  },
+  {
+   "begriff": "oe24",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "titel": "Österreich: Gesperrte Strassen und grosse Lawinengefahr",
+     "url": "https://www.srf.ch/news/international/schnee-in-oesterreich-strassen-in-tirol-und-osttirol-wegen-lawinengefahr-gesperrt",
+     "quelle": "SRF"
     },
     {
-     "titel": "Beim Kilchberger Schwinget: Nick Alpigers herzige Reaktion auf Michael Ledermanns Fairplayaktion",
-     "url": "https://sport.ch/schwingen/1685677/alpigers-herzige-reaktion-auf-ledermanns-fairplayaktion",
-     "quelle": "sport.ch"
+     "titel": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+     "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+     "quelle": "tagesschau.de"
+    },
+    {
+     "titel": "Österreich: Warndienst rechnet mit weiteren Lawinen in Österreich",
+     "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/schneefaelle-lawinengefahr-tirol-osttirol-dachstein",
+     "quelle": "DIE ZEIT"
+    }
+   ]
+  },
+  {
+   "begriff": "zug",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sat, 26 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "Unterbruch im Simmental: Ast stoppt BLS-Zug zwischen Spiez und Zweisimmen",
+     "url": "https://www.bernerzeitung.ch/bls-ast-stoppt-zug-in-daerstetten-im-simmental-836538966301",
+     "quelle": "Berner Zeitung"
+    },
+    {
+     "titel": "Fahrerin kann aussteigen: Bahn schleift Auto 100 Meter mit",
+     "url": "https://www.focus.de/panorama/welt/fahrerin-kann-aussteigen-bahn-schleift-auto-100-meter-mit_7cc213ed-d6e6-47cf-a3e4-490c58342dfa.html",
+     "quelle": "FOCUS online"
+    },
+    {
+     "titel": "FW-MG: Zusammenstoß an Bahnübergang endet glimpflich",
+     "url": "https://www.presseportal.de/blaulicht/pm/115879/6416339",
+     "quelle": "Presseportal"
+    }
+   ]
+  },
+  {
+   "begriff": "japon",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sat, 26 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Japon : plus de 200 vols annulés en raison des fortes chutes de neige",
+     "url": "https://www.20min.ch/fr/story/japon-plus-de-200-vols-annules-a-cause-de-la-neige-103691919",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "La ville la plus septentrionale de Chine connaît des températures pouvant descendre jusqu'à -40 degrés Celsius.",
+     "url": "https://www.vietnam.vn/fr/thanh-pho-cuc-bac-trung-quoc-lanh-den-40-do-c",
+     "quelle": "Vietnam.vn"
+    },
+    {
+     "titel": "Les chutes de neige contraignent les compagnies aériennes japonaises à annuler plus de 100 vols",
+     "url": "https://www.spa.gov.sa/fr/N2765225",
+     "quelle": "وكالة الأنباء السعودية"
+    }
+   ]
+  },
+  {
+   "begriff": "fc bayern münchen",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sat, 26 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "BBL: Völlig überraschende Pleite für FC Bayern Basketball",
+     "url": "https://www.bild.de/sport/mehr-sport/bbl-voellig-ueberraschende-pleite-fuer-fc-bayern-basketball-6b2fe9625a25007e0a36c207",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Aufsteiger gelingt Sensation: Phoenix Hagen schlägt den FC Bayern",
+     "url": "https://www.basketball-world.news/spiel/hagen-gegen-bayern-2026-bbl-5254087/bericht",
+     "quelle": "Basketball-World | News"
+    },
+    {
+     "titel": "„Das ist ein Traum“: Phoenix Hagen kann den Bayern-Coup selbst kaum fassen",
+     "url": "https://www.wp.de/sport/lokalsport/hagen-breckerfeld/article414035824/das-ist-ein-traum-phoenix-hagen-kann-den-bayern-coup-selbst-kaum-fassen.html",
+     "quelle": "Westfalenpost"
+    }
+   ]
+  },
+  {
+   "begriff": "metastase",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "titel": "Leptomeningeal Metastases: Integrating Radiotherapy with Molecularly Directed Therapies",
+     "url": "https://oncodaily.com/radiotherapy/leptomeningeal-metastases",
+     "quelle": "Oncodaily"
+    },
+    {
+     "titel": "Inside the Effort to Keep HER2+ Breast Cancer From Returning to the Brain",
+     "url": "https://www.curetoday.com/view/inside-the-effort-to-keep-her2-breast-cancer-from-returning-to-the-brain",
+     "quelle": "Cure Today"
+    },
+    {
+     "titel": "Why Adding Tukysa May Help Delay Brain Metastases in HER2+ Breast Cancer",
+     "url": "https://www.curetoday.com/view/why-adding-tukysa-may-help-delay-brain-metastases-in-her2-breast-cancer",
+     "quelle": "Cure Today"
     }
    ]
   }
@@ -3931,6 +3947,116 @@
       "titel": "Schwingen: Baugerüst rettete Vater von Odermatt das Leben",
       "url": "https://www.blick.ch/sport/schwingen/schwingen-baugeruest-rettete-der-familie-odermatt-das-leben/0esxs9g",
       "quelle": "Blick"
+     }
+    ]
+   },
+   "hull – liverpool": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Team news: Confirmed Liverpool line-up v Hull City",
+      "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city",
+      "quelle": "Liverpool FC"
+     }
+    ]
+   },
+   "kassensturz": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Konsumentjournalismus: Wenn Kassensturz-Recherchen Wirkung zeigen",
+      "url": "https://www.srf.ch/sendungen/kassensturz-espresso/kassensturz/konsumentjournalismus-hilft-wenn-kassensturz-recherchen-wirkung-zeigen",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "müllabfuhr": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Müllabfuhr muss 40 Säcke vor Berner Haus mitnehmen – darf man das?",
+      "url": "https://www.nau.ch/news/schweiz/mullabfuhr-muss-40-sacke-vor-berner-haus-mitnehmen-darf-man-das-67216715",
+      "quelle": "Nau.ch"
+     }
+    ]
+   },
+   "patrice aminati": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Patrice Aminati: Neue Metastasen! Krebs-Rückschlag für Patrice Aminati",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/patrice-aminati-neue-metastasen-krebs-rueckschlag-fuer-patrice-aminati-6b25327227544939c2f0e423",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "zug, feldstrasse": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«Es wird einfach immer mehr»: Wasser überflutet Quartier in Zug – sogar ein Linienbus bleibt stecken",
+      "url": "https://www.20min.ch/story/feuerwehr-im-einsatz-es-wird-einfach-immer-mehr-zuger-quartier-steht-unter-wasser-103691945",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "oe24": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Österreich: Gesperrte Strassen und grosse Lawinengefahr",
+      "url": "https://www.srf.ch/news/international/schnee-in-oesterreich-strassen-in-tirol-und-osttirol-wegen-lawinengefahr-gesperrt",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "zug": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Unterbruch im Simmental: Ast stoppt BLS-Zug zwischen Spiez und Zweisimmen",
+      "url": "https://www.bernerzeitung.ch/bls-ast-stoppt-zug-in-daerstetten-im-simmental-836538966301",
+      "quelle": "Berner Zeitung"
+     }
+    ]
+   },
+   "japon": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Japon : plus de 200 vols annulés en raison des fortes chutes de neige",
+      "url": "https://www.20min.ch/fr/story/japon-plus-de-200-vols-annules-a-cause-de-la-neige-103691919",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "fc bayern münchen": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "BBL: Völlig überraschende Pleite für FC Bayern Basketball",
+      "url": "https://www.bild.de/sport/mehr-sport/bbl-voellig-ueberraschende-pleite-fuer-fc-bayern-basketball-6b2fe9625a25007e0a36c207",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "metastase": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Leptomeningeal Metastases: Integrating Radiotherapy with Molecularly Directed Therapies",
+      "url": "https://oncodaily.com/radiotherapy/leptomeningeal-metastases",
+      "quelle": "Oncodaily"
      }
     ]
    }
