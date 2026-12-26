@@ -1,228 +1,217 @@
 {
- "aktualisiert": "2026-12-26T02:25:25+00:00",
+ "aktualisiert": "2026-12-26T11:04:41+00:00",
  "aktuell": [
   {
-   "begriff": "accident geneve",
+   "begriff": "bosco gurin skigebiet",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Fri, 25 Dec 2026 15:50:00 -0800",
+   "seit": "Sat, 26 Dec 2026 02:40:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "fabrice herzog",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sat, 26 Dec 2026 02:20:00 -0800",
    "news": [
     {
-     "titel": "Un jeune motard perd la vie sur la route d’Hermance le jour de Noël",
-     "url": "https://www.tdg.ch/geneve-un-motard-de-17-ans-meurt-dans-un-accident-a-hermance-479837616895",
-     "quelle": "Tribune de Genève"
+     "titel": "Hockey sur glace. Herzog signe à Fribourg pour les deux prochaines saisons",
+     "url": "https://www.laliberte.ch/articles/sports/hockey-sur-glace/herzog-signe-a-fribourg-pour-les-deux-prochaines-saisons-1513847",
+     "quelle": "La Liberté"
     },
     {
-     "titel": "Accident mortel à Collonge-Bellerive: un jeune motard perd la vie",
-     "url": "https://www.20min.ch/fr/story/collonge-bellerive-ge-un-jeune-motard-decede-sur-les-routes-genevoises-103691729",
-     "quelle": "20 Minuten"
+     "titel": "National League : Fabrice Herzog signe à Fribourg pour 2 ans",
+     "url": "https://www.rts.ch/sport/hockey/2026/article/national-league-fabrice-herzog-signe-a-fribourg-pour-2-ans-29459404.html",
+     "quelle": "rts.ch"
     },
     {
-     "titel": "Accident mortel à Genève: Un jeune motard décède lors d'un dépassement",
-     "url": "https://www.lematin.ch/story/canton-de-geneve-un-jeune-motard-perd-la-vie-lors-d-un-depassement-103691780",
-     "quelle": "Le Matin"
+     "titel": "Fribourg-Gottéron frappe fort avec la signature d'un vice-champion du monde suisse",
+     "url": "https://www.24heures.ch/fabrice-herzog-le-vice-champion-du-monde-signe-a-fribourg-553668603424",
+     "quelle": "24 Heures"
     }
    ]
   },
   {
-   "begriff": "ueli kestenholz",
+   "begriff": "dameuse",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 25 Dec 2026 14:50:00 -0800",
+   "seit": "Sat, 26 Dec 2026 01:40:00 -0800",
    "news": [
     {
-     "titel": "Von diesen Sport-Legenden musste sich die Schweiz 2026 verabschieden",
-     "url": "https://www.nau.ch/sport/andere/von-diesen-sport-legenden-musste-sich-die-schweiz-2026-verabschieden-67218786",
+     "titel": "La station de ski de Bosco Gurin, au Tessin, ferme ses portes suite à un différend concernant une dameuse",
+     "url": "https://www.bluewin.ch/fr/infos/suisse/la-station-de-ski-tessinoise-de-bosco-gurin-ferme-ses-portes-en-raison-d-un-differend-concernant-une-dameuse-li.3728639",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Suisse: Les skieurs privés de pistes à cause d'une querelle de dameuse",
+     "url": "https://www.lematin.ch/story/tessin-les-skieurs-prives-de-pistes-a-cause-d-une-querelle-de-dameuse-103691880",
+     "quelle": "Le Matin"
+    },
+    {
+     "titel": "Une dameuse sauvage provoque la fermeture d’une station tessinoise",
+     "url": "https://www.24heures.ch/tessin-piste-de-ski-fermees-a-cause-dune-dameuse-sauvage-324895714168",
+     "quelle": "24 Heures"
+    }
+   ]
+  },
+  {
+   "begriff": "die guten leute",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 26 Dec 2026 01:20:00 -0800",
+   "news": [
+    {
+     "titel": "Tatort - Die guten Leute (2026) - hier anschauen",
+     "url": "https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
+     "quelle": "ARD Mediathek"
+    },
+    {
+     "titel": "Krimi wie ein gutes Mischbrot: Beim Kölner \"Tatort\" ist diesmal richtig was gebacken",
+     "url": "https://www.n-tv.de/leute/tv/Beim-Koelner-Tatort-ist-diesmal-richtig-was-gebacken-id31667701.html",
+     "quelle": "n-tv.de"
+    },
+    {
+     "titel": "Kölner Weihnachts-«Tatort»: Drama in einer scheinbar makellosen Bäckerfamilie",
+     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565",
+     "quelle": "NZZ"
+    }
+   ]
+  },
+  {
+   "begriff": "mutter",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 01:10:00 -0800",
+   "news": [
+    {
+     "titel": "Bundespolizei scheitert, Syrerin und Tochter abzuschieben – Linken-Politikerin fordert Blockade",
+     "url": "https://www.welt.de/politik/deutschland/article6b2ea8175a25007e0a36b522/entgegen-un-forderung-bundespolizei-scheitert-syrerin-und-tochter-abzuschieben-linken-politikerin-fordert-blockade.html",
+     "quelle": "WELT"
+    },
+    {
+     "titel": "Migration: UN-Ausschuss fordert Stopp von Abschiebung an Münchner Flughafen",
+     "url": "https://www.zeit.de/gesellschaft/zeitgeschehen/2026-12/un-ausschuss-rechte-des-kindes-abschiebung-syrien-muenchner-flughafen-gxe",
+     "quelle": "DIE ZEIT"
+    },
+    {
+     "titel": "Rückführung nach Syrien: Bundespolizei und Münchner Gericht übergehen Vereinte Nationen",
+     "url": "https://www.sueddeutsche.de/muenchen/muenchen-flughafen-mutter-tochter-syrien-rueckfuehrung-vereinte-nationen-li.3601203",
+     "quelle": "SZ.de"
+    }
+   ]
+  },
+  {
+   "begriff": "bmw rückrufaktion",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 01:00:00 -0800",
+   "news": [
+    {
+     "titel": "BMW-Rückruf wegen Brandgefahr: Stilllegung droht, Teile fehlen",
+     "url": "https://www.wiwo.de/unternehmen/auto/bmw-rueckruf-wegen-brandgefahr-stilllegung-droht-teile-fehlen/100272436.html",
+     "quelle": "WirtschaftsWoche"
+    },
+    {
+     "titel": "BMW ruft 213.600 Autos zurück: Brandgefahr und Frist bis 2027",
+     "url": "https://www.aktien.news/bmw-ruft-213600-autos-zuruck-brandgefahr-und-frist-bis-2027",
+     "quelle": "aktien.news"
+    },
+    {
+     "titel": "BMW-Rückruf: Ohne neuen Starter droht ab 15. Januar die Stilllegung",
+     "url": "https://www.drweb.de/bmw-rueckruf-starter-stilllegung-januar/",
+     "quelle": "www.drweb.de"
+    }
+   ]
+  },
+  {
+   "begriff": "politiker",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 26 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "titel": "Ex-SP-Politiker entschuldigt sich nach Grüsel-Kommentaren: «Gehackt»",
+     "url": "https://www.nau.ch/news/schweiz/sp-politiker-entschuldigt-sich-nach-grusel-kommentaren-gehackt-67219341",
      "quelle": "Nau.ch"
     },
     {
-     "titel": "Diese Sportstars sind in diesem Jahr verstorben",
-     "url": "https://www.bluewin.ch/de/sport/diese-sportstars-sind-in-diesem-jahr-verstorben-li.3711241",
-     "quelle": "blue News"
+     "titel": "16-Jährige wehrt sich gegen Grüsel-Kommentare",
+     "url": "https://www.nau.ch/news/schweiz/16-jahrige-wehrt-sich-gegen-grusel-kommentare-67219200",
+     "quelle": "Nau.ch"
+    },
+    {
+     "titel": "Wie Glaube die Zürcher Politik prägt – eine ungefilterte Diskussion",
+     "url": "https://www.nzz.ch/zuerich/das-war-beleidigend-und-verletzend-ich-weiss-nicht-was-sie-von-mir-verlangen-eine-ungefilterte-diskussion-ueber-religion-in-der-zuercher-politik-ld.10093002",
+     "quelle": "NZZ"
     }
    ]
   },
   {
-   "begriff": "lakers – 76ers",
+   "begriff": "kuba",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 25 Dec 2026 14:30:00 -0800",
+   "seit": "Sat, 26 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "LeBron and Bronny James share court, add to NBA history with Christmas Day matchup - The Athletic",
-     "url": "https://www.nytimes.com/athletic/7887691/2026/12/25/lebron-james-bronny-lakers-sixers-christmas/",
+     "titel": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
      "quelle": "The New York Times"
     },
     {
-     "titel": "76ers Lead Lakers 63-61 at Halftime",
-     "url": "https://cwibc.co.id/en/76ers-lead-lakers-halftime",
-     "quelle": "cwibc.co.id"
+     "titel": "US warship spotted off the coast of Cuba",
+     "url": "https://www.cnn.com/2026/12/25/world/video/digivid-uswarship-offcuba",
+     "quelle": "CNN"
     },
     {
-     "titel": "Licensable video: Christmas spirit fills LeBron's return to Los Angeles for matchup against Lakers",
-     "url": "https://www.reutersconnect.com/item/christmas-spirit-fills-lebrons-return-to-los-angeles-for-matchup-against-lakers/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMzU3Njg4MDAx",
-     "quelle": "Reuters Connect"
+     "titel": "Trump downplays immediate Cuba operation",
+     "url": "https://www.politico.com/news/2026/12/22/trump-downplays-immediate-cuba-operation-01225535",
+     "quelle": "Politico"
     }
    ]
   },
   {
-   "begriff": "meryl streep",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 25 Dec 2026 14:30:00 -0800",
-   "news": [
-    {
-     "titel": "Meryl Streep’s Aslan Voice Draws Backlash, and Greta Gerwig Responds",
-     "url": "https://parade.com/news/meryl-streeps-aslan-voice-draws-backlash-and-greta-gerwig-responds",
-     "quelle": "Parade Magazine"
-    },
-    {
-     "titel": "Christian imagination through the wardrobe",
-     "url": "https://baptistnews.com/article/christian-imagination-through-the-wardrobe/",
-     "quelle": "Baptist News Global"
-    },
-    {
-     "titel": "The Magician’s Nephew Trailer 2 Breakdown – 14 Things You May Have Missed",
-     "url": "https://www.narniaweb.com/2026/12/the-magicians-nephew-trailer-2-breakdown-14-things-you-may-have-missed/",
-     "quelle": "NarniaWeb"
-    }
-   ]
-  },
-  {
-   "begriff": "francois und marcel anen",
+   "begriff": "lebron james",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 25 Dec 2026 14:30:00 -0800",
+   "seit": "Sat, 26 Dec 2026 00:30:00 -0800",
    "news": [
     {
-     "titel": "Günther Jauch bei „Wer wird Millionär“: „Ich werde morgen entlassen“",
-     "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/guenther-jauch-bei-wer-wird-millionaer-ich-werde-morgen-entlassen-6b27da688046f03a1d38e9a5",
-     "quelle": "BILD"
+     "titel": "LeBron James Defeats His Son and Former Team",
+     "url": "https://www.bluewin.ch/en/sport/lebron-james-defeats-his-son-and-former-team-li.3728610",
+     "quelle": "blue News"
     },
     {
-     "titel": "Böse Bescherung: Kandidatin muss mit 500 Euro nach Hause gehen",
-     "url": "https://www.gmx.ch/magazine/unterhaltung/tv-shows/wwm/boese-bescherung-kandidatin-500-euro-hause-43083148",
-     "quelle": "GMX"
+     "titel": "LeBron James returns to Los Angeles to spend Christmas with son Bronny during Sixers-Lakers matchup",
+     "url": "https://apnews.com/article/lebron-bronny-lakers-76ers-40e0a9f5cfe681cf467e7e4b54dd42e4",
+     "quelle": "AP News"
     },
     {
-     "titel": "„Wer wird Millionär? Weihnachts-Special“ – hier gibt’s alle Originalfragen vom 25. Dezember 2026",
-     "url": "https://www.rtl.de/sendungen/wer-wird-millionaer/wer-wird-millionaer-weihnachts-special-hier-gibt-s-alle-originalfragen-vom-25-dezember-2026-id31676531.html",
-     "quelle": "RTL.de"
-    }
-   ]
-  },
-  {
-   "begriff": "gta vi weihnachtshaus",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 25 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "Das Weihnachtshaus in GTA 6 und seine versteckten Funde",
-     "url": "https://www.pcgameshardware.de/GTA-6-Spiel-55239/News/Hier-findet-man-das-Weihnachtshaus-und-einen-versteckten-Sammelgegenstand-1563286/",
-     "quelle": "PC Games Hardware"
-    },
-    {
-     "titel": "GTA 6 bekommt Schnee per Mod - Rockstar ohne offizielles Update",
-     "url": "https://www.playcentral.de/gta-6-schnee-mod-dynamic-weather-seasons/",
-     "quelle": "PlayCentral"
-    },
-    {
-     "titel": "GTA 6 zu Weihnachten: Fans spekulieren über Geheimort",
-     "url": "https://dosyahaber.com/post/gta-6-zu-weihnachten-fans-spekulieren-ueber-geheimort-17537384624975",
-     "quelle": "Dosya Haber"
-    }
-   ]
-  },
-  {
-   "begriff": "george clooney",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 25 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "George and Amal Clooney were presented with the International Peace and Education Award from the Vatican. Read more below.",
-     "url": "https://www.facebook.com/deadline/posts/george-and-amal-clooney-were-presented-with-the-international-peace-and-educatio/1527813559218979/",
-     "quelle": "Facebook"
-    },
-    {
-     "titel": "George Clooney Delivers a Heartfelt Christmas Message After He and Amal Meet Pope Leo XIV",
-     "url": "https://parade.com/movies/george-clooney-delivers-a-heartfelt-christmas-message-after-he-and-amal-meet-pope-leo-xiv",
-     "quelle": "Parade Magazine"
-    },
-    {
-     "titel": "Read George Clooney Speech Following Vatican Honor",
-     "url": "https://deadline.com/2026/12/george-amal-clooney-the-vatican-1237254478/",
-     "quelle": "Deadline"
-    }
-   ]
-  },
-  {
-   "begriff": "unheilig",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Fri, 25 Dec 2026 13:40:00 -0800",
-   "news": [
-    {
-     "titel": "Unheilig meldete sich in Köln vor vollem Haus zurück",
-     "url": "https://musikwoche.de/live/unheilig-meldete-sich-in-koeln-vor-vollem-haus-zurueck/",
-     "quelle": "MusikWoche"
-    },
-    {
-     "titel": "Unheilig auf Hochtouren: So war das Konzert in der ZAG Arena in Hannover",
-     "url": "https://www.haz.de/kultur/regional/unheilig-auf-hochtouren-so-war-das-konzert-in-der-zag-arena-in-hannover-W5EAQANTGNFSNMJDICFWPII42I.html",
-     "quelle": "HAZ"
-    },
-    {
-     "titel": "Unheilig-Comeback in der Lanxess Arena: Zum Tourstart fehlt dem Graf die Umarmung seiner Eltern",
-     "url": "https://ga.de/news/kultur-und-medien/regional/unheilig-in-koeln-so-emotional-war-das-konzert_aid-160263113",
-     "quelle": "General-Anzeiger Bonn"
-    }
-   ]
-  },
-  {
-   "begriff": "nfl",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Fri, 25 Dec 2026 13:20:00 -0800",
-   "news": [
-    {
-     "titel": "NFL Christmas Gameday Final Score: Holiday Doubleheader Sleighs Live on Netflix",
-     "url": "https://www.netflix.com/tudum/features/nfl-christmas-gameday-2026",
-     "quelle": "Netflix"
-    },
-    {
-     "titel": "Who’s Performing at Halftime and Singing the National Anthem at This Year’s NFL Christmas Day Games?",
-     "url": "https://americansongwriter.com/whos-performing-at-halftime-and-singing-the-national-anthem-at-this-years-nfl-christmas-day-games/",
-     "quelle": "American Songwriter"
-    },
-    {
-     "titel": "Christmas Day Live Game Thread and Discussion",
-     "url": "https://sports.yahoo.com/betting/articles/christmas-day-live-game-thread-170000184.html",
+     "titel": "TST Images: 76ers defeat Lakers, 126-104, at Crypto.com Arena",
+     "url": "https://sports.yahoo.com/nba/articles/tst-images-76ers-defeat-lakers-010847309.html",
      "quelle": "Yahoo Sports"
     }
    ]
   },
   {
-   "begriff": "nina chuba",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Fri, 25 Dec 2026 13:10:00 -0800",
+   "begriff": "schwingen",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 00:20:00 -0800",
    "news": [
     {
-     "titel": "Nina Chuba gesteht: Deshalb hatte sie Angst vor einem Pilates-Studio",
-     "url": "https://www.tag24.de/unterhaltung/promis/nina-chuba-gesteht-deshalb-hatte-sie-angst-vor-einem-pilates-studio-3559857",
-     "quelle": "TAG24"
+     "titel": "Schwingen: Baugerüst rettete Vater von Odermatt das Leben",
+     "url": "https://www.blick.ch/sport/schwingen/schwingen-baugeruest-rettete-der-familie-odermatt-das-leben/0esxs9g",
+     "quelle": "Blick"
     },
     {
-     "titel": "Angst überwunden: Nina Chuba traut sich allein zum Pilates",
-     "url": "https://live.vodafone.de/news/unterhaltung/musik/angst-ueberwunden-nina-chuba-traut-sich-allein-zum-pilates/13309337",
-     "quelle": "Vodafone live"
+     "titel": "Schwingen: Baugerüst rettete Vater von Eidgenosse Adrian Odermatt das Leben",
+     "url": "https://sport.ch/schwingen/1685788/baugeruest-rettete-vater-von-eidgenosse-odermatt-das-leben",
+     "quelle": "sport.ch"
     },
     {
-     "titel": "Angst überwunden: Nina Chuba traut sich allein zum Pilates",
-     "url": "https://www.radio-plassenburg.de/angst-ueberwunden-nina-chuba-traut-sich-allein-zum-pilates-11911424/",
-     "quelle": "Radio Plassenburg"
+     "titel": "Beim Kilchberger Schwinget: Nick Alpigers herzige Reaktion auf Michael Ledermanns Fairplayaktion",
+     "url": "https://sport.ch/schwingen/1685677/alpigers-herzige-reaktion-auf-ledermanns-fairplayaktion",
+     "quelle": "sport.ch"
     }
    ]
   }
@@ -3838,6 +3827,110 @@
       "titel": "Nina Chuba gesteht: Deshalb hatte sie Angst vor einem Pilates-Studio",
       "url": "https://www.tag24.de/unterhaltung/promis/nina-chuba-gesteht-deshalb-hatte-sie-angst-vor-einem-pilates-studio-3559857",
       "quelle": "TAG24"
+     }
+    ]
+   },
+   "bosco gurin skigebiet": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": []
+   },
+   "fabrice herzog": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Hockey sur glace. Herzog signe à Fribourg pour les deux prochaines saisons",
+      "url": "https://www.laliberte.ch/articles/sports/hockey-sur-glace/herzog-signe-a-fribourg-pour-les-deux-prochaines-saisons-1513847",
+      "quelle": "La Liberté"
+     }
+    ]
+   },
+   "dameuse": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "La station de ski de Bosco Gurin, au Tessin, ferme ses portes suite à un différend concernant une dameuse",
+      "url": "https://www.bluewin.ch/fr/infos/suisse/la-station-de-ski-tessinoise-de-bosco-gurin-ferme-ses-portes-en-raison-d-un-differend-concernant-une-dameuse-li.3728639",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "die guten leute": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Tatort - Die guten Leute (2026) - hier anschauen",
+      "url": "https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
+      "quelle": "ARD Mediathek"
+     }
+    ]
+   },
+   "mutter": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bundespolizei scheitert, Syrerin und Tochter abzuschieben – Linken-Politikerin fordert Blockade",
+      "url": "https://www.welt.de/politik/deutschland/article6b2ea8175a25007e0a36b522/entgegen-un-forderung-bundespolizei-scheitert-syrerin-und-tochter-abzuschieben-linken-politikerin-fordert-blockade.html",
+      "quelle": "WELT"
+     }
+    ]
+   },
+   "bmw rückrufaktion": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "BMW-Rückruf wegen Brandgefahr: Stilllegung droht, Teile fehlen",
+      "url": "https://www.wiwo.de/unternehmen/auto/bmw-rueckruf-wegen-brandgefahr-stilllegung-droht-teile-fehlen/100272436.html",
+      "quelle": "WirtschaftsWoche"
+     }
+    ]
+   },
+   "politiker": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ex-SP-Politiker entschuldigt sich nach Grüsel-Kommentaren: «Gehackt»",
+      "url": "https://www.nau.ch/news/schweiz/sp-politiker-entschuldigt-sich-nach-grusel-kommentaren-gehackt-67219341",
+      "quelle": "Nau.ch"
+     }
+    ]
+   },
+   "kuba": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+      "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "lebron james": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "LeBron James Defeats His Son and Former Team",
+      "url": "https://www.bluewin.ch/en/sport/lebron-james-defeats-his-son-and-former-team-li.3728610",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "schwingen": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Schwingen: Baugerüst rettete Vater von Odermatt das Leben",
+      "url": "https://www.blick.ch/sport/schwingen/schwingen-baugeruest-rettete-der-familie-odermatt-das-leben/0esxs9g",
+      "quelle": "Blick"
      }
     ]
    }
