@@ -1,217 +1,233 @@
 {
- "aktualisiert": "2026-12-27T01:39:58+00:00",
+ "aktualisiert": "2026-12-27T08:58:35+00:00",
  "aktuell": [
   {
-   "begriff": "classement newcastle united football club – manchester city",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 26 Dec 2026 15:20:00 -0800",
+   "begriff": "rtl television",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 27 Dec 2026 00:40:00 -0800",
    "news": [
     {
-     "titel": "Newcastle 1-2 Man City (Dec 26, 2026) Game Analysis",
-     "url": "https://www.espn.com/soccer/report/_/gameId/401878732",
-     "quelle": "ESPN"
+     "titel": "stern TV (Infomagazin): Mittwoch, 30.12., 22:35, RTL",
+     "url": "https://www.tele.at/tv-programm/sendungen/198527/stern-tv",
+     "quelle": "tele.at"
     },
     {
-     "titel": "Newcastle 1-2 Man City: How the players rated",
-     "url": "https://www.bbc.com/sport/football/articles/cmzxxd5jvzkxo",
-     "quelle": "BBC"
+     "titel": "Exclusiv - Das Starmagazin",
+     "url": "https://www.tele.at/tv-programm/sendungen/198522/exclusiv-das-starmagazin-folge-17252",
+     "quelle": "tele.at"
     },
     {
-     "titel": "Newcastle United 1-2 Manchester City: Premier League – as it happened",
-     "url": "https://www.theguardian.com/football/live/2026/dec/26/newcastle-united-v-manchester-city-premier-league-live",
-     "quelle": "The Guardian"
+     "titel": "Exclusiv - Das Star-Magazin",
+     "url": "https://www.heute.at/tv/s/GD5_U3Fs7qEBk3TuALu44OyP-A/exclusiv-das-star-magazin",
+     "quelle": "Heute"
     }
    ]
   },
   {
-   "begriff": "michael deplazes",
+   "begriff": "roland kaiser helene fischer show",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 14:40:00 -0800",
+   "seit": "Sun, 27 Dec 2026 00:40:00 -0800",
    "news": [
     {
-     "titel": "Geroldswil: Gemeindepräsident Michael Deplazes gestorben",
-     "url": "https://www.blick.ch/schweiz/zuerich/geroldswil-gemeindepraesident-michael-deplazes-gestorben/efpf3gz",
+     "titel": "Helene Fischer: Darum platzte das Duett mit Roland Kaiser",
+     "url": "https://www.bluewin.ch/de/musik/udo-juergens-erben-machen-helene-fischer-einen-strich-durch-die-rechnung-li.3729183",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "„Helene Fischer Show“: Udo Jürgens’ Kinder stoppten Duett von Helene Fischer und Roland Kaiser",
+     "url": "https://www.focus.de/kultur/stars/helene-fischer-show-udo-juergens-kinder-stoppten-duett-von-helene-fischer-und-roland-kaiser_7224baa2-7ce5-49cc-b97c-3eb5701737f3.html",
+     "quelle": "FOCUS online"
+    },
+    {
+     "titel": "Wirbel um \"Helene Fischer Show\": Erben von Udo Jürgens Erben protestieren",
+     "url": "https://www.t-online.de/unterhaltung/tv/id_101593188/wirbel-um-helene-fischer-show-die-udo-juergens-erben-protestieren.html",
+     "quelle": "T-Online"
+    }
+   ]
+  },
+  {
+   "begriff": "rieter",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 27 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "titel": "Rieter seeks long-term recovery with turnaround programme",
+     "url": "https://www.fibre2fashion.com/news/textile-news/rieter-seeks-long-term-recovery-with-turnaround-programme-316170-newsdetails.htm",
+     "quelle": "Fibre2Fashion"
+    },
+    {
+     "titel": "Spuhler Announces Closure of Rieter Plant in Germany",
+     "url": "https://www.bluewin.ch/en/news/spuhler-announces-closure-of-rieter-plant-in-germany-li.3729110",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Peter Spuhler kritisiert Bundesratswahl: Aeschi wäre besser gewesen als Chiesa",
+     "url": "https://www.nzz.ch/wirtschaft/stadler-patron-peter-spuhler-fordert-abwehrmassnahmen-es-ist-eine-sauerei-wie-chinesische-unternehmen-mit-subventionierten-preisen-in-europa-einbrechen-ld.10077296",
+     "quelle": "NZZ"
+    }
+   ]
+  },
+  {
+   "begriff": "verbot",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 27 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "titel": "Polizei und Extremismusforscher schlagen Alarm: Experten warnen vor Unruhen bei AfD-Verbot!",
+     "url": "https://www.bild.de/politik/polizei-und-extremismusforscher-schlagen-alarm-experten-warnen-vor-unruhen-bei-afd-verbot-6b2a438f66f4895ef19b86a2",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "„Die Katastrophensemantik zerdrückt die vernünftige Mitte“",
+     "url": "https://www.focus.de/politik/deutschland/die-katastrophensemantik-zerdrueckt-die-vernuenftige-mitte_bd78d112-2571-47f5-8182-f0ccb2b87e66.html",
+     "quelle": "FOCUS online"
+    },
+    {
+     "titel": "Ein offener Brief und amtliche Ratschläge",
+     "url": "https://nnz-online.de/news/news_lang.php?ArtNr=396581",
+     "quelle": "nnz-online"
+    }
+   ]
+  },
+  {
+   "begriff": "avalanche",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 26 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "titel": "Avalanche at Fedaia Pass: Two occupants free themselves from car",
+     "url": "https://italien.news/en/chronicle/fedaia-pass-avalanche-car-christmas/",
+     "quelle": "italien.news"
+    },
+    {
+     "titel": "Gardena and Sella Passes Closed in the Dolomites Dec. 25",
+     "url": "https://deeparrival.com/news/gardena-sella-passes-closed-dolomites-snow-december-25-2026/",
+     "quelle": "https://deeparrival.com/"
+    },
+    {
+     "titel": "Fedaia Pass Closed After Avalanche Buries Car on Dec. 25",
+     "url": "https://deeparrival.com/news/fedaia-pass-closed-avalanche-hits-car-december-25-2026/",
+     "quelle": "https://deeparrival.com/"
+    }
+   ]
+  },
+  {
+   "begriff": "crans-montana",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sat, 26 Dec 2026 23:40:00 -0800",
+   "news": [
+    {
+     "titel": "«C’était le chaos, comme à la guerre»",
+     "url": "https://www.20min.ch/fr/video/drame-de-crans-montana-c-etait-le-chaos-comme-a-la-guerre-103692115",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Crans-Montana ne met rien de côté pour les victimes, mais veut s'offrir un golf",
+     "url": "https://www.24heures.ch/crans-montana-zero-franc-provisionne-pour-les-victimes-894901192673",
+     "quelle": "24 Heures"
+    },
+    {
+     "titel": "A Crans-Montana, le mémorial de l'incendie du Constellation est achevé",
+     "url": "https://www.rts.ch/play/tv/19h30/video/a-crans-montana-le-memorial--de-lincendie-du-constellation-est-acheve?urn=urn:rts:video:809d9688-54d7-3411-b892-aa973e95d894",
+     "quelle": "rts.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "26 décembre",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sat, 26 Dec 2026 23:40:00 -0800",
+   "news": [
+    {
+     "titel": "Shopping du 26 décembre : les magasins attirent la foule",
+     "url": "https://www.rts.ch/info/societe/2026/article/shopping-du-26-decembre-les-magasins-attirent-la-foule-29459524.html",
+     "quelle": "rts.ch"
+    },
+    {
+     "titel": "Les bonnes affaires du grand déstockage de Noël",
+     "url": "https://www.programme-tv.net/programme/culture-infos/31906325-les-bonnes-affaires-du-grand-destockage-de-noel/",
+     "quelle": "Télé-Loisirs"
+    },
+    {
+     "titel": "Shopping post-Noël: la chasse aux bonnes affaires",
+     "url": "https://www.rts.ch/play/tv/19h30/video/shopping-post-nol-la-chasse-aux-bonnes-affaires?urn=urn:rts:video:38a4051f-303c-3bdd-9ce4-b361b5c08888",
+     "quelle": "rts.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "cyberangriff",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Sat, 26 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "titel": "Ticker zur Cybersicherheit: Kantone und Unternehmen sollen Online-Systeme über die Festtage abschalten",
+     "url": "https://www.tagesanzeiger.ch/hackerangriffe-treffen-zahlreiche-schweizer-unternehmen-974523856363",
+     "quelle": "Tages-Anzeiger"
+    },
+    {
+     "titel": "Behörden schalten ihre Webseiten über die Festtage ab",
+     "url": "https://www.blick.ch/politik/wegen-ki-agriffen-behoerden-schalten-ihre-webseiten-ab/28457cs",
      "quelle": "Blick"
     },
     {
-     "titel": "Gemeindepräsident von Geroldswil stirbt nach kurzer Krankheit",
-     "url": "https://www.swissinfo.ch/ger/gemeindepr%C3%A4sident-von-geroldswil-stirbt-nach-kurzer-krankheit/92600141",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "Michael Deplazes ist tot: Geroldswil verliert seinen Gemeindepräsidenten",
-     "url": "https://www.limmattalerzeitung.ch/limmattal/region-limmattal/geroldswiler-gemeindepraesident-michael-deplazes-ist-verstorben-ld.4290186",
-     "quelle": "Limmattaler Zeitung"
+     "titel": "10 vor 10 vom 23.12.2026",
+     "url": "https://www.srf.ch/play/tv/10-vor-10/video/10-vor-10-vom-23-12-2026?urn=urn:srf:video:305f5c39-632c-495e-9b43-3ff50b4a2c40",
+     "quelle": "SRF"
     }
    ]
   },
   {
-   "begriff": "dominik krause",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "Stadtgespräch mit Dominik Krause",
-     "url": "https://www.muenchen.tv/mediathek/video/stadtgespraech-mit-dominik-krause-6/",
-     "quelle": "münchen.tv"
-    },
-    {
-     "titel": "\"Das war der größte Moment des Jahres\": OB Dominik Krause erzählt, was ihn 2026 bewegt hat",
-     "url": "https://www.abendzeitung-muenchen.de/muenchen/das-war-der-groesste-moment-des-jahres-ob-dominik-krause-erzaehlt-was-ihn-2026-bewegt-hat-art-1181449",
-     "quelle": "Abendzeitung München"
-    },
-    {
-     "titel": "Küsse auf der Bühne und Machtwechsel im Rathaus: Wie Dominik Krause Münchner Oberbürgermeister wurde",
-     "url": "https://www.tz.de/muenchen/stadt/altstadt-lehel-ort43327/fc-bayern-affaere-kostet-reiter-das-amt-krause-wird-muenchner-ob-94652707.html",
-     "quelle": "TZ"
-    }
-   ]
-  },
-  {
-   "begriff": "us collegiate selects",
+   "begriff": "jean-luc reichmann",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 13:40:00 -0800",
+   "seit": "Sat, 26 Dec 2026 23:30:00 -0800",
    "news": [
     {
-     "titel": "Licensable picture: Frölunda HC v U.S. Collegiate Selects - Spengler Cup Davos",
-     "url": "https://www.reutersconnect.com/item/frolunda-hc-v-us-collegiate-selects-spengler-cup-davos/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDVjFUNVA",
-     "quelle": "Reuters Connect"
+     "titel": "Les 12 coups de midi : \"Ça me touche vraiment\", Sébastien offre un cadeau symbolique à Jean-Luc Reichmann",
+     "url": "https://www.diverto.tv/actualites/tele/les-12-coups-de-midi-ca-me-touche-vraiment-sebastien-offre-un-cadeau-symbolique-a-jean-luc-reichmann",
+     "quelle": "Diverto"
     },
     {
-     "titel": "Julian Schmutz did not finish this afternoon's game",
-     "url": "https://www.swisshockeynews.ch/en/shn/medical/julian-schmutz-did-not-finish-this-afternoons-game",
-     "quelle": "swisshockeynews.ch"
+     "titel": "Sébastien émeut Jean-Luc Reichmann avec un cadeau de Noël",
+     "url": "https://karlobag.eu/fr/divertissement/sebastien-offre-un-cadeau-de-noel-a-jean-luc-reichmann-dans-les-12-coups-de-midi-b5cjb/",
+     "quelle": "KarloBag.eu"
     },
     {
-     "titel": "SCL Tigers Win Spengler Cup Debut Against Mannheim",
-     "url": "https://www.bluewin.ch/en/sport/scl-tigers-win-spengler-cup-debut-against-mannheim-li.3728909",
-     "quelle": "blue News"
+     "titel": "\"Vous êtes un amour\" : le très beau geste de Jean-Luc Reichmann envers un candidat des 12 Coups de midi",
+     "url": "https://www.voici.fr/television/vous-etes-un-amour-le-tres-beau-geste-de-jean-luc-reichmann-pour-un-candidat-des-12-coups-de-midi-832870",
+     "quelle": "Voici"
     }
    ]
   },
   {
-   "begriff": "günther jauch",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sat, 26 Dec 2026 12:50:00 -0800",
-   "news": [
-    {
-     "titel": "Günther Jauch bei RTL-Frage ratlos: Hättest du die 125'000-Euro-Frage geknackt?",
-     "url": "https://www.watson.ch/quiz/tv/117981841-wer-wird-millionaer-haettest-du-die-125-000-euro-frage-geknackt",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "„Wer wird Millionär? Weihnachts-Special“ – hier gibt’s alle Originalfragen vom 25. Dezember 2026",
-     "url": "https://www.rtl.de/sendungen/wer-wird-millionaer/wer-wird-millionaer-weihnachts-special-hier-gibt-s-alle-originalfragen-vom-25-dezember-2026-id31676531.html",
-     "quelle": "RTL.de"
-    },
-    {
-     "titel": "«Wer wird Millionär?»-Weihnachtsspecial: 19-Jährige scheitert mit fünf ungenutzten Jokern",
-     "url": "https://www.bluewin.ch/de/people/kandidatin-stuerzt-auf-500-euro-dabei-haette-sie-noch-fuenf-joker-gehabt-li.3728626",
-     "quelle": "blue News"
-    }
-   ]
-  },
-  {
-   "begriff": "météo demain",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Sat, 26 Dec 2026 11:50:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "konklave",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "Drama zum Jahresanfang: Seniorenkino zeigt »Konklave«",
-     "url": "https://www.celle.de/Stadt/Drama-zum-Jahresanfang-Seniorenkino-zeigt-Konklave-.php?object=tx,3747.5.1&ModID=7&FID=3747.4923.1&NavID=3747.54",
-     "quelle": "Stadt Celle"
-    },
-    {
-     "titel": "Kirche im Clinch: \"Konklave\"",
-     "url": "https://www.tele.at/artikel/kirche-im-clinch-konklave",
-     "quelle": "tele.at"
-    },
-    {
-     "titel": "Konklave (Thriller): Sonntag, 27.12., 02:05, ORF eins",
-     "url": "https://www.tele.at/tv-programm/sendungen/189313/konklave",
-     "quelle": "tele.at"
-    }
-   ]
-  },
-  {
-   "begriff": "frölunda",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "Graeme Clarke lämnar Frölunda – klar för spel i Schweiz",
-     "url": "https://www.aftonbladet.se/sportbladet/hockey/a/oM6bP0/graeme-clarke-lamnar-frolunda-klar-for-spel-i-schweiz",
-     "quelle": "Aftonbladet"
-    },
-    {
-     "titel": "Ishockey: Ett inlägg i ”Senaste nytt från SHL”",
-     "url": "https://www.svt.se/sport/ishockey/shl-2025-2026?inlagg=6e043a000b775beb34664a4f9c064f4e",
-     "quelle": "SVT Nyheter"
-    },
-    {
-     "titel": "Här är Clarkes nya klubb",
-     "url": "https://rakapuckar.com/har-ar-clarkes-nya-klubb/",
-     "quelle": "rakapuckar.com"
-    }
-   ]
-  },
-  {
-   "begriff": "michael hage",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sat, 26 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "Five Favorites and the Defending Champion",
-     "url": "https://www.spenglercup.ch/en/news/five-favorites-and-defending-champion",
-     "quelle": "Spengler Cup Davos"
-    },
-    {
-     "titel": "Davos Under Pressure, the SCL Tigers Ahead of Their Debut",
-     "url": "https://www.bluewin.ch/en/sport/davos-under-pressure-the-scl-tigers-ahead-of-their-debut-li.3727958",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "Where to watch Michigan hockey stars at the 2026 Spengler Cup",
-     "url": "https://wolverineswire.usatoday.com/story/sports/college/wolverines/hockey/2026/12/26/watch-michigan-hockey-michael-hage-jayden-perron-2026-spengler-cup-time-streaming-options/93381078007/",
-     "quelle": "Wolverines Wire"
-    }
-   ]
-  },
-  {
-   "begriff": "tatort heute",
+   "begriff": "lauberhorn",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Sat, 26 Dec 2026 11:30:00 -0800",
+   "seit": "Sat, 26 Dec 2026 23:10:00 -0800",
    "news": [
     {
-     "titel": "Tatort - Die guten Leute (2026) - hier anschauen",
-     "url": "https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
-     "quelle": "ARD Mediathek"
+     "titel": "Lauberhorn-Boss nimmt Rennfahrer in die Pflicht (B+)",
+     "url": "https://www.blick.ch/sport/ski/lauberhorn-boss-nimmt-rennfahrer-in-die-pflicht/hn934p4",
+     "quelle": "Blick"
     },
     {
-     "titel": "Die guten Leute – mit Audiodeskription",
-     "url": "https://www.srf.ch/play/tv/tatort-mit-audiodeskription/video/die-guten-leute---mit-audiodeskription?urn=urn:srf:video:c14f17d2-66c1-4c58-a304-90406ff73abb",
-     "quelle": "SRF"
+     "titel": "Flugshow im Berner Oberland: Swiss und Patrouille Suisse trainieren im Flugsimulator fürs Lauberhorn",
+     "url": "https://www.tagesanzeiger.ch/patrouille-suisse-letzte-flugshow-am-lauberhorn-mit-swiss-784524709572",
+     "quelle": "Tages-Anzeiger"
     },
     {
-     "titel": "Kölner Weihnachts-«Tatort»: Drama in einer scheinbar makellosen Bäckerfamilie",
-     "url": "https://www.nzz.ch/feuilleton/fernsehen/tatort/der-weihnachts-tatort-aus-koeln-blickt-hinter-die-fassade-einer-vorbildlichen-familie-ld.10098565",
-     "quelle": "NZZ"
+     "titel": "Lauberhorn 2027: Der Countdown beginnt im Simulator – mit Video",
+     "url": "https://skynews.ch/startseiten-news/lauberhorn-2027-der-countdown-beginnt-im-simulator-mit-video/",
+     "quelle": "SkyNews.ch"
     }
    ]
   }
@@ -4251,6 +4267,116 @@
       "titel": "Tatort - Die guten Leute (2026) - hier anschauen",
       "url": "https://www.ardmediathek.de/video/tatort/die-guten-leute-2026/wdr/Y3JpZDovL3dkci5kZS9CZWl0cmFnLXNvcGhvcmEtNDlhMzE4MDItN2I0ZS00NDkxLTg4NzQtYmRkMTkwNmEyMjIy",
       "quelle": "ARD Mediathek"
+     }
+    ]
+   },
+   "rtl television": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "stern TV (Infomagazin): Mittwoch, 30.12., 22:35, RTL",
+      "url": "https://www.tele.at/tv-programm/sendungen/198527/stern-tv",
+      "quelle": "tele.at"
+     }
+    ]
+   },
+   "roland kaiser helene fischer show": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Helene Fischer: Darum platzte das Duett mit Roland Kaiser",
+      "url": "https://www.bluewin.ch/de/musik/udo-juergens-erben-machen-helene-fischer-einen-strich-durch-die-rechnung-li.3729183",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "rieter": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Rieter seeks long-term recovery with turnaround programme",
+      "url": "https://www.fibre2fashion.com/news/textile-news/rieter-seeks-long-term-recovery-with-turnaround-programme-316170-newsdetails.htm",
+      "quelle": "Fibre2Fashion"
+     }
+    ]
+   },
+   "verbot": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Polizei und Extremismusforscher schlagen Alarm: Experten warnen vor Unruhen bei AfD-Verbot!",
+      "url": "https://www.bild.de/politik/polizei-und-extremismusforscher-schlagen-alarm-experten-warnen-vor-unruhen-bei-afd-verbot-6b2a438f66f4895ef19b86a2",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "avalanche": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Avalanche at Fedaia Pass: Two occupants free themselves from car",
+      "url": "https://italien.news/en/chronicle/fedaia-pass-avalanche-car-christmas/",
+      "quelle": "italien.news"
+     }
+    ]
+   },
+   "crans-montana": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«C’était le chaos, comme à la guerre»",
+      "url": "https://www.20min.ch/fr/video/drame-de-crans-montana-c-etait-le-chaos-comme-a-la-guerre-103692115",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "26 décembre": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Shopping du 26 décembre : les magasins attirent la foule",
+      "url": "https://www.rts.ch/info/societe/2026/article/shopping-du-26-decembre-les-magasins-attirent-la-foule-29459524.html",
+      "quelle": "rts.ch"
+     }
+    ]
+   },
+   "cyberangriff": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ticker zur Cybersicherheit: Kantone und Unternehmen sollen Online-Systeme über die Festtage abschalten",
+      "url": "https://www.tagesanzeiger.ch/hackerangriffe-treffen-zahlreiche-schweizer-unternehmen-974523856363",
+      "quelle": "Tages-Anzeiger"
+     }
+    ]
+   },
+   "jean-luc reichmann": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Les 12 coups de midi : \"Ça me touche vraiment\", Sébastien offre un cadeau symbolique à Jean-Luc Reichmann",
+      "url": "https://www.diverto.tv/actualites/tele/les-12-coups-de-midi-ca-me-touche-vraiment-sebastien-offre-un-cadeau-symbolique-a-jean-luc-reichmann",
+      "quelle": "Diverto"
+     }
+    ]
+   },
+   "lauberhorn": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lauberhorn-Boss nimmt Rennfahrer in die Pflicht (B+)",
+      "url": "https://www.blick.ch/sport/ski/lauberhorn-boss-nimmt-rennfahrer-in-die-pflicht/hn934p4",
+      "quelle": "Blick"
      }
     ]
    }
