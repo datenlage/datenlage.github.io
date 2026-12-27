@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2012,
+ "naechstes_jahr": 2011,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -51,7 +51,11 @@
   "2013: Erste Recherche abgeschlossen – 18 vollendete Tötungen (10 Femizide, 8 mögliche; 21 getötete Frauen/Mädchen, da Daillon 3 und Grabs 2 Opfer) und 8 Versuche (6 Femizide, 2 mögliche) erfasst. BFS: 23 vollendete, 44 versuchte Tötungen im häuslichen Bereich (alle Geschlechter); PKS Schweiz 78 weibliche Opfer von (versuchten) Tötungsdelikten. Lücken laut kantonalen Statistiken: ZH (keine Statistik ausgewertet, nur Flurlingen/Dietlikon gefunden), BE (5 vollendete, 1 versuchte häusliche Tötung – nur Bern-Breitfeld gefunden), AG (10 vollendete Tötungsdelikte, nur Möhlin/Brugg zugeordnet), VD (3 vollendete häusliche – nur Gland gefunden, dazu Renens/Kind; ca. 7 häusliche Versuche fehlen), GE (ca. 4 weibliche Opfer, davon 2 häusliche Versuche, nicht identifiziert), NE (1 häuslicher Versuch, Frau), FR (2. vollendetes Tötungsdelikt unbekannt), SO (4 weibliche Opfer, 2 gefunden), LU (bis 2 Versuche an Frauen), BS (5 weibliche Opfer), TG/GR/ZG/SZ/SH/AR/AI/BL/UR/OW/NW/VS/JU ohne Statistikabgleich. Versuchte Femizide sicher lückenhaft. Archive von Tamedia, 20min, Le Temps, 24heures, Le Matin, Berner Zeitung waren nicht abrufbar",
   "2013: Hinweise ohne Quelle/Datum – 20min GE «La mère tuée par son mari avait déposé cinq plaintes» (Jahr?), Le Matin «Il voulait gazer sa compagne et lui avec!» (Ort/Jahr?); Bennwil BL 05.07.2013 (Mann bedrohte Ehefrau, erschoss sich – Tötungsversuch nicht belegt); Stäfa ZH ca. 2013 (Ehemann fuhr auf Frau zu, verurteilt nur wegen versuchter schwerer Körperverletzung)",
   "2013: Verfahrensstand prüfen – Flurlingen ZH, St. Margrethen SG (Urteil?), Möhlin AG, Bern-Breitfeld, Thunstetten BE, Genf Mai, Gland VD, Orbe VD, Trimbach SO, La Tour-de-Peilz VD (Versuch), Lugano TI (Versuch) – jeweils Rechtskraft; Bellinzona TI (Versuch, Urteil Juli 2014?), Prilly VD und Bad Ragaz/St. Gallen SG (Versuche, Urteil?); Daillon VS (Rechtskraft Massnahme)",
-  "2013: Grenzfälle Basel BS (12.12.2013), Wangen b. Olten SO (28.07.2013) und Renens VD (Geschlecht des getöteten Kindes) – siehe Issue #17"
+  "2013: Grenzfälle Basel BS (12.12.2013), Wangen b. Olten SO (28.07.2013) und Renens VD (Geschlecht des getöteten Kindes) – siehe Issue #17",
+  "2012: Erste Recherche abgeschlossen – 11 vollendete Tötungen (8 Femizide, 3 mögliche) und 4 Versuche (alle Femizide) erfasst. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. BFS: 22 vollendete, 46 versuchte Tötungen im häuslichen Bereich (alle Geschlechter). Lücken laut Statistiken: BE (3 vollendete häusliche Tötungen, keine identifiziert; 5 weibliche Geschädigte), ZH (kein einziger Fall gefunden, PKS nicht ausgewertet), AG (12 Tötungsdelikte, nur Wettingen zugeordnet), BS (2 vollendete, 5 versuchte häusliche – nur Dez.-Fall gefunden), SO (1 häuslicher Versuch, 2 weibliche Geschädigte), TI (PKS: 2 vollendete häusliche, 3 weibliche Opfer – nur Massagno gefunden), VD (4 häusliche Tötungen, Payerne/Assens zugeordnet), NE (1 häuslicher Versuch an Frau, nicht identifiziert), VS/JU/TG/ZG/SZ/SH/AR/AI/NW/LU ohne Fall bzw. Statistikabgleich. Versuchte Femizide sicher lückenhaft. Archive von Tamedia, 20min, CH Media, 24heures, Le Matin, Le Temps, Nouvelliste, 1815.ch waren nicht abrufbar",
+  "2012: Hinweise – vd.ch-Meldung «Agressions au couteau en ville de Morges» (Nr. 3076i, vermutlich 2012; Opfer/Kontext unbekannt); Frenkendorf BL: genaues Tatdatum (Leiche am 21.09.2012 gefunden, mind. 2 Wochen tot – eingetragen als ca. 07.09.)",
+  "2012: Verfahrensstand prüfen – Froideville VD (Berufung gegen 12 Jahre?), Villars-sur-Glâne FR und Goldach SG (Versuche, Urteil?), Chêne-Bougeries GE (Bundesgericht nach AARP/550/2015?), Langenthal BE (Rechtskraft OG 2016), Vallée de Joux VD, Payerne VD, Assens VD (Rechtskraft nach Berufung 2015), Genève Juli (Berufung?), Leukerbad VS (Bundesgericht nach KG 2017?), Schübelbach SZ (Rechtskraft Urteil Portugal), Frenkendorf BL (Urteil in Polen?), Basel Dez. (Rechtskraft nach Appellationsgericht 2016)",
+  "2012: Grenzfälle Basel Heuwaage (07.01.2012), Basel Schützenmattstrasse (09.01.2012), Mendrisio TI (17.10.2012) – siehe Issue #18"
  ],
  "erledigt": [
   2026,
@@ -67,6 +71,7 @@
   2016,
   2015,
   2014,
-  2013
+  2013,
+  2012
  ]
 }
