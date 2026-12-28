@@ -1,217 +1,233 @@
 {
- "aktualisiert": "2026-12-27T22:26:55+00:00",
+ "aktualisiert": "2026-12-28T06:55:04+00:00",
  "aktuell": [
   {
-   "begriff": "chiefs – 49ers",
+   "begriff": "rentner",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 27 Dec 2026 22:40:00 -0800",
+   "news": [
+    {
+     "titel": "3000 Euro Rente: Wie viele Rentner erhalten so viel Geld?",
+     "url": "https://www.mainpost.de/geld-leben/rente/rente-wie-viele-rentner-bekommen-mehr-als-3000-euro-58-114012314",
+     "quelle": "Main-Post"
+    },
+    {
+     "titel": "Themen des Jahres: Menschen erzählen, wie sie ihr Leben nach dem Renteneintritt umgekrempelt haben",
+     "url": "https://www.volksfreund.de/region/trier-trierer-land/region-trier-rentner-erzaehlen-was-nach-dem-renteneintritt-wirklich-kommt_aid-157869519",
+     "quelle": "Volksfreund"
+    },
+    {
+     "titel": "Zu wenig Rente bekommen? Wer jetzt noch Geld zurückfordern kann",
+     "url": "https://www.stern.de/wirtschaft/geld/rente-zu-niedrig--so-holen-sie-nachzahlungen-fuer-4-jahre-zurueck-38714676.html",
+     "quelle": "STERN.de"
+    }
+   ]
+  },
+  {
+   "begriff": "donald trump",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 13:50:00 -0800",
+   "seit": "Sun, 27 Dec 2026 22:30:00 -0800",
    "news": [
     {
-     "titel": "How to watch 49ers vs Chiefs for FREE: Live streams, TV channels and kick-off time for NFL 2026 week 16 game",
-     "url": "https://www.techradar.com/entertainment/sports/49ers-vs-chiefs-nfl-2026-week-16-free",
-     "quelle": "TechRadar"
+     "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+     "quelle": "BBC"
     },
     {
-     "titel": "Live 49ers updates: Super Bowl rematch with Chiefs in Kansas City",
-     "url": "https://www.mercurynews.com/2026/12/27/live-49ers-updates-super-bowl-rematch-with-chiefs-in-kansas-city/",
-     "quelle": "The Mercury News"
+     "titel": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
+     "quelle": "Reuters"
     },
     {
-     "titel": "Chiefs catch 3 big breaks in the AFC playoff race before facing the 49ers",
-     "url": "https://arrowheadaddict.com/chiefs-catch-3-big-breaks-in-afc-playoff-race-before-facing-49ers",
-     "quelle": "Arrowhead Addict"
+     "titel": "Donald Trump calls chip export restriction law \"extremely dangerous\"",
+     "url": "https://www.letemps.ch/en/cyber/artificial-intelligence/donald-trump-calls-chip-export-restriction-law-extremely-dangerous",
+     "quelle": "Le Temps"
     }
    ]
   },
   {
-   "begriff": "ard",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "Drei bekannte deutsche TV-Sender werden abgeschaltet",
-     "url": "https://www.blick.ch/ausland/ard-und-zdf-drei-tv-sender-fallen-weg-radio-betroffen/ghk4hy5",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "ARD stellt drei Fernsehsender ein – diese Änderungen kommen ab Januar 2027 auf Zuschauer zu",
-     "url": "https://www.welt.de/vermischtes/article6b315789986b620c933eb7b7/oeffentlich-rechtliches-tv-ard-stellt-drei-fernsehsender-ein-diese-aenderungen-kommen-ab-januar-2027-auf-zuschauer-zu.html",
-     "quelle": "WELT"
-    },
-    {
-     "titel": "Um Mitternacht wurde der Bildschirm schwarz: ARD stellt Sender nach 29 Jahren ein",
-     "url": "https://www.t-online.de/unterhaltung/tv/id_101591712/nach-fast-30-jahren-die-ard-stellt-den-nachrichtensender-tagesschau24-ein.html",
-     "quelle": "T-Online"
-    }
-   ]
-  },
-  {
-   "begriff": "hockey sur glace",
+   "begriff": "russische oligarchen",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 13:50:00 -0800",
+   "seit": "Sun, 27 Dec 2026 22:20:00 -0800",
    "news": [
     {
-     "titel": "Coupe Spengler : Ilves Tampere bat Adler Mannheim 4-1",
-     "url": "https://www.rts.ch/sport/hockey/2026/article/coupe-spengler-ilves-tampere-bat-adler-mannheim-4-1-29459858.html",
-     "quelle": "rts.ch"
+     "titel": "Bericht: Oligarchen beschweren sich bei Putin",
+     "url": "https://www.watson.ch/international/russland/549541274-russische-oligarchen-sollen-bei-putin-wirtschaftslage-kritisiert-haben",
+     "quelle": "Watson"
     },
     {
-     "titel": "COUPE SPENGLER – Ilves fait la différence en fin de rencontre",
-     "url": "https://planetehockey.com/coupe-spengler-ilves-tampere-vs-adler-mannheim-deja-tres-important-pour-la-suite/",
-     "quelle": "Planète Hockey"
+     "titel": "„Demütigend“: Russlands Elite wagt bei Putin-Treffen den Aufstand – Geheimtreffen offenbart Ukraine-Zeitplan",
+     "url": "https://www.merkur.de/wirtschaft/kreml-treffen-oligarchen-rechnen-mit-zwei-weiteren-kriegsjahren-zr-94654778.html",
+     "quelle": "Merkur.de"
     },
     {
-     "titel": "Coupe Spengler à Davos: les Finlandais s’imposent 4-1 face aux Allemands",
-     "url": "https://www.24heures.ch/coupe-spengler-ilves-tampere-bat-mannheim-696156468417",
-     "quelle": "24 Heures"
+     "titel": "Putin unter Druck: Oligarchen warnen vor zwei weiteren Kriegsjahren",
+     "url": "https://www.nau.ch/news/ausland/putin-unter-druck-oligarchen-warnen-vor-zwei-weiteren-kriegsjahren-67219554",
+     "quelle": "Nau.ch"
     }
    ]
   },
   {
-   "begriff": "classement crystal palace – arsenal",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 13:30:00 -0800",
+   "begriff": "eishockey",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Sun, 27 Dec 2026 21:50:00 -0800",
    "news": [
     {
-     "titel": "Suivez Crystal Palace - Arsenal EN DIRECT, Premier League, saison 2026/2027, 17e journée",
-     "url": "https://www.eurosport.fr/football/premier-league/2026-2027/crystal-palace-arsenal_mtc21882996/live-commentary.shtml",
-     "quelle": "Eurosport"
-    },
-    {
-     "titel": "Arsenal tenu en échec à Crystal Palace",
-     "url": "https://www.rfj.ch/rfj/Sport/Football/20261227-Arsenal-tenu-en-echec-a-Crystal-Palace.html",
-     "quelle": "RFJ"
-    },
-    {
-     "titel": "Le champion revient sur les lieux de son sacre",
-     "url": "https://fr.besoccer.com/info/le-champion-revient-sur-les-lieux-de-son-sacre-1449731",
-     "quelle": "BeSoccer Livescore"
-    }
-   ]
-  },
-  {
-   "begriff": "darts wm",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 13:30:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "russland ukraine krieg",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 13:10:00 -0800",
-   "news": [
-    {
-     "titel": "Krieg in der Ukraine - Eindringen von Kampfdrohnen: Moldau protestiert gegen Russland",
-     "url": "https://www.srf.ch/news/international/ukraine/krieg-in-der-ukraine-eindringen-von-kampfdrohnen-moldau-protestiert-gegen-russland",
+     "titel": "Seit 1984 ohne Unterbruch Gast - Darum fehlt das Team Canada dieses Jahr am Spengler Cup",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/seit-1984-ohne-unterbruch-gast-darum-fehlt-das-team-canada-dieses-jahr-am-spengler-cup",
      "quelle": "SRF"
     },
     {
-     "titel": "Moldau protestiert gegen das Eindringen russischer Drohnen",
-     "url": "https://www.swissinfo.ch/ger/moldau-protestiert-gegen-das-eindringen-russischer-drohnen/92602056",
-     "quelle": "SWI swissinfo.ch"
+     "titel": "Langnau, das perfekte Spengler Cup-Team – Teil II",
+     "url": "https://www.watson.ch/sport/eismeister-zaugg/865398964-spengler-cup-analyse-zum-sieg-der-scl-tigers-gegen-mannheim",
+     "quelle": "Watson"
     },
     {
-     "titel": "Ukraine-Krieg aktuell: Russische Drohne explodiert in europäischem Land – Fico bei Putin",
-     "url": "https://www.t-online.de/nachrichten/ukraine/id_101587250/ukraine-krieg-russland-drohne-explodiert-in-moldau-fico-in-moskau.html",
-     "quelle": "T-Online"
+     "titel": "SCL Tigers feiern Premierensieg im Auftaktspiel am Spengler Cup 2026",
+     "url": "https://www.scltigers.ch/scl-tigers-feiern-premierensieg-im-auftaktspiel-am-spengler-cup-2026/",
+     "quelle": "SCL Tigers"
     }
    ]
   },
   {
-   "begriff": "beau greaves",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 27 Dec 2026 13:00:00 -0800",
-   "news": [
-    {
-     "titel": "World Darts Championship 2027 LIVE: Luke Littler vs Scott Williams - scores & results",
-     "url": "https://www.bbc.com/sport/darts/live/cjlydn929627t",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Beau Greaves' sports star girlfriend, vile abuse and health problem that's getting worse",
-     "url": "https://www.mirror.co.uk/sport/other-sports/darts/beau-greaves-sports-star-girlfriend-38016676",
-     "quelle": "The Mirror"
-    },
-    {
-     "titel": "Beau Greaves' odds to win a PDC Premier Event in 2027",
-     "url": "https://news.bet365.com/en-gb/article/beau-greaves-odds-to-win-a-pdc-premier-event-in-2027/2026122712245441372",
-     "quelle": "news.bet365.com"
-    }
-   ]
-  },
-  {
-   "begriff": "martin schindler",
+   "begriff": "cash",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 13:00:00 -0800",
+   "seit": "Sun, 27 Dec 2026 21:50:00 -0800",
    "news": [
     {
-     "titel": "Schindler Targets World Darts Title With German Fans in London",
-     "url": "https://cwibc.co.id/en/schindler-world-darts-title-london",
-     "quelle": "cwibc.co.id"
+     "titel": "HOW MUCH WAS SPENT ON THE AI RACE IN 2026?",
+     "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/",
+     "quelle": "Al Jazeera"
     },
     {
-     "titel": "Martin Schindler hits nine-dart finish against Krzysztof Ratajski at Ally Pally",
-     "url": "https://www.theboltonnews.co.uk/sport/national/26849027.martin-schindler-hits-nine-dart-finish-krzysztof-ratajski-ally-pally/",
-     "quelle": "The Bolton News"
+     "titel": "Who will fill the $930 billion cash flow gap? JPMorgan issues a warning and points directly to the “key game-changer”: SpaceX!",
+     "url": "https://news.futunn.com/en/post/1008353110/who-will-fill-the-930-billion-cash-flow-gap-jpmorgan",
+     "quelle": "富途牛牛"
     },
     {
-     "titel": "World Darts Championship nine-darter club: Watch every player to have produced the 'perfect leg' at the Alexandra Palace",
-     "url": "https://www.thisisthecoast.co.uk/news/sport/world-darts-championship-nine-darter-club-watch-every-player-to-have-produced-the-perfect-leg-at-the-alexandra-palace/",
-     "quelle": "This is the Coast"
+     "titel": "AI reshapes America and the world",
+     "url": "https://www.newindiaabroad.com/hindi/technology/ai-reshapes-america-and-the-world",
+     "quelle": "New India Abroad"
     }
    ]
   },
   {
-   "begriff": "radomir saičić",
+   "begriff": "avion",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 12:50:00 -0800",
+   "seit": "Sun, 27 Dec 2026 21:40:00 -0800",
    "news": [
     {
-     "titel": "Student movement says Radomir Saicic has won Serbia’s presidential election in wake of deadly factory blasts",
-     "url": "https://www.cnn.com/2026/12/27/europe/serbia-presidential-election-munitions-factory-explosion-intl",
-     "quelle": "CNN"
+     "titel": "Peut-on vraiment recevoir sur la tête du caca tombé d'un avion?",
+     "url": "https://www.slate.fr/societe/lexplication/recevoir-caca-tomber-avion-tete-mecanique-toilettes-compagnies-aeriennes",
+     "quelle": "Slate.fr"
     },
     {
-     "titel": "Will Serbia’s New Government Take On Russia?",
-     "url": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-     "quelle": "The New York Times"
+     "titel": "À quelques minutes de l'atterrissage à Paris, les choses se compliquent pour un avion en provenance des États-Unis",
+     "url": "https://actu.fr/ile-de-france/tremblay-en-france_93073/a-quelques-minutes-de-l-atterrissage-a-paris-les-choses-se-compliquent-pour-un-avion-en-provenance-des-etats-unis_65224524.html",
+     "quelle": "Actu.fr"
     },
     {
-     "titel": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-     "url": "https://www.bbc.com/news/articles/cw2447qzr0vro",
-     "quelle": "BBC"
+     "titel": "Pilote malade: un avion de Swiss contraint d'atterrir en urgence",
+     "url": "https://www.lematin.ch/story/aeroport-de-zurich-pilote-malade-un-avion-de-swiss-contraint-d-atterrir-en-urgence-103691629",
+     "quelle": "Le Matin"
     }
    ]
   },
   {
-   "begriff": "million dollar baby",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 27 Dec 2026 12:00:00 -0800",
+   "begriff": "marco odermatt",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Sun, 27 Dec 2026 21:30:00 -0800",
    "news": [
     {
-     "titel": "Hilary Swank Has Given Birth to Her Third Child",
-     "url": "https://www.bluewin.ch/en/people/hilary-swank-has-given-birth-to-her-third-child-li.3728392",
-     "quelle": "blue News"
+     "titel": "Marco Odermatt über Franjo von Allmen: Rivalität und Kameradschaft im Ski-Team",
+     "url": "https://www.schweizheute.ch/sport/marco-odermatt-und-franjo-von-allmen-im-interview-ld.4290190",
+     "quelle": "Schweiz heute"
     },
     {
-     "titel": "'Home at last' Hilary Swank thrilled to bring baby home for Christmas",
-     "url": "https://evoke.ie/2026/12/26/entertainment/celebrity/hilary-swank-baby-born",
-     "quelle": "EVOKE"
+     "titel": "«Mini ist unterwegs» – Ski-Ass überrascht mit Baby-News",
+     "url": "https://www.blick.ch/sport/ski/filip-zubcic-wird-zum-ersten-mal-vater/4pzxbv9",
+     "quelle": "Blick"
     },
     {
-     "titel": "Hilary Swank Criticizes Double Standards on Older Motherhood",
-     "url": "https://www.chosun.com/english/kpop-culture-en/2026/12/26/FKMQ6YN3DBF3BP6AX3QRWGXEP4/",
-     "quelle": "조선일보"
+     "titel": "Ski Alpin: Der Kroate Filip Zubcic wird bald Vater",
+     "url": "https://sport.ch/skialpin/1686303/nach-einer-bisher-schwierigen-saison-kommt-das-groesste-geschenk",
+     "quelle": "sport.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "putin",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 27 Dec 2026 21:20:00 -0800",
+   "news": [
+    {
+     "titel": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+     "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+     "quelle": "The Kyiv Independent"
+    },
+    {
+     "titel": "Slovakia’s Fico travels to Moscow on unannounced trip amid reported Putin talks",
+     "url": "https://eualive.net/slovakias-fico-travels-to-moscow-on-unannounced-trip-amid-reported-putin-talks/",
+     "quelle": "EUalive"
+    },
+    {
+     "titel": "Slovak government jet lands in Moscow. Is Fico meeting Putin?",
+     "url": "https://www.ilpoliticoweb.it/en/fico-moscow-slovak-government-plane-putin/",
+     "quelle": "Il Politico Web"
+    }
+   ]
+  },
+  {
+   "begriff": "lawine",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Sun, 27 Dec 2026 21:20:00 -0800",
+   "news": [
+    {
+     "titel": "Schweiz: Skitourengeher stirbt bei Lawinenabgang in steilem Couloir",
+     "url": "https://www.alpin.de/home/news/64969/artikel_lawinenunglueck_im_wallis__33-jaehriger_skitourengeher_stirbt__18-jaehriger_ueberlebt.html",
+     "quelle": "Alpin"
+    },
+    {
+     "titel": "Unglück im Wallis: Lawine tötet Skitourengänger – sein Begleiter überlebt und holt Hilfe",
+     "url": "https://www.tagesanzeiger.ch/lawine-wallis-skitourengaenger-bei-salanfe-getoetet-668044108112",
+     "quelle": "Tages-Anzeiger"
+    },
+    {
+     "titel": "Lawine reisst Skitourengänger in Evionnaz VS mit – tot",
+     "url": "https://www.blick.ch/schweiz/westschweiz/wallis/lawine-reisst-skitourengaenger-in-evionnaz-vs-mit-tot/zb2rrjm",
+     "quelle": "Blick"
+    }
+   ]
+  },
+  {
+   "begriff": "cambriolage",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Sun, 27 Dec 2026 21:00:00 -0800",
+   "news": [
+    {
+     "titel": "Canton de Vaud: Trois communes secouées par des vols en série à Noël",
+     "url": "https://www.lematin.ch/story/canton-de-vaud-trois-communes-secouees-par-des-vols-en-serie-a-noel-103692018",
+     "quelle": "Le Matin"
+    },
+    {
+     "titel": "Une voiture-bélier fonce dans un commerce de Nyon et lance une nuit de course-poursuite",
+     "url": "https://www.24heures.ch/nyon-une-voiture-belier-enfonce-un-commerce-la-nuit-de-noel-979403834040",
+     "quelle": "24 Heures"
+    },
+    {
+     "titel": "Vaud : plusieurs cambriolages à Noël, un suspect interpellé",
+     "url": "https://www.rts.ch/info/regions/vaud/2026/article/vaud-plusieurs-cambriolages-a-noel-un-suspect-interpelle-29459848.html",
+     "quelle": "rts.ch"
     }
    ]
   }
@@ -4575,6 +4591,118 @@
       "titel": "Hilary Swank Has Given Birth to Her Third Child",
       "url": "https://www.bluewin.ch/en/people/hilary-swank-has-given-birth-to-her-third-child-li.3728392",
       "quelle": "blue News"
+     }
+    ]
+   }
+  },
+  "2026-12-28": {
+   "rentner": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "3000 Euro Rente: Wie viele Rentner erhalten so viel Geld?",
+      "url": "https://www.mainpost.de/geld-leben/rente/rente-wie-viele-rentner-bekommen-mehr-als-3000-euro-58-114012314",
+      "quelle": "Main-Post"
+     }
+    ]
+   },
+   "donald trump": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "russische oligarchen": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bericht: Oligarchen beschweren sich bei Putin",
+      "url": "https://www.watson.ch/international/russland/549541274-russische-oligarchen-sollen-bei-putin-wirtschaftslage-kritisiert-haben",
+      "quelle": "Watson"
+     }
+    ]
+   },
+   "eishockey": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Seit 1984 ohne Unterbruch Gast - Darum fehlt das Team Canada dieses Jahr am Spengler Cup",
+      "url": "https://www.srf.ch/sport/eishockey/spengler-cup/seit-1984-ohne-unterbruch-gast-darum-fehlt-das-team-canada-dieses-jahr-am-spengler-cup",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "cash": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "HOW MUCH WAS SPENT ON THE AI RACE IN 2026?",
+      "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/",
+      "quelle": "Al Jazeera"
+     }
+    ]
+   },
+   "avion": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Peut-on vraiment recevoir sur la tête du caca tombé d'un avion?",
+      "url": "https://www.slate.fr/societe/lexplication/recevoir-caca-tomber-avion-tete-mecanique-toilettes-compagnies-aeriennes",
+      "quelle": "Slate.fr"
+     }
+    ]
+   },
+   "marco odermatt": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Marco Odermatt über Franjo von Allmen: Rivalität und Kameradschaft im Ski-Team",
+      "url": "https://www.schweizheute.ch/sport/marco-odermatt-und-franjo-von-allmen-im-interview-ld.4290190",
+      "quelle": "Schweiz heute"
+     }
+    ]
+   },
+   "putin": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
+      "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
+      "quelle": "The Kyiv Independent"
+     }
+    ]
+   },
+   "lawine": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Schweiz: Skitourengeher stirbt bei Lawinenabgang in steilem Couloir",
+      "url": "https://www.alpin.de/home/news/64969/artikel_lawinenunglueck_im_wallis__33-jaehriger_skitourengeher_stirbt__18-jaehriger_ueberlebt.html",
+      "quelle": "Alpin"
+     }
+    ]
+   },
+   "cambriolage": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Canton de Vaud: Trois communes secouées par des vols en série à Noël",
+      "url": "https://www.lematin.ch/story/canton-de-vaud-trois-communes-secouees-par-des-vols-en-serie-a-noel-103692018",
+      "quelle": "Le Matin"
      }
     ]
    }
