@@ -1,233 +1,233 @@
 {
- "aktualisiert": "2026-12-28T06:55:04+00:00",
+ "aktualisiert": "2026-12-28T19:12:58+00:00",
  "aktuell": [
   {
-   "begriff": "rentner",
+   "begriff": "skifahren",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 28 Dec 2026 10:10:00 -0800",
+   "news": [
+    {
+     "titel": "30 Minuten warten für drei Minuten Skifahren",
+     "url": "https://www.nau.ch/news/schweiz/30-minuten-warten-fur-drei-minuten-skifahren-67219801",
+     "quelle": "Nau.ch"
+    },
+    {
+     "titel": "Ersatz für Copper Mountain - Bereits am Donnerstag: Zusätzlicher Super-G am Lauberhorn",
+     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/ersatz-fuer-copper-mountain-bereits-am-donnerstag-zusaetzlicher-super-g-am-lauberhorn",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Entscheidung um zusätzliches Lauberhorn-Rennen gefallen",
+     "url": "https://www.blick.ch/sport/ski/zusaetzlicher-super-g-bei-lauberhornrennen-in-wengen/qyte7tm",
+     "quelle": "Blick"
+    }
+   ]
+  },
+  {
+   "begriff": "jessica schwarz",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 28 Dec 2026 10:10:00 -0800",
+   "news": [
+    {
+     "titel": "Vorschau: Wer weiß denn sowas? • Gäste: Frederick Lau und Jessica Schwarz",
+     "url": "https://www.ardmediathek.de/tv-programm/6afc1ffd5d7272b65f149dbd",
+     "quelle": "ARD Mediathek"
+    },
+    {
+     "titel": "Heute zeigt die ARD \"Wer weiß denn sowas?\" gleich zweimal! Das müsst ihr zur Ausstrahlung wissen",
+     "url": "https://www.filmstarts.de/tvstarts/nachrichten/1000238378.html",
+     "quelle": "Filmstarts"
+    },
+    {
+     "titel": "Wer weiß denn sowas XXL: Alles Wichtige zur Special-Ausgabe",
+     "url": "https://www.swp.de/unterhaltung/tv/wer-weiss-denn-sowas-xxl-alles-wichtige-zur-special-ausgabe-79815749.html",
+     "quelle": "swp.de"
+    }
+   ]
+  },
+  {
+   "begriff": "goldpreis",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 22:40:00 -0800",
+   "seit": "Mon, 28 Dec 2026 10:00:00 -0800",
    "news": [
     {
-     "titel": "3000 Euro Rente: Wie viele Rentner erhalten so viel Geld?",
-     "url": "https://www.mainpost.de/geld-leben/rente/rente-wie-viele-rentner-bekommen-mehr-als-3000-euro-58-114012314",
-     "quelle": "Main-Post"
+     "titel": "Goldpreis sinkt: Angriff auf Kuba sorgt kaum für Reaktion an den Märkten",
+     "url": "https://www.finanzen.net/nachricht/rohstoffe/edelmetallmarkt-goldpreis-faellt-trotz-us-angriff-auf-kuba-00-16134966",
+     "quelle": "Finanzen.net"
     },
     {
-     "titel": "Themen des Jahres: Menschen erzählen, wie sie ihr Leben nach dem Renteneintritt umgekrempelt haben",
-     "url": "https://www.volksfreund.de/region/trier-trierer-land/region-trier-rentner-erzaehlen-was-nach-dem-renteneintritt-wirklich-kommt_aid-157869519",
-     "quelle": "Volksfreund"
+     "titel": "Gold und Bitcoin fallen: Das steckt hinter dem Ausverkauf zum Jahreswechsel",
+     "url": "https://www.cash.ch/top-news/kryptowahrungen/ausverkauf-vor-jahreswechsel-handelskonflikte-und-geopolitik-drucken-gold-und-bitcoin-995085",
+     "quelle": "Cash"
     },
     {
-     "titel": "Zu wenig Rente bekommen? Wer jetzt noch Geld zurückfordern kann",
-     "url": "https://www.stern.de/wirtschaft/geld/rente-zu-niedrig--so-holen-sie-nachzahlungen-fuer-4-jahre-zurueck-38714676.html",
-     "quelle": "STERN.de"
+     "titel": "Gold vor dem Comeback? Warum ein Experte trotz steigender US-Zinsen 2027 auf höhere Preise setzt",
+     "url": "https://www.finanzen.ch/nachrichten/rohstoffe/gold-vor-dem-comeback-warum-ein-experte-trotz-steigender-us-zinsen-2027-auf-hoehere-preise-setzt-1036851085",
+     "quelle": "finanzen.ch"
     }
    ]
   },
   {
-   "begriff": "donald trump",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 22:30:00 -0800",
+   "begriff": "pickleball",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 09:40:00 -0800",
    "news": [
     {
-     "titel": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-     "url": "https://www.bbc.com/news/articles/cr4ggw79p2qvo",
-     "quelle": "BBC"
+     "titel": "Do We Really Need All Those Pickleball Courts?",
+     "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+     "quelle": "The New York Times"
     },
     {
-     "titel": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-     "url": "https://www.reuters.com/world/china/china-weighs-broader-rare-earth-export-curbs-showdown-over-us-chip-bill-sources-2026-12-23/",
-     "quelle": "Reuters"
+     "titel": "Is Pickleball Growth Over? The NYT Story in Context",
+     "url": "https://www.thedinkpickleball.com/new-york-times-pickleball-growth/",
+     "quelle": "The Dink Pickleball"
     },
     {
-     "titel": "Donald Trump calls chip export restriction law \"extremely dangerous\"",
-     "url": "https://www.letemps.ch/en/cyber/artificial-intelligence/donald-trump-calls-chip-export-restriction-law-extremely-dangerous",
-     "quelle": "Le Temps"
+     "titel": "Pickleball boom cools as clubs close amid market correction",
+     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/28/pickleball-boom-cools-as-clubs-close-amid-market-correction/",
+     "quelle": "Sports Business Journal"
     }
    ]
   },
   {
-   "begriff": "russische oligarchen",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 22:20:00 -0800",
+   "begriff": "bauer sucht frau (rtl)",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 28 Dec 2026 09:00:00 -0800",
    "news": [
     {
-     "titel": "Bericht: Oligarchen beschweren sich bei Putin",
-     "url": "https://www.watson.ch/international/russland/549541274-russische-oligarchen-sollen-bei-putin-wirtschaftslage-kritisiert-haben",
-     "quelle": "Watson"
+     "titel": "Bauer sucht Frau: Inka Bause: „Ich brauche keinen Mann",
+     "url": "https://www.saarbruecker-zeitung.de/nachrichten/panorama/bauer-sucht-frau-moderatorin-inka-bause-brauche-keinen-mann_aid-158408119",
+     "quelle": "Saarbrücker Zeitung"
     },
     {
-     "titel": "„Demütigend“: Russlands Elite wagt bei Putin-Treffen den Aufstand – Geheimtreffen offenbart Ukraine-Zeitplan",
-     "url": "https://www.merkur.de/wirtschaft/kreml-treffen-oligarchen-rechnen-mit-zwei-weiteren-kriegsjahren-zr-94654778.html",
-     "quelle": "Merkur.de"
+     "titel": "Kurz nach dem \"Bauer sucht Frau\"-Wiedersehen teilt Hannah traurige Neuigkeiten",
+     "url": "https://www.prisma.de/news/tv/Kurz-nach-dem-Bauer-sucht-Frau-Wiedersehen-teilt-Hannah-traurige-Neuigkeiten,58695139",
+     "quelle": "Prisma"
     },
     {
-     "titel": "Putin unter Druck: Oligarchen warnen vor zwei weiteren Kriegsjahren",
-     "url": "https://www.nau.ch/news/ausland/putin-unter-druck-oligarchen-warnen-vor-zwei-weiteren-kriegsjahren-67219554",
+     "titel": "\"Wer wird Millionär?\": WWM-Gewinn finanziert das \"Bauer sucht Frau\"-Liebesglück",
+     "url": "https://www.n-tv.de/leute/tv/WWM-Gewinn-finanziert-das-Bauer-sucht-Frau-Liebesglueck-id31675629.html",
+     "quelle": "n-tv.de"
+    }
+   ]
+  },
+  {
+   "begriff": "ator",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 09:00:00 -0800",
+   "news": [
+    {
+     "titel": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
+     "quelle": "Folha de S.Paulo"
+    },
+    {
+     "titel": "Ator de 'Yellowstone' e 'Onde os Fracos Não Têm Vez' morre aos 80 anos",
+     "url": "https://revistamonet.globo.com/noticias/noticia/2026/12/ator-de-yellowstone-e-onde-os-fracos-nao-tem-vez-morre-aos-80-anos.ghtml",
+     "quelle": "Globo"
+    },
+    {
+     "titel": "Ator de Yellowstone Boots Southerland morre aos 80 anos",
+     "url": "https://criticalhits.com.br/cinema-e-tv/ator-de-yellowstone-boots-southerland-morre-aos-80-anos/",
+     "quelle": "Critical Hits"
+    }
+   ]
+  },
+  {
+   "begriff": "christina hänni tochter",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Mon, 28 Dec 2026 08:50:00 -0800",
+   "news": [
+    {
+     "titel": "„Angeschlossen voller Schläuche“ – Christina Hänni spricht über die Angst um ihr Baby",
+     "url": "https://www.rtl.de/unterhaltung/stars/let-s-dance-star-christina-haenni-ihre-tochter-musste-nach-der-geburt-auf-die-intensivstation-id31681336.html",
+     "quelle": "RTL.de"
+    },
+    {
+     "titel": "Christina Hänni: Tochter musste nach Geburt auf Intensivstation",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/christina-haenni-tochter-musste-nach-geburt-auf-intensivstation-6b3139bfa11b8fcd3184aca0",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Christina Hänni hatte grosse Angst um ihr Baby",
+     "url": "https://www.nau.ch/people/aus-der-schweiz/christina-hanni-hatte-grosse-angst-um-ihr-baby-67219654",
      "quelle": "Nau.ch"
     }
    ]
   },
   {
-   "begriff": "eishockey",
+   "begriff": "philippe clement",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 21:50:00 -0800",
+   "seit": "Mon, 28 Dec 2026 08:40:00 -0800",
    "news": [
     {
-     "titel": "Seit 1984 ohne Unterbruch Gast - Darum fehlt das Team Canada dieses Jahr am Spengler Cup",
-     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/seit-1984-ohne-unterbruch-gast-darum-fehlt-das-team-canada-dieses-jahr-am-spengler-cup",
+     "titel": "Fan groups criticise removal of Belgian flags for Philippe Clement at West Ham",
+     "url": "https://www.nytimes.com/athletic/7891496/2026/12/27/west-ham-norwich-belgian-flags-philippe-clement/",
+     "quelle": "The New York Times"
+    },
+    {
+     "titel": "West Ham stewards confiscate flags supporting cancer-stricken Norwich manager",
+     "url": "https://www.telegraph.co.uk/football/2026/12/27/west-ham-stewards-remove-flags-cancer-stricken-clement/",
+     "quelle": "The Telegraph"
+    },
+    {
+     "titel": "Norwich City fans 'dismayed' as flags in support of Philippe Clement taken",
+     "url": "https://www.bbc.com/news/articles/ck9qqj0gg4g4o",
+     "quelle": "BBC"
+    }
+   ]
+  },
+  {
+   "begriff": "jackpot",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 28 Dec 2026 08:20:00 -0800",
+   "news": [
+    {
+     "titel": "Sebastian County LOTTO player wins $3.384 million jackpot",
+     "url": "https://www.thv11.com/article/news/local/sebastian-county-lotto-player-wins-3384-million-jackpot/527-01457cb5-d8e3-49ba-a9e3-d3edbdfc9902",
+     "quelle": "THV11"
+    },
+    {
+     "titel": "Sebastian County resident claims second largest LOTTO jackpot since game’s launch in 2022 just in time for Christmas",
+     "url": "https://www.newsbreak.com/news/5094002358955-sebastian-county-resident-claims-second-largest-lotto-jackpot-since-game-s-launch-in-2022-just-in-time-for-christmas",
+     "quelle": "NewsBreak: Local News & Alerts"
+    },
+    {
+     "titel": "Sebastian County, Arkansas Player Spent $2 on a LOTTO Ticket Through the Jackpocket App, Then Thought the $3.384 Million Jackpot Win Could Be a Scam or Hoax",
+     "url": "https://www.fodmapeveryday.com/sebastian-county-arkansas-player-spent-2-on-a-lotto-ticket-through-the-jackpocket-app-then-thought-the-3-384-million-jackpot-win-could-be-a-scam-or-hoax/",
+     "quelle": "FODMAP Everyday"
+    }
+   ]
+  },
+  {
+   "begriff": "wasserrohrbruch",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 08:20:00 -0800",
+   "news": [
+    {
+     "titel": "Vollsperrung der Sulzbacher Straße wegen Wasserrohrbruch",
+     "url": "https://amberg24.de/vollsperrung-der-sulzbacher-strasse-wegen-wasserrohrbruch/cnt-id-ps-e0c094a2-3b25-4b75-a4e0-e78b8060a3fe",
+     "quelle": "Amberg24"
+    },
+    {
+     "titel": "Wasserrohrbrüche setzen Stadt Zug unter Wasser",
+     "url": "https://www.srf.ch/news/schweiz/stadt-zug-unter-wasser-zwei-wasserrohrbrueche-ueberschwemmen-strassen-in-zug",
      "quelle": "SRF"
     },
     {
-     "titel": "Langnau, das perfekte Spengler Cup-Team – Teil II",
-     "url": "https://www.watson.ch/sport/eismeister-zaugg/865398964-spengler-cup-analyse-zum-sieg-der-scl-tigers-gegen-mannheim",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "SCL Tigers feiern Premierensieg im Auftaktspiel am Spengler Cup 2026",
-     "url": "https://www.scltigers.ch/scl-tigers-feiern-premierensieg-im-auftaktspiel-am-spengler-cup-2026/",
-     "quelle": "SCL Tigers"
-    }
-   ]
-  },
-  {
-   "begriff": "cash",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Sun, 27 Dec 2026 21:50:00 -0800",
-   "news": [
-    {
-     "titel": "HOW MUCH WAS SPENT ON THE AI RACE IN 2026?",
-     "url": "https://interactive.aljazeera.com/aje/2026/ai-spend-2026/",
-     "quelle": "Al Jazeera"
-    },
-    {
-     "titel": "Who will fill the $930 billion cash flow gap? JPMorgan issues a warning and points directly to the “key game-changer”: SpaceX!",
-     "url": "https://news.futunn.com/en/post/1008353110/who-will-fill-the-930-billion-cash-flow-gap-jpmorgan",
-     "quelle": "富途牛牛"
-    },
-    {
-     "titel": "AI reshapes America and the world",
-     "url": "https://www.newindiaabroad.com/hindi/technology/ai-reshapes-america-and-the-world",
-     "quelle": "New India Abroad"
-    }
-   ]
-  },
-  {
-   "begriff": "avion",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 21:40:00 -0800",
-   "news": [
-    {
-     "titel": "Peut-on vraiment recevoir sur la tête du caca tombé d'un avion?",
-     "url": "https://www.slate.fr/societe/lexplication/recevoir-caca-tomber-avion-tete-mecanique-toilettes-compagnies-aeriennes",
-     "quelle": "Slate.fr"
-    },
-    {
-     "titel": "À quelques minutes de l'atterrissage à Paris, les choses se compliquent pour un avion en provenance des États-Unis",
-     "url": "https://actu.fr/ile-de-france/tremblay-en-france_93073/a-quelques-minutes-de-l-atterrissage-a-paris-les-choses-se-compliquent-pour-un-avion-en-provenance-des-etats-unis_65224524.html",
-     "quelle": "Actu.fr"
-    },
-    {
-     "titel": "Pilote malade: un avion de Swiss contraint d'atterrir en urgence",
-     "url": "https://www.lematin.ch/story/aeroport-de-zurich-pilote-malade-un-avion-de-swiss-contraint-d-atterrir-en-urgence-103691629",
-     "quelle": "Le Matin"
-    }
-   ]
-  },
-  {
-   "begriff": "marco odermatt",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Sun, 27 Dec 2026 21:30:00 -0800",
-   "news": [
-    {
-     "titel": "Marco Odermatt über Franjo von Allmen: Rivalität und Kameradschaft im Ski-Team",
-     "url": "https://www.schweizheute.ch/sport/marco-odermatt-und-franjo-von-allmen-im-interview-ld.4290190",
-     "quelle": "Schweiz heute"
-    },
-    {
-     "titel": "«Mini ist unterwegs» – Ski-Ass überrascht mit Baby-News",
-     "url": "https://www.blick.ch/sport/ski/filip-zubcic-wird-zum-ersten-mal-vater/4pzxbv9",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Ski Alpin: Der Kroate Filip Zubcic wird bald Vater",
-     "url": "https://sport.ch/skialpin/1686303/nach-einer-bisher-schwierigen-saison-kommt-das-groesste-geschenk",
-     "quelle": "sport.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "putin",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 21:20:00 -0800",
-   "news": [
-    {
-     "titel": "Slovak government plane lands in Moscow amid reports of unannounced Fico-Putin meeting",
-     "url": "https://kyivindependent.com/slovak-government-plane-lands-in-moscow-amid-reports-that-pm-fico-planning-another-putin-visit/",
-     "quelle": "The Kyiv Independent"
-    },
-    {
-     "titel": "Slovakia’s Fico travels to Moscow on unannounced trip amid reported Putin talks",
-     "url": "https://eualive.net/slovakias-fico-travels-to-moscow-on-unannounced-trip-amid-reported-putin-talks/",
-     "quelle": "EUalive"
-    },
-    {
-     "titel": "Slovak government jet lands in Moscow. Is Fico meeting Putin?",
-     "url": "https://www.ilpoliticoweb.it/en/fico-moscow-slovak-government-plane-putin/",
-     "quelle": "Il Politico Web"
-    }
-   ]
-  },
-  {
-   "begriff": "lawine",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Sun, 27 Dec 2026 21:20:00 -0800",
-   "news": [
-    {
-     "titel": "Schweiz: Skitourengeher stirbt bei Lawinenabgang in steilem Couloir",
-     "url": "https://www.alpin.de/home/news/64969/artikel_lawinenunglueck_im_wallis__33-jaehriger_skitourengeher_stirbt__18-jaehriger_ueberlebt.html",
-     "quelle": "Alpin"
-    },
-    {
-     "titel": "Unglück im Wallis: Lawine tötet Skitourengänger – sein Begleiter überlebt und holt Hilfe",
-     "url": "https://www.tagesanzeiger.ch/lawine-wallis-skitourengaenger-bei-salanfe-getoetet-668044108112",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Lawine reisst Skitourengänger in Evionnaz VS mit – tot",
-     "url": "https://www.blick.ch/schweiz/westschweiz/wallis/lawine-reisst-skitourengaenger-in-evionnaz-vs-mit-tot/zb2rrjm",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "cambriolage",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Sun, 27 Dec 2026 21:00:00 -0800",
-   "news": [
-    {
-     "titel": "Canton de Vaud: Trois communes secouées par des vols en série à Noël",
-     "url": "https://www.lematin.ch/story/canton-de-vaud-trois-communes-secouees-par-des-vols-en-serie-a-noel-103692018",
-     "quelle": "Le Matin"
-    },
-    {
-     "titel": "Une voiture-bélier fonce dans un commerce de Nyon et lance une nuit de course-poursuite",
-     "url": "https://www.24heures.ch/nyon-une-voiture-belier-enfonce-un-commerce-la-nuit-de-noel-979403834040",
-     "quelle": "24 Heures"
-    },
-    {
-     "titel": "Vaud : plusieurs cambriolages à Noël, un suspect interpellé",
-     "url": "https://www.rts.ch/info/regions/vaud/2026/article/vaud-plusieurs-cambriolages-a-noel-un-suspect-interpelle-29459848.html",
-     "quelle": "rts.ch"
+     "titel": "Zuger Strassen wegen Wasserleitungsbrüchen überschwemmt",
+     "url": "https://www.swissinfo.ch/ger/zuger-strassen-wegen-wasserleitungsbr%C3%BCchen-%C3%BCberschwemmt/92600988",
+     "quelle": "SWI swissinfo.ch"
     }
    ]
   }
@@ -4703,6 +4703,116 @@
       "titel": "Canton de Vaud: Trois communes secouées par des vols en série à Noël",
       "url": "https://www.lematin.ch/story/canton-de-vaud-trois-communes-secouees-par-des-vols-en-serie-a-noel-103692018",
       "quelle": "Le Matin"
+     }
+    ]
+   },
+   "skifahren": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "30 Minuten warten für drei Minuten Skifahren",
+      "url": "https://www.nau.ch/news/schweiz/30-minuten-warten-fur-drei-minuten-skifahren-67219801",
+      "quelle": "Nau.ch"
+     }
+    ]
+   },
+   "jessica schwarz": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Vorschau: Wer weiß denn sowas? • Gäste: Frederick Lau und Jessica Schwarz",
+      "url": "https://www.ardmediathek.de/tv-programm/6afc1ffd5d7272b65f149dbd",
+      "quelle": "ARD Mediathek"
+     }
+    ]
+   },
+   "goldpreis": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Goldpreis sinkt: Angriff auf Kuba sorgt kaum für Reaktion an den Märkten",
+      "url": "https://www.finanzen.net/nachricht/rohstoffe/edelmetallmarkt-goldpreis-faellt-trotz-us-angriff-auf-kuba-00-16134966",
+      "quelle": "Finanzen.net"
+     }
+    ]
+   },
+   "pickleball": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Do We Really Need All Those Pickleball Courts?",
+      "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "bauer sucht frau (rtl)": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Bauer sucht Frau: Inka Bause: „Ich brauche keinen Mann",
+      "url": "https://www.saarbruecker-zeitung.de/nachrichten/panorama/bauer-sucht-frau-moderatorin-inka-bause-brauche-keinen-mann_aid-158408119",
+      "quelle": "Saarbrücker Zeitung"
+     }
+    ]
+   },
+   "ator": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
+      "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
+      "quelle": "Folha de S.Paulo"
+     }
+    ]
+   },
+   "christina hänni tochter": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "„Angeschlossen voller Schläuche“ – Christina Hänni spricht über die Angst um ihr Baby",
+      "url": "https://www.rtl.de/unterhaltung/stars/let-s-dance-star-christina-haenni-ihre-tochter-musste-nach-der-geburt-auf-die-intensivstation-id31681336.html",
+      "quelle": "RTL.de"
+     }
+    ]
+   },
+   "philippe clement": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Fan groups criticise removal of Belgian flags for Philippe Clement at West Ham",
+      "url": "https://www.nytimes.com/athletic/7891496/2026/12/27/west-ham-norwich-belgian-flags-philippe-clement/",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "jackpot": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Sebastian County LOTTO player wins $3.384 million jackpot",
+      "url": "https://www.thv11.com/article/news/local/sebastian-county-lotto-player-wins-3384-million-jackpot/527-01457cb5-d8e3-49ba-a9e3-d3edbdfc9902",
+      "quelle": "THV11"
+     }
+    ]
+   },
+   "wasserrohrbruch": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Vollsperrung der Sulzbacher Straße wegen Wasserrohrbruch",
+      "url": "https://amberg24.de/vollsperrung-der-sulzbacher-strasse-wegen-wasserrohrbruch/cnt-id-ps-e0c094a2-3b25-4b75-a4e0-e78b8060a3fe",
+      "quelle": "Amberg24"
      }
     ]
    }
