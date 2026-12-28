@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2010,
+ "naechstes_jahr": 2009,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -60,7 +60,11 @@
   "2011: Chénens FR – genaues Tatdatum unbekannt (Trennung Feb. 2011, Tat 2011; eingetragen als 01.07.2011 ungefähr) – RTS-Artikel 3598398 bzw. BGer 6B_1197/2015 (01.07.2016) prüfen",
   "2011: Hinweise ohne Datum/Zuordnung – Tagblatt «Zuerst die Frau erstochen» (Frauenfeld-Münchwilen) und «39jährige Frau tot in Wohnung aufgefunden» (ld.371934); Thuner Tagblatt «Mehr Polizeistreifen nach Tötungsdelikt» (Emmental); Zürich «41-jährige Frau aus Bangladesch in ihrer Wohnung ermordet» (Limmattaler Zeitung); Basel «Frau öffentlich hingerichtet: Türke will sich an nichts erinnern» (20min) – jeweils Jahr prüfen",
   "2011: Verfahrensstand prüfen – Pfäffikon ZH (BGer-Rückweisung? «erhält wiederum lebenslänglich», Limmattaler Zeitung), Aarau AG (Obergericht), Biel BE (Rechtskraft 10 Jahre), Einsiedeln SZ (Rechtskraft), St. Gallen Nov. (Bundesgericht nach KG 2014?), Untereggen SG (Rechtskraft KG Rorschach 2015), Yverdon VD (Berufung?)",
-  "2011: Grenzfall Saint-Sulpice VD (verschwundene Zwillingsmädchen, Jan. 2011) – siehe Issue #20"
+  "2011: Grenzfall Saint-Sulpice VD (verschwundene Zwillingsmädchen, Jan. 2011) – siehe Issue #20",
+  "2010: Erste Recherche abgeschlossen – 8 vollendete Tötungen (7 Femizide, 1 möglicher) und 5 Versuche (alle Femizide) erfasst. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Laut Bericht des Kantons Waadt (Bilan 10 ans violence domestique) starben 2010 in der Schweiz 19 Frauen und 7 Männer durch häusliche Tötungsdelikte – über die Hälfte der getöteten Frauen ist also nicht identifiziert. Lücken laut Statistiken: BE (Kapo-Statistik 2010: 2 vollendete, 4 versuchte häusliche Tötungsdelikte, 4 weibliche Opfer von Tötungsdelikten – kein Fall gefunden), VD (2 vollendete, 4 versuchte häusliche Tötungen – nur Lausanne 02.07. gefunden), GR (1 weibliches Opfer eines nicht aufgeklärten Tötungsdelikts mit Schusswaffe, nicht häuslich), SO (keine weiblichen Opfer), LU (laut zentralplus kein Frauenmord 2010), ZH/AG/SG/TG/BS/BL/GE/VS/NE/JU/Zentralschweiz ohne Statistikabgleich. Versuchte Femizide sicher lückenhaft. Archive von Tamedia, 20min, CH Media, Le Temps, 24heures, Le Matin, Blick, Stadtpolizei Zürich (Medienmitteilungsarchiv 2010, u. a. «Frau in Wohnung tot aufgefunden» März 2010, «Verstorbene Frau aufgefunden – Zeugenaufruf» Juni 2010) und so.ch waren nicht abrufbar",
+  "2010: Unklare Hinweise – Riehen BS, 22.09.2010 (Ehepaar und 13-jährige Tochter tot, Staatsanwaltschaft ging von erweitertem Suizid aus; Täter/Täterin unklar); Lausanne, ca. Feb. 2010 (versuchter Mord an einer Frau, Freiheitsberaubung, 12 Jahre, Tribunal criminel Lausanne 26.03.2012, PE10.004195 – Beziehung/Ort unbekannt); Tagblatt-Titel «Mann schneidet Ehefrau Pulsadern auf» (ld.366901) und «Ehefrau mit Hammer getötet» (ld.373810), Jahr unklar",
+  "2010: Genaue Tatdaten fehlen – Fribourg/Schönberg (April 2010), Zürich/Katzensee (Leiche am 01.05.2010 gefunden, Frau rund einen Monat zuvor vermisst gemeldet), Genève/Sécheron (Versuch, ca. Mitte/Ende April), Tessiner Versuche Bellinzona (Feb.), Sigirino/Monteceneri (Juni), Viganello/Lugano (Nov.) – Quelle nur Tätigkeitsbericht 2010 der Kantonspolizei TI",
+  "2010: Verfahrensstand prüfen – Castel San Pietro TI (Rechtskraft lebenslänglich, Assise Nov. 2010), Fribourg (Rechtskraft nach Neubeurteilung 2017), Lausanne Juli (Bundesgericht nach Cour d'appel 22.05.2012?), Rupperswil AG (Berufung?), Peseux NE (Berufung?), Zürich Dez. (Bundesgericht nach Obergericht, 20 Jahre?), Zürich-Seefeld (Berufung gegen BG Zürich 09.12.2025), Tessiner und Genfer Versuche (Urteile?)"
  ],
  "erledigt": [
   2026,
@@ -78,6 +82,7 @@
   2014,
   2013,
   2012,
-  2011
+  2011,
+  2010
  ]
 }
