@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2011,
+ "naechstes_jahr": 2010,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -55,7 +55,12 @@
   "2012: Erste Recherche abgeschlossen – 11 vollendete Tötungen (8 Femizide, 3 mögliche) und 4 Versuche (alle Femizide) erfasst. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. BFS: 22 vollendete, 46 versuchte Tötungen im häuslichen Bereich (alle Geschlechter). Lücken laut Statistiken: BE (3 vollendete häusliche Tötungen, keine identifiziert; 5 weibliche Geschädigte), ZH (kein einziger Fall gefunden, PKS nicht ausgewertet), AG (12 Tötungsdelikte, nur Wettingen zugeordnet), BS (2 vollendete, 5 versuchte häusliche – nur Dez.-Fall gefunden), SO (1 häuslicher Versuch, 2 weibliche Geschädigte), TI (PKS: 2 vollendete häusliche, 3 weibliche Opfer – nur Massagno gefunden), VD (4 häusliche Tötungen, Payerne/Assens zugeordnet), NE (1 häuslicher Versuch an Frau, nicht identifiziert), VS/JU/TG/ZG/SZ/SH/AR/AI/NW/LU ohne Fall bzw. Statistikabgleich. Versuchte Femizide sicher lückenhaft. Archive von Tamedia, 20min, CH Media, 24heures, Le Matin, Le Temps, Nouvelliste, 1815.ch waren nicht abrufbar",
   "2012: Hinweise – vd.ch-Meldung «Agressions au couteau en ville de Morges» (Nr. 3076i, vermutlich 2012; Opfer/Kontext unbekannt); Frenkendorf BL: genaues Tatdatum (Leiche am 21.09.2012 gefunden, mind. 2 Wochen tot – eingetragen als ca. 07.09.)",
   "2012: Verfahrensstand prüfen – Froideville VD (Berufung gegen 12 Jahre?), Villars-sur-Glâne FR und Goldach SG (Versuche, Urteil?), Chêne-Bougeries GE (Bundesgericht nach AARP/550/2015?), Langenthal BE (Rechtskraft OG 2016), Vallée de Joux VD, Payerne VD, Assens VD (Rechtskraft nach Berufung 2015), Genève Juli (Berufung?), Leukerbad VS (Bundesgericht nach KG 2017?), Schübelbach SZ (Rechtskraft Urteil Portugal), Frenkendorf BL (Urteil in Polen?), Basel Dez. (Rechtskraft nach Appellationsgericht 2016)",
-  "2012: Grenzfälle Basel Heuwaage (07.01.2012), Basel Schützenmattstrasse (09.01.2012), Mendrisio TI (17.10.2012) – siehe Issue #18"
+  "2012: Grenzfälle Basel Heuwaage (07.01.2012), Basel Schützenmattstrasse (09.01.2012), Mendrisio TI (17.10.2012) – siehe Issue #18",
+  "2011: Erste Recherche abgeschlossen – 12 vollendete Tötungen (11 Femizide, 1 möglicher; 14 getötete Frauen, da Einsiedeln und Pfäffikon je 2 Opfer) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Keine Statistik (BFS/PKS 2011) abgeglichen. Sicher lückenhaft: Versuche (alle Kantone), ZH (ausser Pfäffikon), BE (ausser Biel), VD/GE, TI, GR, LU, BS/BL, NE, VS-Oberwallis. Archive von Tamedia, 20min, CH Media, Le Matin, Le Temps, Nouvelliste, arcinfo, RTS und entscheidsuche/bger.ch waren nicht abrufbar",
+  "2011: Chénens FR – genaues Tatdatum unbekannt (Trennung Feb. 2011, Tat 2011; eingetragen als 01.07.2011 ungefähr) – RTS-Artikel 3598398 bzw. BGer 6B_1197/2015 (01.07.2016) prüfen",
+  "2011: Hinweise ohne Datum/Zuordnung – Tagblatt «Zuerst die Frau erstochen» (Frauenfeld-Münchwilen) und «39jährige Frau tot in Wohnung aufgefunden» (ld.371934); Thuner Tagblatt «Mehr Polizeistreifen nach Tötungsdelikt» (Emmental); Zürich «41-jährige Frau aus Bangladesch in ihrer Wohnung ermordet» (Limmattaler Zeitung); Basel «Frau öffentlich hingerichtet: Türke will sich an nichts erinnern» (20min) – jeweils Jahr prüfen",
+  "2011: Verfahrensstand prüfen – Pfäffikon ZH (BGer-Rückweisung? «erhält wiederum lebenslänglich», Limmattaler Zeitung), Aarau AG (Obergericht), Biel BE (Rechtskraft 10 Jahre), Einsiedeln SZ (Rechtskraft), St. Gallen Nov. (Bundesgericht nach KG 2014?), Untereggen SG (Rechtskraft KG Rorschach 2015), Yverdon VD (Berufung?)",
+  "2011: Grenzfall Saint-Sulpice VD (verschwundene Zwillingsmädchen, Jan. 2011) – siehe Issue #20"
  ],
  "erledigt": [
   2026,
@@ -72,6 +77,7 @@
   2015,
   2014,
   2013,
-  2012
+  2012,
+  2011
  ]
 }
