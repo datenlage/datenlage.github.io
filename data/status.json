@@ -6,51 +6,51 @@
   "quelle": "Google Trends (trends.google.com)"
  },
  "co2": {
-  "letzter_versuch": "2026-12-27T12:03:33+00:00",
+  "letzter_versuch": "2026-12-28T14:49:20+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:33+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:20+00:00",
   "quelle": "NOAA Mauna Loa"
  },
  "temperatur_global": {
-  "letzter_versuch": "2026-12-27T12:03:34+00:00",
+  "letzter_versuch": "2026-12-28T14:49:21+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:34+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:21+00:00",
   "quelle": "NASA GISTEMP"
  },
  "temperatur_schweiz": {
-  "letzter_versuch": "2026-12-27T12:03:35+00:00",
+  "letzter_versuch": "2026-12-28T14:49:22+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:35+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:22+00:00",
   "quelle": "Open-Meteo"
  },
  "strompreise": {
-  "letzter_versuch": "2026-12-27T12:03:36+00:00",
+  "letzter_versuch": "2026-12-28T14:49:40+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:36+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:40+00:00",
   "quelle": "Energy-Charts / Fraunhofer ISE"
  },
  "gletscher": {
-  "letzter_versuch": "2026-12-27T12:03:38+00:00",
+  "letzter_versuch": "2026-12-28T14:49:42+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:38+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:42+00:00",
   "quelle": "GLAMOS"
  },
  "welt_femizide": {
-  "letzter_versuch": "2026-12-27T12:03:56+00:00",
+  "letzter_versuch": "2026-12-28T14:49:59+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:56+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:59+00:00",
   "quelle": "UNODC / Weltbank"
  },
  "femizid_kandidaten": {
-  "letzter_versuch": "2026-12-27T12:03:59+00:00",
+  "letzter_versuch": "2026-12-28T14:50:02+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:59+00:00",
+  "letzter_erfolg": "2026-12-28T14:50:02+00:00",
   "quelle": "Google News (Schweizer Medien)"
  },
  "bfs_haeuslich": {
-  "letzter_versuch": "2026-12-27T12:03:54+00:00",
+  "letzter_versuch": "2026-12-28T14:49:58+00:00",
   "ok": true,
-  "letzter_erfolg": "2026-12-27T12:03:54+00:00",
+  "letzter_erfolg": "2026-12-28T14:49:58+00:00",
   "quelle": "BFS, Polizeiliche Kriminalstatistik"
  }
 }
