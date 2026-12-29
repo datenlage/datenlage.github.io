@@ -1,34 +1,34 @@
 {
- "aktualisiert": "2026-12-28T19:12:58+00:00",
+ "aktualisiert": "2026-12-29T03:02:50+00:00",
  "aktuell": [
   {
-   "begriff": "skifahren",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 28 Dec 2026 10:10:00 -0800",
+   "begriff": "ukraine",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 14:20:00 -0800",
    "news": [
     {
-     "titel": "30 Minuten warten für drei Minuten Skifahren",
-     "url": "https://www.nau.ch/news/schweiz/30-minuten-warten-fur-drei-minuten-skifahren-67219801",
-     "quelle": "Nau.ch"
+     "titel": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
+     "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+     "quelle": "Reuters"
     },
     {
-     "titel": "Ersatz für Copper Mountain - Bereits am Donnerstag: Zusätzlicher Super-G am Lauberhorn",
-     "url": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/ersatz-fuer-copper-mountain-bereits-am-donnerstag-zusaetzlicher-super-g-am-lauberhorn",
-     "quelle": "SRF"
+     "titel": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+     "quelle": "France 24"
     },
     {
-     "titel": "Entscheidung um zusätzliches Lauberhorn-Rennen gefallen",
-     "url": "https://www.blick.ch/sport/ski/zusaetzlicher-super-g-bei-lauberhornrennen-in-wengen/qyte7tm",
-     "quelle": "Blick"
+     "titel": "Drone attack damages buildings in Kyiv’s Dnipro district",
+     "url": "https://www.ukrinform.net/rubric-ato/4199446-drone-attack-damages-buildings-in-kyivs-dnipro-district.html",
+     "quelle": "Ukrinform"
     }
    ]
   },
   {
-   "begriff": "jessica schwarz",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Mon, 28 Dec 2026 10:10:00 -0800",
+   "begriff": "per mertesacker",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 14:00:00 -0800",
    "news": [
     {
      "titel": "Vorschau: Wer weiß denn sowas? • Gäste: Frederick Lau und Jessica Schwarz",
@@ -36,198 +36,182 @@
      "quelle": "ARD Mediathek"
     },
     {
-     "titel": "Heute zeigt die ARD \"Wer weiß denn sowas?\" gleich zweimal! Das müsst ihr zur Ausstrahlung wissen",
-     "url": "https://www.filmstarts.de/tvstarts/nachrichten/1000238378.html",
-     "quelle": "Filmstarts"
-    },
-    {
      "titel": "Wer weiß denn sowas XXL: Alles Wichtige zur Special-Ausgabe",
      "url": "https://www.swp.de/unterhaltung/tv/wer-weiss-denn-sowas-xxl-alles-wichtige-zur-special-ausgabe-79815749.html",
      "quelle": "swp.de"
+    },
+    {
+     "titel": "Heute zeigt die ARD \"Wer weiß denn sowas?\" gleich zweimal! Das müsst ihr zur Ausstrahlung wissen",
+     "url": "https://www.filmstarts.de/tvstarts/nachrichten/1000238378.html",
+     "quelle": "Filmstarts"
     }
    ]
   },
   {
-   "begriff": "goldpreis",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 28 Dec 2026 10:00:00 -0800",
-   "news": [
-    {
-     "titel": "Goldpreis sinkt: Angriff auf Kuba sorgt kaum für Reaktion an den Märkten",
-     "url": "https://www.finanzen.net/nachricht/rohstoffe/edelmetallmarkt-goldpreis-faellt-trotz-us-angriff-auf-kuba-00-16134966",
-     "quelle": "Finanzen.net"
-    },
-    {
-     "titel": "Gold und Bitcoin fallen: Das steckt hinter dem Ausverkauf zum Jahreswechsel",
-     "url": "https://www.cash.ch/top-news/kryptowahrungen/ausverkauf-vor-jahreswechsel-handelskonflikte-und-geopolitik-drucken-gold-und-bitcoin-995085",
-     "quelle": "Cash"
-    },
-    {
-     "titel": "Gold vor dem Comeback? Warum ein Experte trotz steigender US-Zinsen 2027 auf höhere Preise setzt",
-     "url": "https://www.finanzen.ch/nachrichten/rohstoffe/gold-vor-dem-comeback-warum-ein-experte-trotz-steigender-us-zinsen-2027-auf-hoehere-preise-setzt-1036851085",
-     "quelle": "finanzen.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "pickleball",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 28 Dec 2026 09:40:00 -0800",
-   "news": [
-    {
-     "titel": "Do We Really Need All Those Pickleball Courts?",
-     "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
-     "quelle": "The New York Times"
-    },
-    {
-     "titel": "Is Pickleball Growth Over? The NYT Story in Context",
-     "url": "https://www.thedinkpickleball.com/new-york-times-pickleball-growth/",
-     "quelle": "The Dink Pickleball"
-    },
-    {
-     "titel": "Pickleball boom cools as clubs close amid market correction",
-     "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/28/pickleball-boom-cools-as-clubs-close-amid-market-correction/",
-     "quelle": "Sports Business Journal"
-    }
-   ]
-  },
-  {
-   "begriff": "bauer sucht frau (rtl)",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Mon, 28 Dec 2026 09:00:00 -0800",
-   "news": [
-    {
-     "titel": "Bauer sucht Frau: Inka Bause: „Ich brauche keinen Mann",
-     "url": "https://www.saarbruecker-zeitung.de/nachrichten/panorama/bauer-sucht-frau-moderatorin-inka-bause-brauche-keinen-mann_aid-158408119",
-     "quelle": "Saarbrücker Zeitung"
-    },
-    {
-     "titel": "Kurz nach dem \"Bauer sucht Frau\"-Wiedersehen teilt Hannah traurige Neuigkeiten",
-     "url": "https://www.prisma.de/news/tv/Kurz-nach-dem-Bauer-sucht-Frau-Wiedersehen-teilt-Hannah-traurige-Neuigkeiten,58695139",
-     "quelle": "Prisma"
-    },
-    {
-     "titel": "\"Wer wird Millionär?\": WWM-Gewinn finanziert das \"Bauer sucht Frau\"-Liebesglück",
-     "url": "https://www.n-tv.de/leute/tv/WWM-Gewinn-finanziert-das-Bauer-sucht-Frau-Liebesglueck-id31675629.html",
-     "quelle": "n-tv.de"
-    }
-   ]
-  },
-  {
-   "begriff": "ator",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 28 Dec 2026 09:00:00 -0800",
-   "news": [
-    {
-     "titel": "Morre Marlin 'Boots' Southerland, que viveu vilão em 'Yellowstone', aos 80",
-     "url": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marlin-boots-southerland-que-viveu-vilao-em-yellowstone-aos-80.shtml",
-     "quelle": "Folha de S.Paulo"
-    },
-    {
-     "titel": "Ator de 'Yellowstone' e 'Onde os Fracos Não Têm Vez' morre aos 80 anos",
-     "url": "https://revistamonet.globo.com/noticias/noticia/2026/12/ator-de-yellowstone-e-onde-os-fracos-nao-tem-vez-morre-aos-80-anos.ghtml",
-     "quelle": "Globo"
-    },
-    {
-     "titel": "Ator de Yellowstone Boots Southerland morre aos 80 anos",
-     "url": "https://criticalhits.com.br/cinema-e-tv/ator-de-yellowstone-boots-southerland-morre-aos-80-anos/",
-     "quelle": "Critical Hits"
-    }
-   ]
-  },
-  {
-   "begriff": "christina hänni tochter",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Mon, 28 Dec 2026 08:50:00 -0800",
-   "news": [
-    {
-     "titel": "„Angeschlossen voller Schläuche“ – Christina Hänni spricht über die Angst um ihr Baby",
-     "url": "https://www.rtl.de/unterhaltung/stars/let-s-dance-star-christina-haenni-ihre-tochter-musste-nach-der-geburt-auf-die-intensivstation-id31681336.html",
-     "quelle": "RTL.de"
-    },
-    {
-     "titel": "Christina Hänni: Tochter musste nach Geburt auf Intensivstation",
-     "url": "https://www.bild.de/unterhaltung/stars-und-leute/christina-haenni-tochter-musste-nach-geburt-auf-intensivstation-6b3139bfa11b8fcd3184aca0",
-     "quelle": "BILD"
-    },
-    {
-     "titel": "Christina Hänni hatte grosse Angst um ihr Baby",
-     "url": "https://www.nau.ch/people/aus-der-schweiz/christina-hanni-hatte-grosse-angst-um-ihr-baby-67219654",
-     "quelle": "Nau.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "philippe clement",
+   "begriff": "meryl streep",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Mon, 28 Dec 2026 08:40:00 -0800",
+   "seit": "Mon, 28 Dec 2026 13:20:00 -0800",
    "news": [
     {
-     "titel": "Fan groups criticise removal of Belgian flags for Philippe Clement at West Ham",
-     "url": "https://www.nytimes.com/athletic/7891496/2026/12/27/west-ham-norwich-belgian-flags-philippe-clement/",
-     "quelle": "The New York Times"
+     "titel": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+     "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
+     "quelle": "People.com"
     },
     {
-     "titel": "West Ham stewards confiscate flags supporting cancer-stricken Norwich manager",
-     "url": "https://www.telegraph.co.uk/football/2026/12/27/west-ham-stewards-remove-flags-cancer-stricken-clement/",
-     "quelle": "The Telegraph"
+     "titel": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+     "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+     "quelle": "CNBC"
     },
     {
-     "titel": "Norwich City fans 'dismayed' as flags in support of Philippe Clement taken",
-     "url": "https://www.bbc.com/news/articles/ck9qqj0gg4g4o",
-     "quelle": "BBC"
+     "titel": "Alabama actor remembers Clint Eastwood",
+     "url": "https://whnt.com/news/alabama-news/alabama-actor-remembers-clint-eastwood/",
+     "quelle": "WHNT.com"
     }
    ]
   },
   {
-   "begriff": "jackpot",
+   "begriff": "six kings slam 2026",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Mon, 28 Dec 2026 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "Djokovic beats Zverev – Alcaraz loses to Musetti",
+     "url": "https://www.bluewin.ch/en/sport/djokovic-beats-zverev-alcaraz-loses-to-musetti-li.3733135",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Six Kings Slam 2026 Quarterfinals Scores, Bracket, Results, Highlights, Semis Schedule",
+     "url": "https://bleacherreport.com/articles/25549568-six-kings-slam-2026-quarterfinals-scores-bracket-results-highlights-semis-schedule",
+     "quelle": "Bleacher Report"
+    },
+    {
+     "titel": "Six Kings Slam opens in Riyadh as tennis stars set sights on title",
+     "url": "https://www.arabnews.com/tennis/six-kings-slam-opens-in-riyadh-as-tennis-stars-set-sights-on-title-3017922",
+     "quelle": "Arab News"
+    }
+   ]
+  },
+  {
+   "begriff": "vaud",
    "traffic": 1000,
    "traffic_text": "1000+",
-   "seit": "Mon, 28 Dec 2026 08:20:00 -0800",
+   "seit": "Mon, 28 Dec 2026 12:20:00 -0800",
    "news": [
     {
-     "titel": "Sebastian County LOTTO player wins $3.384 million jackpot",
-     "url": "https://www.thv11.com/article/news/local/sebastian-county-lotto-player-wins-3384-million-jackpot/527-01457cb5-d8e3-49ba-a9e3-d3edbdfc9902",
-     "quelle": "THV11"
+     "titel": "À Lausanne, sept familles convoquées par la police juste avant Noël pour apprendre leur renvoi",
+     "url": "https://www.24heures.ch/vaud-sept-familles-convoquees-avant-noel-pour-leur-renvoi-740518652435",
+     "quelle": "24 Heures"
     },
     {
-     "titel": "Sebastian County resident claims second largest LOTTO jackpot since game’s launch in 2022 just in time for Christmas",
-     "url": "https://www.newsbreak.com/news/5094002358955-sebastian-county-resident-claims-second-largest-lotto-jackpot-since-game-s-launch-in-2022-just-in-time-for-christmas",
-     "quelle": "NewsBreak: Local News & Alerts"
+     "titel": "Asile: le canton accusé d’intimidation",
+     "url": "https://lecourrier.ch/2026/12/24/asile-le-canton-accuse-dintimidation/",
+     "quelle": "Le Courrier"
     },
     {
-     "titel": "Sebastian County, Arkansas Player Spent $2 on a LOTTO Ticket Through the Jackpocket App, Then Thought the $3.384 Million Jackpot Win Could Be a Scam or Hoax",
-     "url": "https://www.fodmapeveryday.com/sebastian-county-arkansas-player-spent-2-on-a-lotto-ticket-through-the-jackpocket-app-then-thought-the-3-384-million-jackpot-win-could-be-a-scam-or-hoax/",
-     "quelle": "FODMAP Everyday"
+     "titel": "La plaque «VD 7» orne un traîneau de Noël après vente record",
+     "url": "https://www.lematin.ch/story/vaud-payee-un-demi-million-la-plaque-vd-7-orne-un-traineau-de-noel-103692311",
+     "quelle": "Le Matin"
     }
    ]
   },
   {
-   "begriff": "wasserrohrbruch",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Mon, 28 Dec 2026 08:20:00 -0800",
+   "begriff": "die falsche tochter zdf",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 28 Dec 2026 12:20:00 -0800",
    "news": [
     {
-     "titel": "Vollsperrung der Sulzbacher Straße wegen Wasserrohrbruch",
-     "url": "https://amberg24.de/vollsperrung-der-sulzbacher-strasse-wegen-wasserrohrbruch/cnt-id-ps-e0c094a2-3b25-4b75-a4e0-e78b8060a3fe",
-     "quelle": "Amberg24"
+     "titel": "Juli Zeh über ZDF-Serie „Die falsche Tochter“ – und soziale Ungerechtigkeit im Reitsport",
+     "url": "https://www.maz-online.de/kultur/regional/juli-zeh-ueber-zdf-serie-die-falsche-tochter-und-soziale-ungerechtigkeit-im-reitsport-ORQ7IFRLDFAGHNVOOZCIG5MXR4.html",
+     "quelle": "Märkische Allgemeine Zeitung"
     },
     {
-     "titel": "Wasserrohrbrüche setzen Stadt Zug unter Wasser",
-     "url": "https://www.srf.ch/news/schweiz/stadt-zug-unter-wasser-zwei-wasserrohrbrueche-ueberschwemmen-strassen-in-zug",
-     "quelle": "SRF"
+     "titel": "Juli Zehs ZDF-Serie \"Die falsche Tochter\": hölzernes Moral-TV",
+     "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/juli-zehs-zdf-serie-die-falsche-tochter-hoelzernes-moral-tv-accg-201807341.html",
+     "quelle": "FAZ"
     },
     {
-     "titel": "Zuger Strassen wegen Wasserleitungsbrüchen überschwemmt",
-     "url": "https://www.swissinfo.ch/ger/zuger-strassen-wegen-wasserleitungsbr%C3%BCchen-%C3%BCberschwemmt/92600988",
-     "quelle": "SWI swissinfo.ch"
+     "titel": "Neue Dramaserie von Juli Zeh feiert heute Free-TV-Premiere ohne Werbepausen",
+     "url": "https://www.serienjunkies.de/news/serien/neue-dramaserie-von-juli-zeh-feiert-heute-free-tv-premiere-ohne-werbepausen-94649043.html",
+     "quelle": "Serienjunkies.de"
+    }
+   ]
+  },
+  {
+   "begriff": "porto - nacional",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Mon, 28 Dec 2026 12:10:00 -0800",
+   "news": [
+    {
+     "titel": "FC Porto-Nacional: dragão quer fechar o ano a sorrir em casa",
+     "url": "https://www.abola.pt/futebol/jogo/fc-porto-nacional-11216387/liveblog",
+     "quelle": "A Bola"
+    },
+    {
+     "titel": "João Henriques: «Nós cometemos erros, obviamente o João Pinheiro também os pode cometer»",
+     "url": "https://sapo.pt/artigo/joao-henriques-nos-cometemos-erros-obviamente-o-joao-pinheiro-tambem-os-pode-cometer-6b32f9598a37cc8e2599e541",
+     "quelle": "SAPO Mag"
+    },
+    {
+     "titel": "\"Recorde de vitórias? Diz muito sobre o que os jogadores têm feito\"",
+     "url": "https://cnnportugal.iol.pt/videos/recorde-de-vitorias-diz-muito-sobre-o-que-os-jogadores-tem-feito/6b32f3e00cf2c0fc744bb4d7",
+     "quelle": "CNN Portugal"
+    }
+   ]
+  },
+  {
+   "begriff": "wolf könizbergwald",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 28 Dec 2026 11:40:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "frölunda",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Mon, 28 Dec 2026 11:30:00 -0800",
+   "news": [
+    {
+     "titel": "Ilves–SCL Tigers i Spengler Cup 2026 – tid och tv",
+     "url": "https://hurbra.se/ilves-scl-tigers-spengler-cup-2026/",
+     "quelle": "HurBra.se"
+    },
+    {
+     "titel": "Frölunda vinner gruppen – går direkt till semifinal",
+     "url": "https://hockeysverige.se/spengler-cup/samuel-fagemo-hjalte-frolunda-direkt-till-semifinal-i-spengler-cup-aXN818c63JiA/",
+     "quelle": "Hockeysverige"
+    },
+    {
+     "titel": "Frölunda HC - HC Davos på Sportbladet Plus ikväll 20:15",
+     "url": "https://www.tv.nu/s/s_4795168_20261228",
+     "quelle": "TV.nu"
+    }
+   ]
+  },
+  {
+   "begriff": "fidel castro",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Mon, 28 Dec 2026 10:30:00 -0800",
+   "news": [
+    {
+     "titel": "How Jimmy Carter and Fidel Castro met across decades of tension",
+     "url": "https://www.wrdw.com/2026/12/28/how-jimmy-carter-fidel-castro-met-across-decades-tension/",
+     "quelle": "WRDW"
+    },
+    {
+     "titel": "Strained history of U.S.-Cuba relations driven by fear of foreign influence",
+     "url": "https://www.cbsnews.com/news/u-s-cuba-relations/",
+     "quelle": "CBS News"
+    },
+    {
+     "titel": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+     "url": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+     "quelle": "France 24"
     }
    ]
   }
@@ -4813,6 +4797,112 @@
       "titel": "Vollsperrung der Sulzbacher Straße wegen Wasserrohrbruch",
       "url": "https://amberg24.de/vollsperrung-der-sulzbacher-strasse-wegen-wasserrohrbruch/cnt-id-ps-e0c094a2-3b25-4b75-a4e0-e78b8060a3fe",
       "quelle": "Amberg24"
+     }
+    ]
+   }
+  },
+  "2026-12-29": {
+   "ukraine": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Zelenskiy says Russia gearing up for new mass attacks on infrastructure",
+      "url": "https://www.reuters.com/world/europe/zelenskiy-says-russia-gearing-up-new-mass-attacks-infrastructure-2026-12-28/",
+      "quelle": "Reuters"
+     }
+    ]
+   },
+   "per mertesacker": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Vorschau: Wer weiß denn sowas? • Gäste: Frederick Lau und Jessica Schwarz",
+      "url": "https://www.ardmediathek.de/tv-programm/6afc1ffd5d7272b65f149dbd",
+      "quelle": "ARD Mediathek"
+     }
+    ]
+   },
+   "meryl streep": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Clint Eastwood’s Daughter Morgan Reflects on Their ‘Unspoken Bond’ After His Death",
+      "url": "https://people.com/clint-eastwood-daughter-morgan-reflects-on-unspoken-bond-after-his-death-12421854",
+      "quelle": "People.com"
+     }
+    ]
+   },
+   "six kings slam 2026": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Djokovic beats Zverev – Alcaraz loses to Musetti",
+      "url": "https://www.bluewin.ch/en/sport/djokovic-beats-zverev-alcaraz-loses-to-musetti-li.3733135",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "vaud": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "À Lausanne, sept familles convoquées par la police juste avant Noël pour apprendre leur renvoi",
+      "url": "https://www.24heures.ch/vaud-sept-familles-convoquees-avant-noel-pour-leur-renvoi-740518652435",
+      "quelle": "24 Heures"
+     }
+    ]
+   },
+   "die falsche tochter zdf": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Juli Zeh über ZDF-Serie „Die falsche Tochter“ – und soziale Ungerechtigkeit im Reitsport",
+      "url": "https://www.maz-online.de/kultur/regional/juli-zeh-ueber-zdf-serie-die-falsche-tochter-und-soziale-ungerechtigkeit-im-reitsport-ORQ7IFRLDFAGHNVOOZCIG5MXR4.html",
+      "quelle": "Märkische Allgemeine Zeitung"
+     }
+    ]
+   },
+   "porto - nacional": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "FC Porto-Nacional: dragão quer fechar o ano a sorrir em casa",
+      "url": "https://www.abola.pt/futebol/jogo/fc-porto-nacional-11216387/liveblog",
+      "quelle": "A Bola"
+     }
+    ]
+   },
+   "wolf könizbergwald": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": []
+   },
+   "frölunda": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ilves–SCL Tigers i Spengler Cup 2026 – tid och tv",
+      "url": "https://hurbra.se/ilves-scl-tigers-spengler-cup-2026/",
+      "quelle": "HurBra.se"
+     }
+    ]
+   },
+   "fidel castro": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "How Jimmy Carter and Fidel Castro met across decades of tension",
+      "url": "https://www.wrdw.com/2026/12/28/how-jimmy-carter-fidel-castro-met-across-decades-tension/",
+      "quelle": "WRDW"
      }
     ]
    }
