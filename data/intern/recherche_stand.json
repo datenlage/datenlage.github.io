@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2008,
+ "naechstes_jahr": 2007,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -67,7 +67,11 @@
   "2010: Verfahrensstand prüfen – Castel San Pietro TI (Rechtskraft lebenslänglich, Assise Nov. 2010), Fribourg (Rechtskraft nach Neubeurteilung 2017), Lausanne Juli (Bundesgericht nach Cour d'appel 22.05.2012?), Rupperswil AG (Berufung?), Peseux NE (Berufung?), Zürich Dez. (Bundesgericht nach Obergericht, 20 Jahre?), Zürich-Seefeld (Berufung gegen BG Zürich 09.12.2025), Tessiner und Genfer Versuche (Urteile?)",
   "2009: Erste Recherche abgeschlossen – 11 vollendete Tötungen (7 Femizide, 4 mögliche; 13 getötete Frauen/Mädchen, da in Zug und Grenchen je 2 Frauen getötet wurden) und 1 Versuch erfasst. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. BFS: 25 vollendete, 54 versuchte Tötungen im häuslichen Bereich (alle Geschlechter, keine Aufschlüsselung nach Geschlecht für 2009). Lücken laut Statistiken: BE (Kriminalstatistik 2009: 2 vollendete, 4 versuchte häusliche Tötungsdelikte, 5 weibliche Opfer, 3 davon erschossen – kein Fall identifiziert), SO (PKS 2009: 3 häusliche Tötungen – nur Balsthal gefunden), Romandie fast vollständig (VD-Statistik: 24 Tötungsdelikte inkl. Versuche; VS/FR/NE/JU kein Fall gefunden), ZH/SG/LU/TG/GR/BL. Versuchte Femizide sicher lückenhaft. Archive von Le Temps, RTS, 24heures, TdG, 20min, arcinfo, Nouvelliste, La Liberté, Aargauer Zeitung, news.ch und entscheidsuche (teilweise) waren nicht abrufbar",
   "2009: Unklare Hinweise – Grand-Lancy GE (RTS 1058487: Vater soll Tochter erschossen und sich getötet haben; Jahr vermutlich 2009, Datum/Alter unbestätigt); Aargauer Zeitung ld.1311344 «Mord an Ehefrau in 2009: 64-jähriger erst jetzt vor Obergericht» (nicht abrufbar – eigener Fall oder Riniken?); news.ch 585330 «Kosovare in St. Gallen verurteilt – 19 Jahre Haft» (Tatjahr?); Mezzovico TI (Versuch, Messer/Hammer, Tatverdächtige ein Paar – Mann und Frau; Beziehung unklar, nicht aufgenommen); Mendrisio TI (Schüsse auf Wohnmobil mit Frau und Kindern, Täterschaft unbekannt); Basel 24.10.2009: BGer 6B_719/2012 nennt Oktober 2010 als Tatzeit, swissinfo (Urteil 18.01.2011) 24.10.2009 – eingetragen als 2009",
-  "2009: Verfahrensstand prüfen – Zug (Obergericht 2016/Bundesgericht), Volketswil ZH (Rechtskraft OG 2013), Bellach SO (Rechtskraft OG 2013), Grenchen SO (Rechtskraft OG 2014), Sessa TI (Rechtskraft Jugendgericht Baden 2013), Balsthal SO (Urteil OG 2013), Bezirk Bülach ZH (Versuch an Säugling; Rechtskraft OG SB110597, Gemeinde unbekannt)"
+  "2009: Verfahrensstand prüfen – Zug (Obergericht 2016/Bundesgericht), Volketswil ZH (Rechtskraft OG 2013), Bellach SO (Rechtskraft OG 2013), Grenchen SO (Rechtskraft OG 2014), Sessa TI (Rechtskraft Jugendgericht Baden 2013), Balsthal SO (Urteil OG 2013), Bezirk Bülach ZH (Versuch an Säugling; Rechtskraft OG SB110597, Gemeinde unbekannt)",
+  "2008: Erste Recherche abgeschlossen – 7 vollendete Tötungen (6 Femizide, 1 möglicher) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Für 2008 gibt es keine nationale PKS (erst ab 2009); laut Waadtländer Bericht (Jaquier 2009) 2008 im Kanton VD keine vollendete, aber 4 versuchte Tötungen im häuslichen Bereich (nicht identifiziert); Tessiner Polizeibericht 2008 nennt 3 Tötungsdelikte, keines mit weiblichem Opfer. Sicher lückenhaft: Versuche (alle Kantone), ZH, BE (ausser Köniz), AG/SO/BS/BL, GE/NE/JU/VS, TG/GR/SH/ZG. Archive von Tamedia, 20min, CH Media, Tagblatt, Le Temps, RTS, Nouvelliste und news.ch waren nicht abrufbar (news.ch-Titel ohne Inhalt: «Kurde erdrosselt Ehefrau mit Fönkabel», ID 317682, Ort unklar). Le Nouvelliste 2008 ist als PDF auf doc.rero.ch vollständig vorhanden – Durchsicht möglich",
+  "2008: Genaue Daten/Angaben fehlen – Reussbühl LU (nur «November 2008», Alter des Opfers unbekannt), Genève/Pâquis (nur «Mai 2008»)",
+  "2008: Verfahrensstand prüfen – Muotathal SZ (Urteil Kantonsgericht Schwyz 2010 nach Berufung?), Oberriet SG (Bundesgericht nach KG 2013?), Genève/Pâquis (Berufung?)",
+  "2008: Grenzfall Genève, Bahngeleise beim Bahnhof (06./07.12.2008, Freispruch des Angeklagten) – siehe Issue #22"
  ],
  "erledigt": [
   2026,
@@ -87,6 +91,7 @@
   2012,
   2011,
   2010,
-  2009
+  2009,
+  2008
  ]
 }
