@@ -1,5 +1,5 @@
 {
- "aktualisiert": "2026-12-28T14:49:21+00:00",
+ "aktualisiert": "2026-12-29T13:56:25+00:00",
  "quelle": "NASA GISS Surface Temperature Analysis (GISTEMP v4), Referenz 1951-1980",
  "jahre": [
   {
@@ -28,7 +28,7 @@
   },
   {
    "jahr": 1886,
-   "abweichung": -0.32
+   "abweichung": -0.31
   },
   {
    "jahr": 1887,
@@ -92,7 +92,7 @@
   },
   {
    "jahr": 1902,
-   "abweichung": -0.29
+   "abweichung": -0.28
   },
   {
    "jahr": 1903,
@@ -132,7 +132,7 @@
   },
   {
    "jahr": 1912,
-   "abweichung": -0.37
+   "abweichung": -0.36
   },
   {
    "jahr": 1913,
@@ -172,7 +172,7 @@
   },
   {
    "jahr": 1922,
-   "abweichung": -0.29
+   "abweichung": -0.28
   },
   {
    "jahr": 1923,
@@ -216,11 +216,11 @@
   },
   {
    "jahr": 1933,
-   "abweichung": -0.29
+   "abweichung": -0.28
   },
   {
    "jahr": 1934,
-   "abweichung": -0.13
+   "abweichung": -0.12
   },
   {
    "jahr": 1935,
@@ -324,7 +324,7 @@
   },
   {
    "jahr": 1960,
-   "abweichung": -0.02
+   "abweichung": -0.03
   },
   {
    "jahr": 1961,
@@ -464,7 +464,7 @@
   },
   {
    "jahr": 1995,
-   "abweichung": 0.45
+   "abweichung": 0.44
   },
   {
    "jahr": 1996,
@@ -472,7 +472,7 @@
   },
   {
    "jahr": 1997,
-   "abweichung": 0.47
+   "abweichung": 0.46
   },
   {
    "jahr": 1998,
@@ -488,7 +488,7 @@
   },
   {
    "jahr": 2001,
-   "abweichung": 0.54
+   "abweichung": 0.53
   },
   {
    "jahr": 2002,
@@ -500,7 +500,7 @@
   },
   {
    "jahr": 2004,
-   "abweichung": 0.54
+   "abweichung": 0.53
   },
   {
    "jahr": 2005,
@@ -516,7 +516,7 @@
   },
   {
    "jahr": 2008,
-   "abweichung": 0.55
+   "abweichung": 0.54
   },
   {
    "jahr": 2009,
@@ -552,7 +552,7 @@
   },
   {
    "jahr": 2017,
-   "abweichung": 0.92
+   "abweichung": 0.91
   },
   {
    "jahr": 2018,
@@ -564,7 +564,7 @@
   },
   {
    "jahr": 2020,
-   "abweichung": 1.01
+   "abweichung": 1.0
   },
   {
    "jahr": 2021,
@@ -584,7 +584,7 @@
   },
   {
    "jahr": 2025,
-   "abweichung": 1.19
+   "abweichung": 1.18
   }
  ],
  "monate": [
@@ -610,7 +610,7 @@
   },
   {
    "monat": "2024-05",
-   "abweichung": 1.16
+   "abweichung": 1.15
   },
   {
    "monat": "2024-06",
@@ -634,7 +634,7 @@
   },
   {
    "monat": "2024-11",
-   "abweichung": 1.29
+   "abweichung": 1.3
   },
   {
    "monat": "2024-12",
@@ -666,7 +666,7 @@
   },
   {
    "monat": "2025-07",
-   "abweichung": 1.02
+   "abweichung": 1.01
   },
   {
    "monat": "2025-08",
@@ -678,11 +678,11 @@
   },
   {
    "monat": "2025-10",
-   "abweichung": 1.19
+   "abweichung": 1.18
   },
   {
    "monat": "2025-11",
-   "abweichung": 1.21
+   "abweichung": 1.2
   },
   {
    "monat": "2025-12",
@@ -714,7 +714,7 @@
   },
   {
    "monat": "2026-07",
-   "abweichung": 1.24
+   "abweichung": 1.25
   },
   {
    "monat": "2026-08",
@@ -730,7 +730,7 @@
   },
   {
    "monat": "2026-11",
-   "abweichung": 1.72
+   "abweichung": 1.74
   }
  ]
 }
