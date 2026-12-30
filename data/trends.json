@@ -1,10 +1,132 @@
 {
- "aktualisiert": "2026-12-29T21:18:59+00:00",
+ "aktualisiert": "2026-12-30T02:46:28+00:00",
  "aktuell": [
   {
-   "begriff": "dominik hasek",
+   "begriff": "classement everton – manchester city",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 29 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "titel": "Everton - Manchester City en direct : tous les buts et temps forts",
+     "url": "https://www.20min.ch/fr/sport/football/premier-league/everton-vs-manchester-city-5jwvtvkjnau94j6w7q0ytwnx0/ticker",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Rulli à la hauteur, City ennuyé mais bien payé",
+     "url": "https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-un-clean-sheet-de-geronimo-rulli-mais-city-na-pas-brille-a-everton-0-0_sto23368399/story.shtml",
+     "quelle": "Eurosport"
+    },
+    {
+     "titel": "Avec Donnarumma sur le banc, Manchester City concède un nul logique face à Everton",
+     "url": "https://www.lequipe.fr/Football/Actualites/Avec-donnarumma-sur-le-banc-manchester-city-concede-un-nul-logique-face-a-everton/1753779",
+     "quelle": "L'Équipe"
+    }
+   ]
+  },
+  {
+   "begriff": "frédéric prinz von anhalt",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Tue, 29 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "titel": "Frédéric Prinz von Anhalt nach Skiunfall im Krankenhaus",
+     "url": "https://www.bild.de/unterhaltung/stars-und-leute/frederic-prinz-von-anhalt-nach-skiunfall-im-krankenhaus-6b32cc9ba11b8fcd3184caea",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Wegen den Kardashians in St. Moritz geblieben: Prinz von Anhalt (83) stürzt schwer beim Skifahren",
+     "url": "https://www.20min.ch/story/frederic-prinz-von-anhalt-skiunfall-st-moritz-spital-verletzt-103693591",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Blutüberströmt nach Ski-Unfall: Frédéric von Anhalt kann auf einem Auge nichts sehen",
+     "url": "https://www.tag24.de/unterhaltung/promis/blutueberstroemt-nach-ski-unfall-frederic-von-anhalt-kann-auf-einem-auge-nichts-sehen-3560754",
+     "quelle": "TAG24"
+    }
+   ]
+  },
+  {
+   "begriff": "liga nos",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Tue, 29 Dec 2026 14:50:00 -0800",
+   "news": [
+    {
+     "titel": "Samu Aghehowa recupera su olfato goleador con el Porto tras superar una grave lesión",
+     "url": "https://www.beinsports.com/es-us/football/primeira-liga/articles-video/samu-aghehowa-recupera-su-olfato-goleador-con-el-porto-tras-superar-una-grave-lesi%C3%B3n-2026-12-29",
+     "quelle": "beIN SPORTS"
+    },
+    {
+     "titel": "TEAMtalk: Samu, prioridad del Tottenham en enero; Oporto quiere retenerlo",
+     "url": "https://onefootball.com/es/noticias/teamtalk-samu-prioridad-del-tottenham-en-enero-oporto-quiere-retenerlo-44036156",
+     "quelle": "OneFootball"
+    },
+    {
+     "titel": "Samu recupera el gol antes de cerrar 2026",
+     "url": "https://es.besoccer.com/noticia/samu-omorodion-goles-porto-portugal-2026-1449740",
+     "quelle": "BeSoccer ES"
+    }
+   ]
+  },
+  {
+   "begriff": "darts wm",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 29 Dec 2026 14:20:00 -0800",
+   "news": []
+  },
+  {
+   "begriff": "luke littler",
    "traffic": 500,
    "traffic_text": "500+",
+   "seit": "Tue, 29 Dec 2026 14:10:00 -0800",
+   "news": [
+    {
+     "titel": "Cross ends Greaves' World Championship run & Littler makes quarters - as it happened",
+     "url": "https://www.bbc.com/sport/darts/live/cmlywgz4e8jvt",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
+     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
+     "quelle": "The Guardian"
+    },
+    {
+     "titel": "Beau Greaves' historic World Championship run comes to an end with defeat to Rob Cross",
+     "url": "https://www.gbnews.com/sport/darts/beau-greaves-world-championship-run-ends-rob-cross",
+     "quelle": "GB News"
+    }
+   ]
+  },
+  {
+   "begriff": "die falsche tochter",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Tue, 29 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "titel": "„Die falsche Tochter“ im ZDF: Wann läuft die neue Serie von Juli Zeh?",
+     "url": "https://www.rnd.de/medien/die-falsche-tochter-im-zdf-sendetermine-heute-folgen-und-handlung-YJDHHSH42VFBXHJCVSABOLNRGA.html",
+     "quelle": "RND.de"
+    },
+    {
+     "titel": "Juli Zeh über ZDF-Serie „Die falsche Tochter“ – und soziale Ungerechtigkeit im Reitsport",
+     "url": "https://www.maz-online.de/kultur/regional/juli-zeh-ueber-zdf-serie-die-falsche-tochter-und-soziale-ungerechtigkeit-im-reitsport-ORQ7IFRLDFAGHNVOOZCIG5MXR4.html",
+     "quelle": "Märkische Allgemeine Zeitung"
+    },
+    {
+     "titel": "„Die falsche Tochter“: Leben auf dem Reiterhof ist kein Ponyhof – Review",
+     "url": "https://www.fernsehserien.de/news/tvkritik/die-falsche-tochter-leben-auf-dem-reiterhof-ist-kein-ponyhof",
+     "quelle": "fernsehserien.de"
+    }
+   ]
+  },
+  {
+   "begriff": "dominik hasek",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Tue, 29 Dec 2026 13:00:00 -0800",
    "news": [
     {
@@ -18,216 +140,78 @@
      "quelle": "ERR"
     },
     {
-     "titel": "Zelenskiy Says It Is Absurd for Russia to Proclaim Solidarity With Cuba While Preparing Ukraine Strikes",
-     "url": "https://www.usnews.com/news/world/articles/2026-12-29/zelenskiy-says-it-is-absurd-for-russia-to-proclaim-solidarity-with-cuba-while-preparing-ukraine-strikes",
-     "quelle": "U.S. News & World Report"
-    }
-   ]
-  },
-  {
-   "begriff": "beau greaves",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 12:50:00 -0800",
-   "news": [
-    {
-     "titel": "PDC World Darts Championship results: Beau Greaves claims historic win after Martin Schindler hits nine-darter",
-     "url": "https://www.bbc.com/sport/darts/articles/cvj665rwz70wo",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Beau Greaves: I need 'A-game' to set up dream Luke Littler clash",
-     "url": "https://www.espn.in/darts/story/_/id/50907444/beau-greaves-rob-cross-luke-littler-darts",
-     "quelle": "ESPN India"
-    },
-    {
-     "titel": "Beau Greaves vs Rob Cross LIVE, Set-by-Set Score, 180s and World Darts Championship Updates",
-     "url": "https://www.vavel.com/en/more-sport/2026/12/29/1285420-beau-greaves-vs-rob-cross-live-set-by-set-score-180s-and-world-darts-championship-updates.html",
-     "quelle": "VAVEL.com"
+     "titel": "US Strike on Cuba Gives Russia Grounds to Demand an End to Western Sanctions, Analyst Says",
+     "url": "https://voennoedelo.com/en/posts/id24128-us-strike-on-cuba-gives-russia-grounds-to-demand-an-end-to-western-sanctions-analyst-says",
+     "quelle": "Военное дело"
     }
    ]
   },
   {
    "begriff": "michael hage",
-   "traffic": 200,
-   "traffic_text": "200+",
+   "traffic": 500,
+   "traffic_text": "500+",
    "seit": "Tue, 29 Dec 2026 12:40:00 -0800",
    "news": [
     {
-     "titel": "Top NHL prospects to watch at 2026 Spengler Cup",
-     "url": "https://www.dailyfaceoff.com/news/top-nhl-prospects-to-watch-2026-spengler-cup-hage-groenewold-hensler-letourneau-perron-plante-stiga-vaisanen-knogsbak-klyvo-kos",
-     "quelle": "Daily Faceoff"
+     "titel": "Wings prospect Michael Hage takes big hit in Spengler Cup; leaves game",
+     "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/29/wings-prospect-takes-big-hit-leaves-spengler-cup-game/93416328007/",
+     "quelle": "The Detroit News"
     },
     {
-     "titel": "U.S. Collegiate Selects Clipped Late in 2026 Spengler Cup Opener",
-     "url": "https://www.collegehockeyinc.com/2026/12/u-s-collegiate-selects-clipped-late-in-2026-spengler-cup-opener/",
-     "quelle": "College Hockey, Inc."
+     "titel": "Hage Left Dazed By Punishing Hit From Former Red Wings Defenseman",
+     "url": "https://sports.yahoo.com/nhl/articles/hage-left-dazed-punishing-hit-002918023.html",
+     "quelle": "Yahoo Sports"
     },
     {
-     "titel": "Licensable picture: Ilves Tampere - HC Davos - Spengler Cup 2026",
-     "url": "https://www.reutersconnect.com/item/ilves-tampere-hc-davos-spengler-cup-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWDczOUk",
-     "quelle": "Reuters Connect"
+     "titel": "Michael Hage, victim of a truly despicable hit at the Spengler Cup",
+     "url": "https://www.yardbarker.com/nhl/articles/michael_hage_victim_of_a_truly_despicable_hit_at_the_spengler_cup/s1_17387_44775447",
+     "quelle": "Yardbarker"
     }
    ]
   },
   {
    "begriff": "us collegiate selects",
-   "traffic": 100,
-   "traffic_text": "100+",
+   "traffic": 200,
+   "traffic_text": "200+",
    "seit": "Tue, 29 Dec 2026 12:40:00 -0800",
    "news": [
     {
-     "titel": "HC DAVOS CRUSHED 1:11 BY THE COLLEGE BOYS",
-     "url": "https://www.spenglercup.ch/en/news/hc-davos-crushed-111-college-boys-0",
-     "quelle": "Spengler Cup Davos"
+     "titel": "The Baltisbergers Reunited: “I’d rather play with him than against him”",
+     "url": "https://www.bluewin.ch/en/sport/the-baltisbergers-reunited-i-d-rather-play-with-him-than-against-him-li.3729146",
+     "quelle": "blue News"
     },
     {
-     "titel": "U.S. Collegiate Selects Dominate Host HC Davos in Second Game of Spengler Cup",
-     "url": "https://www.collegehockeyinc.com/2026/12/u-s-collegiate-selects-dominate-host-hc-davos-in-second-game-of-spengler-cup/",
-     "quelle": "College Hockey, Inc."
+     "titel": "Licensable picture: Ilves Tampere - HC Davos - Spengler Cup 2026",
+     "url": "https://www.reutersconnect.com/item/ilves-tampere-hc-davos-spengler-cup-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWDg3WUI",
+     "quelle": "Reuters Connect"
     },
     {
-     "titel": "Michael Hage, Jayden Perron shine in 11-1 Spengler Cup rout vs. HC Davos",
-     "url": "https://www.mercedsunstar.com/sports/article318753574.html",
-     "quelle": "Merced Sun-Star"
+     "titel": "Julian Schmutz did not finish this afternoon's game",
+     "url": "https://www.swisshockeynews.ch/en/shn/medical/julian-schmutz-did-not-finish-this-afternoons-game",
+     "quelle": "swisshockeynews.ch"
     }
    ]
   },
   {
    "begriff": "benfica – sporting",
-   "traffic": 2000,
-   "traffic_text": "2000+",
+   "traffic": 5000,
+   "traffic_text": "5000+",
    "seit": "Tue, 29 Dec 2026 12:10:00 -0800",
    "news": [
     {
-     "titel": "Benfica-Sporting: dérbi eterno escaldante a fechar o ano",
-     "url": "https://www.abola.pt/futebol/jogo/benfica-sporting-11216398/liveblog",
-     "quelle": "A Bola"
+     "titel": "'Águias' engolem 'leões'. Benfica termina 2026 com 'inferno' na Luz",
+     "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/ja-ha-onzes-do-benfica-e-sporting-para-o-derbi-desta-noite",
+     "quelle": "Correio da Manhã"
     },
     {
-     "titel": "Carrossel do Sporting avança a toda a velocidade",
-     "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/carrossel-do-sporting-avanca-a-toda-a-velocidade",
+     "titel": "\"Muita humildade e pezinho bem no chão\"",
+     "url": "https://tvi.iol.pt/noticias/videos/muita-humildade-e-pezinho-bem-no-chao/6b3449ed0cf26fcef58ba1b7",
+     "quelle": "TVI"
+    },
+    {
+     "titel": "Dahl falhou e Zalazar fuzilou baliza de Trubin: assim foi o golo inaugural do Sporting",
+     "url": "https://www.record.pt/multimedia/videos/detalhe/dahl-falhou-e-zalazar-fuzilou-baliza-de-trubin-assim-foi-o-golo-inaugural-do-sporting",
      "quelle": "Record"
-    },
-    {
-     "titel": "12h30 Aposta tripla de Peixe para o dérbi",
-     "url": "https://www.rtp.pt/noticias/noticiario-desporto/12h30-aposta-tripla-de-peixe-para-o-derbi_a1_1788445",
-     "quelle": "RTP"
-    }
-   ]
-  },
-  {
-   "begriff": "washington",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 29 Dec 2026 12:10:00 -0800",
-   "news": [
-    {
-     "titel": "Anthony Davis traded from Wizards to Warriors: Answering the biggest questions",
-     "url": "https://www.espn.com/nba/story/_/id/50911589/warriors-wizards-trade-questions-anthony-davis-draymond",
-     "quelle": "ESPN"
-    },
-    {
-     "titel": "Draymond Green trade ends fantastic 15-year run with Warriors. What's next with Wizards?",
-     "url": "https://sports.yahoo.com/nba/article/draymond-green-trade-ends-fantastic-15-year-run-with-warriors-whats-next-with-wizards-210412502.html",
-     "quelle": "Yahoo Sports"
-    },
-    {
-     "titel": "Reports: Wizards trade Anthony Davis to Warriors",
-     "url": "https://www.nba.com/news/reports-wizards-trade-anthony-davis-to-warriors",
-     "quelle": "NBA.com"
-    }
-   ]
-  },
-  {
-   "begriff": "meteo di domani",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Tue, 29 Dec 2026 12:00:00 -0800",
-   "news": [
-    {
-     "titel": "Il meteo di mercoledì 30 dicembre, cielo coperto",
-     "url": "https://www.triestecafe.it/cronaca/i-meteo-di-mercoledi-30-dicembre-cielo-coperto-2026-12-29",
-     "quelle": "Trieste Cafe"
-    },
-    {
-     "titel": "Brescia, settimana tra sole, nebbie e pioggia: temperature in calo a Capodanno previsioni",
-     "url": "https://www.quibrescia.it/meteo/2026/12/28/brescia-settimana-tra-sole-nebbie-e-pioggia-temperature-in-calo-a-capodanno/857445/",
-     "quelle": "QuiBrescia"
-    },
-    {
-     "titel": "Previsioni meteo domani: svolta in vista! Ritornano piogge e nevicate",
-     "url": "https://www.iconameteo.it/meteo/previsioni-meteo-domani-svolta-in-vista-ritornano-piogge-e-nevicate/",
-     "quelle": "Icona Meteo"
-    }
-   ]
-  },
-  {
-   "begriff": "spurs vs brighton",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 11:50:00 -0800",
-   "news": [
-    {
-     "titel": "Premier League LIVE: Match stats, score updates & live text commentary from across the Premier League",
-     "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Roberto De Zerbi Brutally Calls Out Tottenham Star in Sensational Press Conference",
-     "url": "https://www.givemesport.com/roberto-de-zerbi-calls-out-tottenham-omar-marmoush-press-conference/",
-     "quelle": "GiveMeSport"
-    },
-    {
-     "titel": "Coach threw him under the bus: Marmoush hits back with early Brighton goal!",
-     "url": "https://onefootball.com/en/news/coach-threw-him-under-the-bus-marmoush-hits-back-with-early-brighton-goal-44043253",
-     "quelle": "OneFootball"
-    }
-   ]
-  },
-  {
-   "begriff": "everton – man city",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Tue, 29 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "Everton vs Manchester City: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/cm6224946ln6t",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-     "quelle": "Sky Sports"
-    },
-    {
-     "titel": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
-     "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html",
-     "quelle": "Sports Mole"
-    }
-   ]
-  },
-  {
-   "begriff": "hull city – leeds united",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "titel": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
-     "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Hull City vs Leeds LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
-     "url": "https://www.skysports.com/football/live-blog/13610510/hull-city-vs-leeds-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream",
-     "quelle": "Sky Sports"
-    },
-    {
-     "titel": "Farke gives updates on Ampadu, Okafor & Gudmundsson ahead of Hull trip",
-     "url": "https://www.leedsunited.com/en/news/farke-gives-updates-on-ampadu-okafor-and-gudmundsson-ahead-of-hull-trip",
-     "quelle": "Leeds United | Official Website"
     }
    ]
   }
@@ -5139,6 +5123,112 @@
       "titel": "Hull City vs Leeds United: Premier League preview, team news, stats & head-to-head",
       "url": "https://www.bbc.com/sport/football/live/ckreez4znq0jt",
       "quelle": "BBC"
+     }
+    ]
+   }
+  },
+  "2026-12-30": {
+   "classement everton – manchester city": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Everton - Manchester City en direct : tous les buts et temps forts",
+      "url": "https://www.20min.ch/fr/sport/football/premier-league/everton-vs-manchester-city-5jwvtvkjnau94j6w7q0ytwnx0/ticker",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "frédéric prinz von anhalt": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Frédéric Prinz von Anhalt nach Skiunfall im Krankenhaus",
+      "url": "https://www.bild.de/unterhaltung/stars-und-leute/frederic-prinz-von-anhalt-nach-skiunfall-im-krankenhaus-6b32cc9ba11b8fcd3184caea",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "liga nos": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Samu Aghehowa recupera su olfato goleador con el Porto tras superar una grave lesión",
+      "url": "https://www.beinsports.com/es-us/football/primeira-liga/articles-video/samu-aghehowa-recupera-su-olfato-goleador-con-el-porto-tras-superar-una-grave-lesi%C3%B3n-2026-12-29",
+      "quelle": "beIN SPORTS"
+     }
+    ]
+   },
+   "darts wm": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": []
+   },
+   "luke littler": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Cross ends Greaves' World Championship run & Littler makes quarters - as it happened",
+      "url": "https://www.bbc.com/sport/darts/live/cmlywgz4e8jvt",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "die falsche tochter": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "„Die falsche Tochter“ im ZDF: Wann läuft die neue Serie von Juli Zeh?",
+      "url": "https://www.rnd.de/medien/die-falsche-tochter-im-zdf-sendetermine-heute-folgen-und-handlung-YJDHHSH42VFBXHJCVSABOLNRGA.html",
+      "quelle": "RND.de"
+     }
+    ]
+   },
+   "dominik hasek": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ukraine worries Trump’s Cuba attack will 'embolden' Putin",
+      "url": "https://www.politico.com/news/2026/12/28/ukraine-worries-trumps-cuba-attack-will-embolden-putin",
+      "quelle": "Politico"
+     }
+    ]
+   },
+   "michael hage": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Wings prospect Michael Hage takes big hit in Spengler Cup; leaves game",
+      "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/29/wings-prospect-takes-big-hit-leaves-spengler-cup-game/93416328007/",
+      "quelle": "The Detroit News"
+     }
+    ]
+   },
+   "us collegiate selects": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "The Baltisbergers Reunited: “I’d rather play with him than against him”",
+      "url": "https://www.bluewin.ch/en/sport/the-baltisbergers-reunited-i-d-rather-play-with-him-than-against-him-li.3729146",
+      "quelle": "blue News"
+     }
+    ]
+   },
+   "benfica – sporting": {
+    "traffic": 5000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "'Águias' engolem 'leões'. Benfica termina 2026 com 'inferno' na Luz",
+      "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/ja-ha-onzes-do-benfica-e-sporting-para-o-derbi-desta-noite",
+      "quelle": "Correio da Manhã"
      }
     ]
    }
