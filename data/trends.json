@@ -1,217 +1,233 @@
 {
- "aktualisiert": "2026-12-30T02:46:28+00:00",
+ "aktualisiert": "2026-12-30T11:59:08+00:00",
  "aktuell": [
   {
-   "begriff": "classement everton – manchester city",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 29 Dec 2026 15:40:00 -0800",
+   "begriff": "feu",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 03:40:00 -0800",
    "news": [
     {
-     "titel": "Everton - Manchester City en direct : tous les buts et temps forts",
-     "url": "https://www.20min.ch/fr/sport/football/premier-league/everton-vs-manchester-city-5jwvtvkjnau94j6w7q0ytwnx0/ticker",
-     "quelle": "20 Minuten"
+     "titel": "\"On veut se relever et avancer \" : leur menuiserie ravagée par le feu, deux artisans basques portés par une formidable vague de solidarité",
+     "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/pyrenees-atlantiques/bayonne/on-veut-se-relever-et-avancer-leur-menuiserie-ravagee-par-le-feu-deux-artisans-basques-portes-par-une-formidable-vague-de-solidarite-3473126.html",
+     "quelle": "France 3 Régions"
     },
     {
-     "titel": "Rulli à la hauteur, City ennuyé mais bien payé",
-     "url": "https://www.eurosport.fr/football/premier-league/2026-2027/premier-league-un-clean-sheet-de-geronimo-rulli-mais-city-na-pas-brille-a-everton-0-0_sto23368399/story.shtml",
-     "quelle": "Eurosport"
+     "titel": "Incendie : un bâtiment de 2 000 mètres carrés ravagé par les flammes à Irouléguy",
+     "url": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/irouleguy-un-batiment-de-2-000-m2-ravage-par-les-flammes-7572689",
+     "quelle": "ici.fr"
     },
     {
-     "titel": "Avec Donnarumma sur le banc, Manchester City concède un nul logique face à Everton",
-     "url": "https://www.lequipe.fr/Football/Actualites/Avec-donnarumma-sur-le-banc-manchester-city-concede-un-nul-logique-face-a-everton/1753779",
-     "quelle": "L'Équipe"
+     "titel": "Une menuiserie détruite par un incendie au Pays basque",
+     "url": "https://www.larepubliquedespyrenees.fr/faits-divers/incendie/une-menuiserie-detruite-par-un-incendie-au-pays-basque-32039319.php",
+     "quelle": "La République des Pyrénées"
     }
    ]
   },
   {
-   "begriff": "frédéric prinz von anhalt",
+   "begriff": "der bergdoktor",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Wed, 30 Dec 2026 03:40:00 -0800",
+   "news": [
+    {
+     "titel": "Der „Bergdoktor“: Die Sendetermine für die neuen Folgen ab Dezember",
+     "url": "https://www.stern.de/kultur/tv/der--bergdoktor---alle-neuen-folgen---sendetermine-im-ueberblick-38698114.html",
+     "quelle": "STERN.de"
+    },
+    {
+     "titel": "Trennung & Adoptionsdrama: Der packende „Bergdoktor“-Staffelstart",
+     "url": "https://www.bunte.de/entertainment/serien/trennung-adoptionsdrama-der-packende-bergdoktor-staffelstart_8c2adb6e-01a2-481d-ac97-9dad88369809.html",
+     "quelle": "BUNTE.de"
+    },
+    {
+     "titel": "„Der Bergdoktor“ Staffel 20: Mediathek-Start! Folge 1 jetzt im ZDF-Stream",
+     "url": "https://www.swp.de/unterhaltung/tv/der-bergdoktor-staffel-20-mediathek-start-folge-1-jetzt-im-zdf-stream-79835463.html",
+     "quelle": "swp.de"
+    }
+   ]
+  },
+  {
+   "begriff": "adliswil",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 03:30:00 -0800",
+   "news": [
+    {
+     "titel": "Adliswil: Brand gelöscht – Drogen gefunden",
+     "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261230f_adliswil_brand.html",
+     "quelle": "Kanton Zürich"
+    },
+    {
+     "titel": "Adliswil: Drei Festnahmen nach Drogenfund bei Küchenbrand",
+     "url": "https://www.blick.ch/schweiz/zuerich/adliswil-drei-festnahmen-nach-drogenfund-bei-kuechenbrand/1xbr12e",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Küchenbrand in Adliswil ZH: Feuerwehr findet Kartons voller Marihuana und eine Menge Süssigkeiten",
+     "url": "https://www.20min.ch/story/adliswil-zh-nach-brandereignis-mehrere-personen-verhaftet-103693736",
+     "quelle": "20 Minuten"
+    }
+   ]
+  },
+  {
+   "begriff": "aargau",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 03:20:00 -0800",
+   "news": [
+    {
+     "titel": "Explosionen und Schüsse: Spur der Gen-Z-Mafia führt ins Aargau",
+     "url": "https://www.20min.ch/story/gen-z-mafia-explosionen-schuesse-spur-fuehrt-ins-aargau-103693292",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Explosionen und Schüsse im Grenzgebiet: Spuren der Gen-Z-Mafia führen bis in den Aargau",
+     "url": "https://www.aargauerzeitung.ch/aargau/kanton-aargau/spuren-der-gen-z-mafia-fuehren-in-den-aargau-ld.4288836",
+     "quelle": "Aargauer Zeitung"
+    },
+    {
+     "titel": "Rechencenter im Aargau scheitert am Grundwasser",
+     "url": "https://www.srf.ch/news/schweiz/wasserschutz-verunmoeglicht-bau-aargauer-rechencenter-von-der-natur-gebodigt",
+     "quelle": "SRF"
+    }
+   ]
+  },
+  {
+   "begriff": "mobiliar",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Wed, 30 Dec 2026 03:00:00 -0800",
+   "news": [
+    {
+     "titel": "Das Kundenportal der Mobiliar ist seit 3 Wochen offline – das sagt die Versicherung",
+     "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-auf-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Cyberangriff auf Mobiliar betrifft 700'000 Kunden",
+     "url": "https://www.nau.ch/news/wirtschaft/mobiliar-cyberangriff-auf-700000-kunden-67220168",
+     "quelle": "Nau.ch"
+    },
+    {
+     "titel": "Cyberangriff auf Mobiliar trifft Hunderttausende von Kunden",
+     "url": "https://www.finews.ch/news/versicherungen/75214-cyberangriff-mobiliar-offline-kundendaten",
+     "quelle": "finews.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "wallis",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 02:40:00 -0800",
+   "news": [
+    {
+     "titel": "Norman Eugene \"Gene\" Wallis Obituary Dec 23, 2026",
+     "url": "https://www.wichmannfuneralhomes.com/obituaries/norman-wallis",
+     "quelle": "Wichmann Funeral Homes"
+    },
+    {
+     "titel": "Inside MX-5 Cup: Wallis builds on Mazda Shootout success with Le Mans ambitions",
+     "url": "https://racer.com/2026/12/28/inside-mx-5-cup-william-wallis-builds-on-mazda-shootout-success-with-le-mans-ambitions",
+     "quelle": "RACER - Racing News"
+    },
+    {
+     "titel": "Odis Hughes Obituary | Wallis-Wilbanks Funeral Home | LaFayette, GA",
+     "url": "https://www.tributearchive.com/obituaries/50828581/odis-hughes",
+     "quelle": "Tribute Archive"
+    }
+   ]
+  },
+  {
+   "begriff": "michael van gerwen",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Wed, 30 Dec 2026 02:40:00 -0800",
+   "news": [
+    {
+     "titel": "World Darts Championship: Michael van Gerwen drops out of world's 16 after shock third-round exit at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+     "quelle": "Sky Sports"
+    },
+    {
+     "titel": "Fans outraged after Ryan Joyce presser attended by just two journalists after famous win over Michael Van Gerwen",
+     "url": "https://www.sportbible.com/darts/ryan-joyce-michael-van-gerwen-world-darts-championship-outrage-fans-398670-20261230",
+     "quelle": "SPORTbible"
+    },
+    {
+     "titel": "Joyce Eliminates Van Gerwen at 2027 PDC World Championship",
+     "url": "https://cwibc.co.id/en/joyce-eliminates-van-gerwen-championship",
+     "quelle": "cwibc.co.id"
+    }
+   ]
+  },
+  {
+   "begriff": "actualité",
    "traffic": 1000,
    "traffic_text": "1000+",
-   "seit": "Tue, 29 Dec 2026 14:50:00 -0800",
+   "seit": "Wed, 30 Dec 2026 02:10:00 -0800",
    "news": [
     {
-     "titel": "Frédéric Prinz von Anhalt nach Skiunfall im Krankenhaus",
-     "url": "https://www.bild.de/unterhaltung/stars-und-leute/frederic-prinz-von-anhalt-nach-skiunfall-im-krankenhaus-6b32cc9ba11b8fcd3184caea",
-     "quelle": "BILD"
+     "titel": "SolidaritéS lance un candidat à la succession de Laurent Favre",
+     "url": "https://www.swissinfo.ch/fre/solidarit%C3%A9s-lance-un-candidat-%C3%A0-la-succession-de-laurent-favre/92614388",
+     "quelle": "SWI swissinfo.ch"
     },
     {
-     "titel": "Wegen den Kardashians in St. Moritz geblieben: Prinz von Anhalt (83) stürzt schwer beim Skifahren",
-     "url": "https://www.20min.ch/story/frederic-prinz-von-anhalt-skiunfall-st-moritz-spital-verletzt-103693591",
+     "titel": "Solidarités annonce la candidature de Dimitri Paratte au Conseil d’Etat neuchâtelois",
+     "url": "https://www.arcinfo.ch/neuchatel-canton/solidarites-neuchatel-annonce-la-candidature-de-dimitri-paratte-au-conseil-detat-1527227",
+     "quelle": "ArcInfo"
+    },
+    {
+     "titel": "Dimitri Paratte, candidat de SolidaritéS pour succéder à Laurent Favre",
+     "url": "https://latele.ch/articles/solidarites-lance-un-candidat-a-la-succession-de-laurent-favre",
+     "quelle": "La Télé"
+    }
+   ]
+  },
+  {
+   "begriff": "grindelwald",
+   "traffic": 10000,
+   "traffic_text": "10000+",
+   "seit": "Wed, 30 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "titel": "«Erste Leute beginnen zu drängeln, man ist genervt»",
+     "url": "https://www.blick.ch/wirtschaft/volle-pisten-waehrend-hochsaison-kommt-es-erneut-zum-mega-chaos/p0nccse",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Er hoffte, der Ansturm von gestern schreckt die Leute ab: In Grindelwald bildet sich wieder eine riesige Schlange",
+     "url": "https://www.20min.ch/story/grindelwald-be-skigebiet-ueberfuellt-lange-schlangen-talstation-ticker-103694037",
      "quelle": "20 Minuten"
     },
     {
-     "titel": "Blutüberströmt nach Ski-Unfall: Frédéric von Anhalt kann auf einem Auge nichts sehen",
-     "url": "https://www.tag24.de/unterhaltung/promis/blutueberstroemt-nach-ski-unfall-frederic-von-anhalt-kann-auf-einem-auge-nichts-sehen-3560754",
-     "quelle": "TAG24"
+     "titel": "Statt traumhaften Pisten erwarteten Wintersportler heute volle Parkplätze und Wartezeiten",
+     "url": "https://www.watson.ch/schweiz/winter/336274801-lange-wartezeiten-bei-skigebieten-wetter-lockt-tausende-in-die-berge",
+     "quelle": "Watson"
     }
    ]
   },
   {
-   "begriff": "liga nos",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Tue, 29 Dec 2026 14:50:00 -0800",
-   "news": [
-    {
-     "titel": "Samu Aghehowa recupera su olfato goleador con el Porto tras superar una grave lesión",
-     "url": "https://www.beinsports.com/es-us/football/primeira-liga/articles-video/samu-aghehowa-recupera-su-olfato-goleador-con-el-porto-tras-superar-una-grave-lesi%C3%B3n-2026-12-29",
-     "quelle": "beIN SPORTS"
-    },
-    {
-     "titel": "TEAMtalk: Samu, prioridad del Tottenham en enero; Oporto quiere retenerlo",
-     "url": "https://onefootball.com/es/noticias/teamtalk-samu-prioridad-del-tottenham-en-enero-oporto-quiere-retenerlo-44036156",
-     "quelle": "OneFootball"
-    },
-    {
-     "titel": "Samu recupera el gol antes de cerrar 2026",
-     "url": "https://es.besoccer.com/noticia/samu-omorodion-goles-porto-portugal-2026-1449740",
-     "quelle": "BeSoccer ES"
-    }
-   ]
-  },
-  {
-   "begriff": "darts wm",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 14:20:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "luke littler",
+   "begriff": "impfung",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Tue, 29 Dec 2026 14:10:00 -0800",
+   "seit": "Wed, 30 Dec 2026 01:50:00 -0800",
    "news": [
     {
-     "titel": "Cross ends Greaves' World Championship run & Littler makes quarters - as it happened",
-     "url": "https://www.bbc.com/sport/darts/live/cmlywgz4e8jvt",
-     "quelle": "BBC"
+     "titel": "Impfung, Säule 3a, Serafe: Die wichtigsten Neuerungen 2027",
+     "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/neues-jahr-neue-regeln-impfungen-schwangerschaft-saeule-3a-das-aendert-sich-2027",
+     "quelle": "SRF"
     },
     {
-     "titel": "PDC World Darts last 16: Littler beats Dekker after Cross defeats Greaves – as it happened",
-     "url": "https://www.theguardian.com/sport/live/2026/dec/29/pdc-world-darts-last-16-beau-greaves-v-rob-cross-luke-littler-v-cor-dekker-live",
-     "quelle": "The Guardian"
+     "titel": "Zum Jahreswechsel: Apotheken dürfen mehr impfen",
+     "url": "https://www1.wdr.de/nrw/duesseldorf/apotheken-duerfen-mehr-impfen-100.html",
+     "quelle": "WDR"
     },
     {
-     "titel": "Beau Greaves' historic World Championship run comes to an end with defeat to Rob Cross",
-     "url": "https://www.gbnews.com/sport/darts/beau-greaves-world-championship-run-ends-rob-cross",
-     "quelle": "GB News"
-    }
-   ]
-  },
-  {
-   "begriff": "die falsche tochter",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 13:40:00 -0800",
-   "news": [
-    {
-     "titel": "„Die falsche Tochter“ im ZDF: Wann läuft die neue Serie von Juli Zeh?",
-     "url": "https://www.rnd.de/medien/die-falsche-tochter-im-zdf-sendetermine-heute-folgen-und-handlung-YJDHHSH42VFBXHJCVSABOLNRGA.html",
-     "quelle": "RND.de"
-    },
-    {
-     "titel": "Juli Zeh über ZDF-Serie „Die falsche Tochter“ – und soziale Ungerechtigkeit im Reitsport",
-     "url": "https://www.maz-online.de/kultur/regional/juli-zeh-ueber-zdf-serie-die-falsche-tochter-und-soziale-ungerechtigkeit-im-reitsport-ORQ7IFRLDFAGHNVOOZCIG5MXR4.html",
-     "quelle": "Märkische Allgemeine Zeitung"
-    },
-    {
-     "titel": "„Die falsche Tochter“: Leben auf dem Reiterhof ist kein Ponyhof – Review",
-     "url": "https://www.fernsehserien.de/news/tvkritik/die-falsche-tochter-leben-auf-dem-reiterhof-ist-kein-ponyhof",
-     "quelle": "fernsehserien.de"
-    }
-   ]
-  },
-  {
-   "begriff": "dominik hasek",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 13:00:00 -0800",
-   "news": [
-    {
-     "titel": "Ukraine worries Trump’s Cuba attack will 'embolden' Putin",
-     "url": "https://www.politico.com/news/2026/12/28/ukraine-worries-trumps-cuba-attack-will-embolden-putin",
-     "quelle": "Politico"
-    },
-    {
-     "titel": "Estonian MP: US liquidating potential threat pockets",
-     "url": "https://news.err.ee/1610235049/estonian-mp-us-liquidating-potential-threat-pockets",
-     "quelle": "ERR"
-    },
-    {
-     "titel": "US Strike on Cuba Gives Russia Grounds to Demand an End to Western Sanctions, Analyst Says",
-     "url": "https://voennoedelo.com/en/posts/id24128-us-strike-on-cuba-gives-russia-grounds-to-demand-an-end-to-western-sanctions-analyst-says",
-     "quelle": "Военное дело"
-    }
-   ]
-  },
-  {
-   "begriff": "michael hage",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Tue, 29 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "titel": "Wings prospect Michael Hage takes big hit in Spengler Cup; leaves game",
-     "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/29/wings-prospect-takes-big-hit-leaves-spengler-cup-game/93416328007/",
-     "quelle": "The Detroit News"
-    },
-    {
-     "titel": "Hage Left Dazed By Punishing Hit From Former Red Wings Defenseman",
-     "url": "https://sports.yahoo.com/nhl/articles/hage-left-dazed-punishing-hit-002918023.html",
-     "quelle": "Yahoo Sports"
-    },
-    {
-     "titel": "Michael Hage, victim of a truly despicable hit at the Spengler Cup",
-     "url": "https://www.yardbarker.com/nhl/articles/michael_hage_victim_of_a_truly_despicable_hit_at_the_spengler_cup/s1_17387_44775447",
-     "quelle": "Yardbarker"
-    }
-   ]
-  },
-  {
-   "begriff": "us collegiate selects",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Tue, 29 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "titel": "The Baltisbergers Reunited: “I’d rather play with him than against him”",
-     "url": "https://www.bluewin.ch/en/sport/the-baltisbergers-reunited-i-d-rather-play-with-him-than-against-him-li.3729146",
-     "quelle": "blue News"
-    },
-    {
-     "titel": "Licensable picture: Ilves Tampere - HC Davos - Spengler Cup 2026",
-     "url": "https://www.reutersconnect.com/item/ilves-tampere-hc-davos-spengler-cup-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWDg3WUI",
-     "quelle": "Reuters Connect"
-    },
-    {
-     "titel": "Julian Schmutz did not finish this afternoon's game",
-     "url": "https://www.swisshockeynews.ch/en/shn/medical/julian-schmutz-did-not-finish-this-afternoons-game",
-     "quelle": "swisshockeynews.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "benfica – sporting",
-   "traffic": 5000,
-   "traffic_text": "5000+",
-   "seit": "Tue, 29 Dec 2026 12:10:00 -0800",
-   "news": [
-    {
-     "titel": "'Águias' engolem 'leões'. Benfica termina 2026 com 'inferno' na Luz",
-     "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/ja-ha-onzes-do-benfica-e-sporting-para-o-derbi-desta-noite",
-     "quelle": "Correio da Manhã"
-    },
-    {
-     "titel": "\"Muita humildade e pezinho bem no chão\"",
-     "url": "https://tvi.iol.pt/noticias/videos/muita-humildade-e-pezinho-bem-no-chao/6b3449ed0cf26fcef58ba1b7",
-     "quelle": "TVI"
-    },
-    {
-     "titel": "Dahl falhou e Zalazar fuzilou baliza de Trubin: assim foi o golo inaugural do Sporting",
-     "url": "https://www.record.pt/multimedia/videos/detalhe/dahl-falhou-e-zalazar-fuzilou-baliza-de-trubin-assim-foi-o-golo-inaugural-do-sporting",
-     "quelle": "Record"
+     "titel": "Imp­fun­gen in Apo­the­ken: Wer das An­ge­bot nut­zen kann",
+     "url": "https://www.rheinpfalz.de/lokal/kreis-kaiserslautern_artikel,-impfungen-in-apotheken-wer-das-angebot-nutzen-kann-_arid,5962426.html",
+     "quelle": "Die Rheinpfalz"
     }
    ]
   }
@@ -5229,6 +5245,116 @@
       "titel": "'Águias' engolem 'leões'. Benfica termina 2026 com 'inferno' na Luz",
       "url": "https://www.cmjornal.pt/desporto/futebol/detalhe/ja-ha-onzes-do-benfica-e-sporting-para-o-derbi-desta-noite",
       "quelle": "Correio da Manhã"
+     }
+    ]
+   },
+   "feu": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "\"On veut se relever et avancer \" : leur menuiserie ravagée par le feu, deux artisans basques portés par une formidable vague de solidarité",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/pyrenees-atlantiques/bayonne/on-veut-se-relever-et-avancer-leur-menuiserie-ravagee-par-le-feu-deux-artisans-basques-portes-par-une-formidable-vague-de-solidarite-3473126.html",
+      "quelle": "France 3 Régions"
+     }
+    ]
+   },
+   "der bergdoktor": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Der „Bergdoktor“: Die Sendetermine für die neuen Folgen ab Dezember",
+      "url": "https://www.stern.de/kultur/tv/der--bergdoktor---alle-neuen-folgen---sendetermine-im-ueberblick-38698114.html",
+      "quelle": "STERN.de"
+     }
+    ]
+   },
+   "adliswil": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Adliswil: Brand gelöscht – Drogen gefunden",
+      "url": "https://www.zh.ch/de/news-uebersicht/medienmitteilungen/2026/12/261230f_adliswil_brand.html",
+      "quelle": "Kanton Zürich"
+     }
+    ]
+   },
+   "aargau": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Explosionen und Schüsse: Spur der Gen-Z-Mafia führt ins Aargau",
+      "url": "https://www.20min.ch/story/gen-z-mafia-explosionen-schuesse-spur-fuehrt-ins-aargau-103693292",
+      "quelle": "20 Minuten"
+     }
+    ]
+   },
+   "mobiliar": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Das Kundenportal der Mobiliar ist seit 3 Wochen offline – das sagt die Versicherung",
+      "url": "https://www.watson.ch/schweiz/digital/786504144-cyberangriff-auf-mobiliar-schlimmer-als-befuerchtet-700-000-kunden-betroffen",
+      "quelle": "Watson"
+     }
+    ]
+   },
+   "wallis": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Norman Eugene \"Gene\" Wallis Obituary Dec 23, 2026",
+      "url": "https://www.wichmannfuneralhomes.com/obituaries/norman-wallis",
+      "quelle": "Wichmann Funeral Homes"
+     }
+    ]
+   },
+   "michael van gerwen": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "World Darts Championship: Michael van Gerwen drops out of world's 16 after shock third-round exit at Alexandra Palace",
+      "url": "https://www.skysports.com/darts/live-blog/13627295/world-darts-championship-live-latest-scores-highlights-with-michael-van-gerwen-beau-greaves-and-luke-littler-in-action-at-alexandra-palace",
+      "quelle": "Sky Sports"
+     }
+    ]
+   },
+   "actualité": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "SolidaritéS lance un candidat à la succession de Laurent Favre",
+      "url": "https://www.swissinfo.ch/fre/solidarit%C3%A9s-lance-un-candidat-%C3%A0-la-succession-de-laurent-favre/92614388",
+      "quelle": "SWI swissinfo.ch"
+     }
+    ]
+   },
+   "grindelwald": {
+    "traffic": 10000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«Erste Leute beginnen zu drängeln, man ist genervt»",
+      "url": "https://www.blick.ch/wirtschaft/volle-pisten-waehrend-hochsaison-kommt-es-erneut-zum-mega-chaos/p0nccse",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "impfung": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Impfung, Säule 3a, Serafe: Die wichtigsten Neuerungen 2027",
+      "url": "https://www.srf.ch/sendungen/kassensturz-espresso/espresso/neues-jahr-neue-regeln-impfungen-schwangerschaft-saeule-3a-das-aendert-sich-2027",
+      "quelle": "SRF"
      }
     ]
    }
