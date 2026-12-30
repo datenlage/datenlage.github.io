@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2006,
+ "naechstes_jahr": 2005,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -74,7 +74,12 @@
   "2008: Grenzfall Genève, Bahngeleise beim Bahnhof (06./07.12.2008, Freispruch des Angeklagten) – siehe Issue #22",
   "2007: Erste Recherche abgeschlossen, aber stark lückenhaft – nur 5 vollendete Tötungen (3 Femizide, 2 mögliche) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet (Ausnahme: La Chaux-de-Fonds NE, 06.01.2008, als r2008-08 nachgetragen). Keine nationale PKS für 2007. Kapo BE 2007: 15 Tötungsdelikte inkl. Versuche (Biel 4, Thun 2, Bern 2, je 1 Konolfingen, Seftigen, Aarwangen, Büren) – nur Biel identifiziert. Sicher lückenhaft: ZH (ausser Höngg), BE, AG/SO/BS/BL/LU, SG/TG/GR, TI, VS/FR/JU, GE (ausser Vernier). Archive von Le Temps, Tamedia, 20min, Blick (alt), Tagblatt, Berner Zeitung und zentralplus waren nicht abrufbar; L'Express/L'Impartial 2007 liegt als PDF auf doc.rero.ch (Durchsicht möglich)",
   "2007: Waadt – Fälle aus der Polizei-Bilanz 2007 (Lausanne 16.11., Ehemann erschoss Ehefrau und sich [Romanel?/Riex 09.07.?], Morges 28.04., Yverdon 07.04.) nicht eingetragen, da Ort/Datum im PDF nicht sicher zuzuordnen – siehe Issue #23",
-  "2007: Verfahrensstand prüfen – Biel BE (12.09.2007, Ehefrau und Bekannter erstochen: Urteil?), Zürich-Höngg (Rechtskraft Urteil 2009), Vernier GE (Rechtskraft für den Mann)"
+  "2007: Verfahrensstand prüfen – Biel BE (12.09.2007, Ehefrau und Bekannter erstochen: Urteil?), Zürich-Höngg (Rechtskraft Urteil 2009), Vernier GE (Rechtskraft für den Mann)",
+  "2006: Erste Recherche abgeschlossen, aber lückenhaft – 13 vollendete Tötungen (10 Femizide, 3 mögliche) und 1 Versuch erfasst. Viele Medienarchive (tdg, letemps, 20min, blick, CH-Media, rts) waren nicht abrufbar; laut swissinfo gab es bis Anfang Mai 2006 «mindestens sechs» Fälle, in denen ein Mann Frau/Partnerin und sich erschoss. Für 2006 gibt es keine nationale PKS (erst ab 2009). Die ältere offene Nachrecherche wurde in diesem Lauf nur stichprobenweise bearbeitet (ohne neuen Befund).",
+  "2006: Gemeinde fehlt – BE 04.02. (65-Jähriger erschoss todkranke Ehefrau), SG 06.02. (Ex-Freundin), GE 07.02., SZ 26.02., SO 18.04. (alle Täter-Suizid; Quelle nur swissinfo-Chronologie). Tipp: news.ch-Tagesarchiv (letztemeldungen/TT.MM.2006), RJB-Altarchiv (rjb.ch/rjb/actualite/nationale/000…)",
+  "2006: Datum prüfen – Saint-Imier BE (watson: 23.10.2006, Bote der Urschweiz: 22./23.06.2006; eingetragen 23.10.); Allschwil BL (Samstag Anfang Sept., eingetragen als 15.09. ungefähr); Biel 17.12. und Granges-Paccot FR 17.12. nur über Bote der Urschweiz belegt; Bern 10.06. (Versuch): ob die Ehefrau verletzt wurde, unklar",
+  "2006: Verfahrensstand prüfen – Vuisternens-devant-Romont FR (Berufung gegen 18 Jahre, Freiburger Kantonsgericht 2009/2010?); Allschwil BL (Cold Case, Zeugenaufruf 2022)",
+  "2006: Hinweise ohne Quelle/Datum – bz-Basel-Serie «zwischen 2001 und 2006 töteten in Basel mehrere Männer ihre Frauen» (nicht abrufbar); Le-Temps-Archivtitel ohne Datum: «Un drame de la jalousie, un mort à Vuadens», «Drame à Lutry: une jeune fille abattue», «Meurtre de Châtel-Saint-Denis», «Violence conjugale fatale à une Jurassienne», «Un meurtre familial à Porrentruy»; Emmen LU ca. 08.05.2006 (Frauenleiche aus der Kleinen Emme, Todesursache unbekannt); Vevey VD (Tat 24.12.2005, Leichen 04.01.2006 gefunden – gehört zu 2005)"
  ],
  "erledigt": [
   2026,
@@ -96,6 +101,7 @@
   2010,
   2009,
   2008,
-  2007
+  2007,
+  2006
  ]
 }
