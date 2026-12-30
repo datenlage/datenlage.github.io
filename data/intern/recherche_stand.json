@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2007,
+ "naechstes_jahr": 2006,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -71,7 +71,10 @@
   "2008: Erste Recherche abgeschlossen – 7 vollendete Tötungen (6 Femizide, 1 möglicher) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Für 2008 gibt es keine nationale PKS (erst ab 2009); laut Waadtländer Bericht (Jaquier 2009) 2008 im Kanton VD keine vollendete, aber 4 versuchte Tötungen im häuslichen Bereich (nicht identifiziert); Tessiner Polizeibericht 2008 nennt 3 Tötungsdelikte, keines mit weiblichem Opfer. Sicher lückenhaft: Versuche (alle Kantone), ZH, BE (ausser Köniz), AG/SO/BS/BL, GE/NE/JU/VS, TG/GR/SH/ZG. Archive von Tamedia, 20min, CH Media, Tagblatt, Le Temps, RTS, Nouvelliste und news.ch waren nicht abrufbar (news.ch-Titel ohne Inhalt: «Kurde erdrosselt Ehefrau mit Fönkabel», ID 317682, Ort unklar). Le Nouvelliste 2008 ist als PDF auf doc.rero.ch vollständig vorhanden – Durchsicht möglich",
   "2008: Genaue Daten/Angaben fehlen – Reussbühl LU (nur «November 2008», Alter des Opfers unbekannt), Genève/Pâquis (nur «Mai 2008»)",
   "2008: Verfahrensstand prüfen – Muotathal SZ (Urteil Kantonsgericht Schwyz 2010 nach Berufung?), Oberriet SG (Bundesgericht nach KG 2013?), Genève/Pâquis (Berufung?)",
-  "2008: Grenzfall Genève, Bahngeleise beim Bahnhof (06./07.12.2008, Freispruch des Angeklagten) – siehe Issue #22"
+  "2008: Grenzfall Genève, Bahngeleise beim Bahnhof (06./07.12.2008, Freispruch des Angeklagten) – siehe Issue #22",
+  "2007: Erste Recherche abgeschlossen, aber stark lückenhaft – nur 5 vollendete Tötungen (3 Femizide, 2 mögliche) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet (Ausnahme: La Chaux-de-Fonds NE, 06.01.2008, als r2008-08 nachgetragen). Keine nationale PKS für 2007. Kapo BE 2007: 15 Tötungsdelikte inkl. Versuche (Biel 4, Thun 2, Bern 2, je 1 Konolfingen, Seftigen, Aarwangen, Büren) – nur Biel identifiziert. Sicher lückenhaft: ZH (ausser Höngg), BE, AG/SO/BS/BL/LU, SG/TG/GR, TI, VS/FR/JU, GE (ausser Vernier). Archive von Le Temps, Tamedia, 20min, Blick (alt), Tagblatt, Berner Zeitung und zentralplus waren nicht abrufbar; L'Express/L'Impartial 2007 liegt als PDF auf doc.rero.ch (Durchsicht möglich)",
+  "2007: Waadt – Fälle aus der Polizei-Bilanz 2007 (Lausanne 16.11., Ehemann erschoss Ehefrau und sich [Romanel?/Riex 09.07.?], Morges 28.04., Yverdon 07.04.) nicht eingetragen, da Ort/Datum im PDF nicht sicher zuzuordnen – siehe Issue #23",
+  "2007: Verfahrensstand prüfen – Biel BE (12.09.2007, Ehefrau und Bekannter erstochen: Urteil?), Zürich-Höngg (Rechtskraft Urteil 2009), Vernier GE (Rechtskraft für den Mann)"
  ],
  "erledigt": [
   2026,
@@ -92,6 +95,7 @@
   2011,
   2010,
   2009,
-  2008
+  2008,
+  2007
  ]
 }
