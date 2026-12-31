@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2004,
+ "naechstes_jahr": 2003,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -83,7 +83,10 @@
   "2005: Erste Recherche abgeschlossen, aber lückenhaft – 9 vollendete Tötungen (8 Femizide, 1 möglicher; 15 getötete Frauen/Mädchen, da Muri, Islisberg, La Chaux-de-Fonds, Ermatingen und Vevey mehrere weibliche Opfer) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Keine nationale PKS für 2005. Lücken v. a. ZH, BS/BL, GE, TI, FR, VS, LU und alle Versuche; viele Archive (news.ch, 20min, Le Temps, CH-Media, arcinfo) waren nicht abrufbar",
   "2005: Gemeinde fehlt – SZ 07.06.2005 (59-Jähriger tötete Ehefrau mit Küchenmesser und sich selbst; Quelle nur swissinfo-Chronologie 5160566)",
   "2005: Hinweise ohne Inhalt – news.ch «Frauenkappelen-Mordfall: Teilgeständnis» (ID 215983, vermutlich Mitte 2005), «Gericht spricht Angeklagten nach Mord in Flawil frei» (223850), «Leiche in der K.E.Z.O. entsorgt» (228882), «Erneut Familiendrama mit zwei Toten» (214761) – alle nicht abrufbar; Opfer/Tatjahr prüfen",
-  "2005: Verfahrensstand prüfen – Wartau/Weite SG (Bundesgericht nach KG 2012?), Niederhünigen BE (Urteil?), Noville VD (Urteil?), Lausanne/Morrens VD (Urteil?); Geschlecht der getöteten Stiefkinder in Wartau und des Säuglings in Niederhünigen unbekannt"
+  "2005: Verfahrensstand prüfen – Wartau/Weite SG (Bundesgericht nach KG 2012?), Niederhünigen BE (Urteil?), Noville VD (Urteil?), Lausanne/Morrens VD (Urteil?); Geschlecht der getöteten Stiefkinder in Wartau und des Säuglings in Niederhünigen unbekannt",
+  "2004: Erste Recherche abgeschlossen, aber stark lückenhaft – 9 vollendete Tötungen (8 Femizide, 1 möglicher; 12 getötete Frauen/Mädchen, da Escholzmatt 2 und Lenk 3 weibliche Opfer) erfasst, kein Versuch gefunden. Hauptquelle waren die Tagesarchive von news.ch (letztemeldungen/TT.MM.2004), aber nur rund 40 Tagesseiten waren über die Suche erreichbar; Le Temps, Berner Zeitung, 20min und news.ch-Artikelseiten waren nicht abrufbar. Laut swissinfo (29.03.2004) sterben jährlich rund 40 Frauen durch den Partner (andere Schätzung als BFS). Lücken v. a. Romandie, TI, ZH, AG und alle Versuche. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet",
+  "2004: Unklare Hinweise – Walenstadtberg SG, ca. Mitte März 2004 (Frau 54 getötet, Täterschaft unbekannt; news.ch 19.03.2004); Thalwil ZH, ca. Aug. 2004 (news.ch-Titel «Mörder von Thalwil hat psychische Probleme», ID 187949 – Opfer unbekannt); «Mordfall Brigitte Didier vor Gericht» (news.ch 191500, Tatjahr/Ort?); Frauenkappelen BE (Teilgeständnis 2005, Tatjahr?)",
+  "2004: Fehlende Angaben/Verfahrensstand – Lenk BE (Alter von Ehefrau und Töchtern, Datum 14. oder 15.07.), Escholzmatt LU (Alter der Ehefrau), Bischofszell/Leutswil TG (Urteil?), Magliaso TI (Urteil/Massnahme?), Basel Marktplatz (Jahr und Rechtskraft des Urteils, 20 Jahre), Erschmatt VS (Alter der Tochter, zweite Quelle)"
  ],
  "erledigt": [
   2026,
@@ -107,6 +110,7 @@
   2008,
   2007,
   2006,
-  2005
+  2005,
+  2004
  ]
 }
