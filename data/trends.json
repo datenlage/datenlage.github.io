@@ -1,233 +1,233 @@
 {
- "aktualisiert": "2026-12-31T01:08:03+00:00",
+ "aktualisiert": "2026-12-31T09:35:07+00:00",
  "aktuell": [
   {
-   "begriff": "liverpool",
+   "begriff": "radio télévision suisse",
    "traffic": 500,
    "traffic_text": "500+",
-   "seit": "Wed, 30 Dec 2026 16:20:00 -0800",
+   "seit": "Thu, 31 Dec 2026 01:00:00 -0800",
    "news": [
     {
-     "titel": "Aston Villa 2-5 Liverpool: Premier League – as it happened",
-     "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates",
-     "quelle": "The Guardian"
+     "titel": "Crans-Montana: Hommage émouvant un an après l'incendie tragique",
+     "url": "https://www.lematin.ch/story/drame-de-crans-montana-le-31-on-sera-la-et-on-va-faire-du-bruit-103694607",
+     "quelle": "Le Matin"
     },
     {
-     "titel": "Zion Suzuki jokes about corner chaos: 'That's really not football, nothing I could do about the yellow card'",
-     "url": "https://m.dongqiudi.com/en/article/100105779",
-     "quelle": "懂球帝"
+     "titel": "«Quand on a vécu un truc pareil, on chérit dix fois plus chaque moment»: Mélanie, brûlée à Crans-Montana, incarne la résilience",
+     "url": "https://www.letemps.ch/suisse/valais/quand-on-a-vecu-un-truc-pareil-on-cherit-dix-fois-plus-chaque-moment-melanie-brulee-a-crans-montana-incarne-la-resilience",
+     "quelle": "Le Temps"
     },
     {
-     "titel": "Premier League News Today: Chelsea slammed, Arsenal top",
-     "url": "https://dave.sport/news/premier-league-news-today-23-december-2026/",
-     "quelle": "Dave.Sport"
+     "titel": "Rétrospective 2026 : l'année en Suisse et dans le monde",
+     "url": "https://www.rts.ch/info/monde/2026/grand-format/retrospective-2026-l-annee-en-suisse-et-dans-le-monde-29454641.html",
+     "quelle": "rts.ch"
     }
    ]
   },
   {
-   "begriff": "réveillon du nouvel an",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Wed, 30 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "titel": "\"Mettez-vous à la place des victimes\" : à Béziers, Agde et Pézenas, policiers et gendarmes traquent aussi les cambrioleurs le soir du Réveillon",
-     "url": "https://www.midilibre.fr/2026/12/30/mettez-vous-a-la-place-des-victimes-a-beziers-agde-et-pezenas-policiers-et-gendarmes-traquent-aussi-les-cambrioleurs-le-soir-du-reveillon-13725033.php",
-     "quelle": "Midi Libre"
-    },
-    {
-     "titel": "Fêtes de fin d'année : pétards, feux d’artifice et vente de carburants interdits jusqu’au 4 janvier en Martinique",
-     "url": "https://la1ere.franceinfo.fr/martinique/fetes-de-fin-d-annee-petards-feux-d-artifice-et-vente-de-carburants-interdits-jusqu-au-4-janvier-en-martinique-1771979.html",
-     "quelle": "Outre-mer La 1ère"
-    },
-    {
-     "titel": "Vaucluse. Tuning et running : les rassemblements interdits le 31 décembre sur les routes du Ventoux",
-     "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/29/tuning-et-running-les-rassemblements-interdits-le-31-decembre-sur-les-routes-du-ventoux",
-     "quelle": "Le Dauphiné Libéré"
-    }
-   ]
-  },
-  {
-   "begriff": "new year's eve",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Wed, 30 Dec 2026 15:30:00 -0800",
-   "news": [
-    {
-     "titel": "State by state: Australia’s national New Year’s Eve forecast brings heatwaves, storms and fire dangers",
-     "url": "https://7news.com.au/news/state-by-state-australias-national-new-years-eve-forecast-brings-heatwaves-storms-and-fire-dangers-c-23351883",
-     "quelle": "7NEWS"
-    },
-    {
-     "titel": "‘It’s not looking too good’: Thunderstorms for Brisbane on sweltering New Year’s Eve",
-     "url": "https://www.brisbanetimes.com.au/national/queensland/it-s-not-looking-too-good-thunderstorms-for-brisbane-on-sweltering-new-year-s-eve-20261231-p61pgt.html",
-     "quelle": "Brisbane Times"
-    },
-    {
-     "titel": "Australia New Year’s Eve Fireworks: Times for Every Capital and Sydney’s Rain Outlook",
-     "url": "https://aroundprague.cz/en/news/world/australia-new-years-eve-fireworks-times-for-every-capital-and-sydneys-rain",
-     "quelle": "Around Prague"
-    }
-   ]
-  },
-  {
-   "begriff": "silvester",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Wed, 30 Dec 2026 15:20:00 -0800",
-   "news": [
-    {
-     "titel": "Feuerwerk an Silvester: Hier darf man in Basel und Umgebung noch böllern",
-     "url": "https://www.bazonline.ch/feuerwerk-basel-was-an-silvester-erlaubt-ist-796345321403",
-     "quelle": "Basler Zeitung"
-    },
-    {
-     "titel": "Feuerwerksverbot: Verkäufer in Frick hoffen auf letzte starke Geschäfte",
-     "url": "https://www.aargauerzeitung.ch/aargau/fricktal/frick-und-rheinfelden-feuerwerk-vor-dem-verbotsende-ld.4290690",
-     "quelle": "Aargauer Zeitung"
-    },
-    {
-     "titel": "Umfrage in Basel vor letztem Silvester vor dem Feuerwerksverbot",
-     "url": "https://www.bzbasel.ch/basel/basel-stadt/umfrage-in-basel-vor-letztem-silvester-vor-dem-feuerwerksverbot-ld.4291389",
-     "quelle": "bz Basel"
-    }
-   ]
-  },
-  {
-   "begriff": "johan manzambi",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 30 Dec 2026 15:00:00 -0800",
-   "news": [
-    {
-     "titel": "Imagine Him And Isak: Liverpool Eyeing Move to Sign 'Superstar' for Andoni Iraola",
-     "url": "https://www.givemesport.com/liverpool-eye-aston-villa-manzambi-isak-partnership/",
-     "quelle": "GiveMeSport"
-    },
-    {
-     "titel": "Arsenal hold preliminary talks to sign Johan Manzambi",
-     "url": "https://thehardtackle.com/transfer-news/2026/12/30/arsenal-hold-preliminary-talks-to-sign-johan-manzambi/",
-     "quelle": "TheHardTackle.com"
-    },
-    {
-     "titel": "Transfer news LIVE: Arsenal launch shock move; Chelsea bids confirmed",
-     "url": "https://www.standard.co.uk/sport/football/transfer-news-live-arsenal-fc-man-utd-chelsea-liverpool-manzambi-stones-nguessan-b1310010.html?page=19",
-     "quelle": "London Evening Standard"
-    }
-   ]
-  },
-  {
-   "begriff": "matran",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 30 Dec 2026 14:40:00 -0800",
-   "news": [
-    {
-     "titel": "Un père et sa fille blessés dans un accident sur l’autoroute A12. Leur voiture a percuté un autre véhicule avant de faire plusieurs tonneaux",
-     "url": "https://www.laliberte.ch/articles/regions/sarine/un-grave-accident-de-la-circulation-a-eu-lieu-sur-l-a-12-1516073",
-     "quelle": "La Liberté"
-    },
-    {
-     "titel": "Accident sur l’A12: au moins deux blessés, la Rega mobilisée",
-     "url": "https://frapp.ch/fr/articles/stories/accident-sur-la12-au-moins-deux-blesses-la-rega-mobilisee",
-     "quelle": "Frapp"
-    },
-    {
-     "titel": "Collision sur l’autoroute A12 à Matran: deux blessés",
-     "url": "https://www.swissinfo.ch/fre/collision-sur-l%27autoroute-a12-%C3%A0-matran%3A-deux-bless%C3%A9s/92616582",
-     "quelle": "SWI swissinfo.ch"
-    }
-   ]
-  },
-  {
-   "begriff": "lotto",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 30 Dec 2026 14:20:00 -0800",
-   "news": [
-    {
-     "titel": "$161,784 lotto ticket sold in San Leandro",
-     "url": "https://www.eastbaytimes.com/2026/12/30/161784-lotto-ticket-sold-in-san-leandro/",
-     "quelle": "East Bay Times"
-    },
-    {
-     "titel": "Catering suppliers scoop life-changing £1m lottery win",
-     "url": "https://www.bbc.com/news/articles/cq5yy019jepdo",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "10 catering colleagues in Gloucester scoop £1 million Lotto win",
-     "url": "https://sg.news.yahoo.com/10-catering-colleagues-gloucester-scoop-141551576.html",
-     "quelle": "Yahoo News Singapore"
-    }
-   ]
-  },
-  {
-   "begriff": "florian silbereisen",
+   "begriff": "schweizer radio und fernsehen",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Wed, 30 Dec 2026 14:20:00 -0800",
+   "seit": "Thu, 31 Dec 2026 01:00:00 -0800",
    "news": [
     {
-     "titel": "Show bei ARD, ORF und SRF: Silbereisen begrüßt 2027 mit diesen Gästen",
-     "url": "https://www.zeit.de/news/2026-12/29/silbereisen-begruesst-2027-mit-diesen-gaesten",
+     "titel": "Der etwas andere Rückblick: Das sind die Bilder des Jahres 2026",
+     "url": "https://www.srf.ch/news/gesellschaft/der-etwas-andere-rueckblick-das-sind-die-bilder-des-jahres-2026",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Was das Jahr 2026 besonders machte: ein Rückblick in Bildern",
+     "url": "https://www.nzz.ch/fotografie/diese-bilder-sind-im-jahr-2026-aufgefallen-ld.1918906",
+     "quelle": "NZZ"
+    },
+    {
+     "titel": "Jahresrückblick: Unfälle, Hitze, Emotionen",
+     "url": "https://ooe.orf.at/stories/3385489/",
+     "quelle": "ooe.ORF.at"
+    }
+   ]
+  },
+  {
+   "begriff": "datendiebstahl",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 31 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "titel": "Lausanne bestätigt Datendiebstahl und wird erpresst",
+     "url": "https://www.watson.ch/schweiz/digital/851931777-lausanne-bestaetigt-datendiebstahl-und-wird-erpresst",
+     "quelle": "Watson"
+    },
+    {
+     "titel": "Auch «Le Temps» wurde Opfer eines Cyberangriffs",
+     "url": "https://www.letemps.ch/de/cyber/cybersicherheit/auch-le-temps-wurde-opfer-eines-cyberangriffs",
+     "quelle": "Le Temps"
+    },
+    {
+     "titel": "Ticker zur Cybersicherheit: Kantone und Unternehmen sollen Online-Systeme über die Festtage abschalten",
+     "url": "https://www.tagesanzeiger.ch/hackerangriffe-treffen-zahlreiche-schweizer-unternehmen-1-974523856363/2",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "matthieu bailet",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 31 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "titel": "Lindsey Vonn Panics Watching Boyfriend Matthieu Bailet Charge Down Ski Slope Days After His Crash",
+     "url": "https://people.com/lindsey-vonn-panics-watching-boyfriend-matthieu-bailet-charge-down-ski-slope-12428495",
+     "quelle": "People.com"
+    },
+    {
+     "titel": "Lindsey Vonn kisses boyfriend at ski event weeks after cancer surgery",
+     "url": "https://nypost.com/2026/12/30/sports/lindsey-vonn-kisses-boyfriend-at-ski-event-weeks-after-cancer-surgery/",
+     "quelle": "New York Post"
+    },
+    {
+     "titel": "Lindsey Vonn kisses new boyfriend at ski event in Italy as Olympic icon continues recovery from crash & cancer surgery",
+     "url": "https://www.the-sun.com/sport/17512697/lindsey-vonn-kisses-boyfriend-matthieu-bailet-ski-italy-olympic/",
+     "quelle": "The Sun"
+    }
+   ]
+  },
+  {
+   "begriff": "happy new year",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 31 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "titel": "Happy New Year from the invidis team",
+     "url": "https://invidis.com/news/2026/12/happy-new-year-from-the-invidis-team/",
+     "quelle": "Sixteen:Nine"
+    },
+    {
+     "titel": "Happy New Year! GameDev Reports stats of 2026 🎄",
+     "url": "https://gamedevreports.substack.com/p/happy-new-year-gamedev-reports-stats-d23",
+     "quelle": "Substack"
+    },
+    {
+     "titel": "HAPPY NEW YEAR",
+     "url": "https://www.pioneertribune.com/articles/happy-new-year-2/",
+     "quelle": "Pioneer Tribune"
+    }
+   ]
+  },
+  {
+   "begriff": "attore",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Thu, 31 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "titel": "Luca Melucci: «Se inizi a vederti da fuori mentre reciti c’è un problema»",
+     "url": "https://www.iconmagazine.it/people-interviste/luca-melucci-attore/",
+     "quelle": "Iconmagazine"
+    },
+    {
+     "titel": "PIEDIMONTE MATESE, A GENNAIO NELLA BOTTEGA DELL'ART'ATTORE CON FRANCIONE",
+     "url": "https://www.casertasera.com/2026/12/31/piedimonte-matese-a-gennaio-nella-bottega-dellartattore-con-francione/",
+     "quelle": "Casertasera"
+    },
+    {
+     "titel": "Il docufilm su Gianni Cavina, attore prediletto di Pupi Avati, ha un'anima cesenate: lo produce Maurizio Paganelli",
+     "url": "https://www.cesenatoday.it/attualita/il-docufilm-su-gianni-cavina-attore-prediletto-di-pupi-avati-ha-un-anima-cesenate-lo-produce-maurizio-paganelli.html",
+     "quelle": "CesenaToday"
+    }
+   ]
+  },
+  {
+   "begriff": "eishockey",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 31 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "titel": "Nach Out am Spengler Cup - Der Absturz des HC Davos",
+     "url": "https://www.srf.ch/sport/eishockey/spengler-cup/nach-out-am-spengler-cup-der-absturz-des-hc-davos",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Spengler Cup: Davos scheidet früh aus dem Turnier",
+     "url": "https://www.hcd.ch/de/news/spengler-cup-davos-scheidet-frueh-aus-dem-turnier",
+     "quelle": "HCD"
+    },
+    {
+     "titel": "«Es ist frustrierend»: HCD verliert auch das dritte Spiel und scheidet als erstes Team aus",
+     "url": "https://www.watson.ch/sport/eishockey/614689455-spengler-cup-davos-verliert-gegen-ilves-tampere-und-scheidet-aus",
+     "quelle": "Watson"
+    }
+   ]
+  },
+  {
+   "begriff": "ernesto colnago",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "titel": "L'ORA DEL PASTO. QUELL'AUTOCENSURA DI ERNESTO COLNAGO",
+     "url": "https://www.tuttobiciweb.it/article/2026/12/29/1798496684/ernesto-colnago-storia-del-ciclismo-biciclette-artigianato-italiano",
+     "quelle": "tuttobiciweb"
+    },
+    {
+     "titel": "Il coraggio di innovare: le idee ci sono basta crederci",
+     "url": "https://www.corriere.it/opinioni/26_dicembre_30/il-coraggio-di-innovare-le-idee-ci-sono-basta-crederci-3e85577a-b54e-490e-9ba5-ed4ec057exlk.shtml",
+     "quelle": "Corriere della Sera"
+    },
+    {
+     "titel": "Tg Sport - 30/12/2026 -",
+     "url": "https://www.supertvoristano.it/tg-sport-30-12-2026/",
+     "quelle": "aristanis tv"
+    }
+   ]
+  },
+  {
+   "begriff": "autobahn",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Wed, 30 Dec 2026 23:50:00 -0800",
+   "news": [
+    {
+     "titel": "Gefährlicher Böllerwurf: Jugendliche werfen Böller auf Autobahn",
+     "url": "https://www.zeit.de/news/2026-12/31/jugendliche-werfen-boeller-auf-autobahn",
      "quelle": "DIE ZEIT"
     },
     {
-     "titel": "„Silvester-Schlagerbooom“: Andy Borg stellt Florian Silbereisen eine Bedingung",
-     "url": "https://www.focus.de/kultur/kino-tv/silvester-schlagerbooom-andy-borg-stellt-florian-silbereisen-eine-bedingung_6324666c-e8ad-440a-b1b1-adfe2d954f4d.html",
-     "quelle": "FOCUS online"
-    },
-    {
-     "titel": "„Schlagerchampions“ 2027: Diese Stars sind dabei!",
-     "url": "https://www.tvmovie.de/news/schlagerchampions-2027-gaeste-florian-silbereisen-stars-bilder-steckbriefe-163418",
-     "quelle": "TV Movie"
-    }
-   ]
-  },
-  {
-   "begriff": "andrea bocelli",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Wed, 30 Dec 2026 14:10:00 -0800",
-   "news": [
-    {
-     "titel": "Andrea Bocelli sued by rental guests over $500K burglary at Tuscan villa",
-     "url": "https://www.nbcnews.com/news/us-news/andrea-bocelli-sued-rental-guests-500k-burglary-tuscan-villa-rcna616952",
-     "quelle": "NBC News"
-    },
-    {
-     "titel": "Andrea Bocelli's Italian Villa Guests Sue Over $500,000 Burglary",
-     "url": "https://www.tmz.com/2026/12/30/andrea-bocelli-sued-over-robbery-at-italian-villa/",
-     "quelle": "TMZ"
-    },
-    {
-     "titel": "Theft of Over 500,000 Euros from a Villa in Forte dei Marmi; American Lawyer Sues the Owner: Andrea Bocelli",
-     "url": "https://jen.jiji.com/partners/adnkronos/20261231KRONOS-202612121916194035_eng/",
-     "quelle": "jiji press"
-    }
-   ]
-  },
-  {
-   "begriff": "barbara schöneberger",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Wed, 30 Dec 2026 14:10:00 -0800",
-   "news": [
-    {
-     "titel": "Mit diesem berühmten Fußballfunktionär war Barbara Schöneberger früher liiert",
-     "url": "https://www.t-online.de/unterhaltung/stars/id_100396724/barbara-schoeneberger-das-ist-ihr-beruehmter-ex-freund.html",
-     "quelle": "T-Online"
-    },
-    {
-     "titel": "Vorschau: 2026 - Das Quiz • Der Jahresrückblick zum Mitraten und Mitspielen",
-     "url": "https://www.ardmediathek.de/tv-programm/6afebb388c2a1b8be2b54d19",
-     "quelle": "ARD Mediathek"
-    },
-    {
-     "titel": "Merz-Antwort bei „Tag des Lokaljournalismus“-Event wird Thema in ARD-Quiz – nur Silbereisen liegt richtig",
-     "url": "https://www.merkur.de/politik/merz-antwort-bei-tag-des-lokaljournalismus-event-wird-thema-in-ard-quiz-zr-94660113.html",
+     "titel": "Böller auf A73 geworfen und Tat gefilmt: Polizei stellt Jugendliche bei Meeder nahe Coburg",
+     "url": "https://www.merkur.de/bayern/boeller-von-a73-bruecke-auf-autos-geworfen-jugendliche-gefasst-94660321.html",
      "quelle": "Merkur.de"
+    },
+    {
+     "titel": "Teenager werfen Böller auf Autobahn in Franken - und filmen sich dabei",
+     "url": "https://www.nordbayern.de/polizeiberichte/teenager-werfen-boller-auf-a73-in-franken-und-filmen-sich-dabei-polizei-1.15411208",
+     "quelle": "Nordbayern"
+    }
+   ]
+  },
+  {
+   "begriff": "meteo suisse",
+   "traffic": 10000,
+   "traffic_text": "10000+",
+   "seit": "Wed, 30 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "titel": "Suisse romande: vent fort et neige abondante pour la Saint-Sylvestre",
+     "url": "https://www.lematin.ch/story/meteo-en-suisse-ca-risque-de-secouer-la-tempete-eric-s-invite-au-nouvel-an-103694249",
+     "quelle": "Le Matin"
+    },
+    {
+     "titel": "Tempête Eric en Suisse: vents violents et neige abondante pour le Nouvel An",
+     "url": "https://www.20min.ch/fr/story/meteo-la-tempete-eric-debarque-pour-nouvel-an-avec-des-vents-violents-103694312",
+     "quelle": "20 Minuten"
+    },
+    {
+     "titel": "Une tempête hivernale va balayer la Suisse dès Nouvel An",
+     "url": "https://www.blick.ch/fr/suisse/meteo-suisse-une-tempete-hivernale-va-balayer-la-suisse-des-nouvel-an/nwrq4p5",
+     "quelle": "Blick"
     }
    ]
   }
@@ -5577,6 +5577,116 @@
       "titel": "Mit diesem berühmten Fußballfunktionär war Barbara Schöneberger früher liiert",
       "url": "https://www.t-online.de/unterhaltung/stars/id_100396724/barbara-schoeneberger-das-ist-ihr-beruehmter-ex-freund.html",
       "quelle": "T-Online"
+     }
+    ]
+   },
+   "radio télévision suisse": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Crans-Montana: Hommage émouvant un an après l'incendie tragique",
+      "url": "https://www.lematin.ch/story/drame-de-crans-montana-le-31-on-sera-la-et-on-va-faire-du-bruit-103694607",
+      "quelle": "Le Matin"
+     }
+    ]
+   },
+   "schweizer radio und fernsehen": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Der etwas andere Rückblick: Das sind die Bilder des Jahres 2026",
+      "url": "https://www.srf.ch/news/gesellschaft/der-etwas-andere-rueckblick-das-sind-die-bilder-des-jahres-2026",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "datendiebstahl": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lausanne bestätigt Datendiebstahl und wird erpresst",
+      "url": "https://www.watson.ch/schweiz/digital/851931777-lausanne-bestaetigt-datendiebstahl-und-wird-erpresst",
+      "quelle": "Watson"
+     }
+    ]
+   },
+   "matthieu bailet": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lindsey Vonn Panics Watching Boyfriend Matthieu Bailet Charge Down Ski Slope Days After His Crash",
+      "url": "https://people.com/lindsey-vonn-panics-watching-boyfriend-matthieu-bailet-charge-down-ski-slope-12428495",
+      "quelle": "People.com"
+     }
+    ]
+   },
+   "happy new year": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Happy New Year from the invidis team",
+      "url": "https://invidis.com/news/2026/12/happy-new-year-from-the-invidis-team/",
+      "quelle": "Sixteen:Nine"
+     }
+    ]
+   },
+   "attore": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Luca Melucci: «Se inizi a vederti da fuori mentre reciti c’è un problema»",
+      "url": "https://www.iconmagazine.it/people-interviste/luca-melucci-attore/",
+      "quelle": "Iconmagazine"
+     }
+    ]
+   },
+   "eishockey": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nach Out am Spengler Cup - Der Absturz des HC Davos",
+      "url": "https://www.srf.ch/sport/eishockey/spengler-cup/nach-out-am-spengler-cup-der-absturz-des-hc-davos",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "ernesto colnago": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "L'ORA DEL PASTO. QUELL'AUTOCENSURA DI ERNESTO COLNAGO",
+      "url": "https://www.tuttobiciweb.it/article/2026/12/29/1798496684/ernesto-colnago-storia-del-ciclismo-biciclette-artigianato-italiano",
+      "quelle": "tuttobiciweb"
+     }
+    ]
+   },
+   "autobahn": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Gefährlicher Böllerwurf: Jugendliche werfen Böller auf Autobahn",
+      "url": "https://www.zeit.de/news/2026-12/31/jugendliche-werfen-boeller-auf-autobahn",
+      "quelle": "DIE ZEIT"
+     }
+    ]
+   },
+   "meteo suisse": {
+    "traffic": 10000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Suisse romande: vent fort et neige abondante pour la Saint-Sylvestre",
+      "url": "https://www.lematin.ch/story/meteo-en-suisse-ca-risque-de-secouer-la-tempete-eric-s-invite-au-nouvel-an-103694249",
+      "quelle": "Le Matin"
      }
     ]
    }
