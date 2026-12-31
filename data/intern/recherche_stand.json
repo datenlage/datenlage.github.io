@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2005,
+ "naechstes_jahr": 2004,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -79,7 +79,11 @@
   "2006: Gemeinde fehlt – BE 04.02. (65-Jähriger erschoss todkranke Ehefrau), SG 06.02. (Ex-Freundin), GE 07.02., SZ 26.02., SO 18.04. (alle Täter-Suizid; Quelle nur swissinfo-Chronologie). Tipp: news.ch-Tagesarchiv (letztemeldungen/TT.MM.2006), RJB-Altarchiv (rjb.ch/rjb/actualite/nationale/000…)",
   "2006: Datum prüfen – Saint-Imier BE (watson: 23.10.2006, Bote der Urschweiz: 22./23.06.2006; eingetragen 23.10.); Allschwil BL (Samstag Anfang Sept., eingetragen als 15.09. ungefähr); Biel 17.12. und Granges-Paccot FR 17.12. nur über Bote der Urschweiz belegt; Bern 10.06. (Versuch): ob die Ehefrau verletzt wurde, unklar",
   "2006: Verfahrensstand prüfen – Vuisternens-devant-Romont FR (Berufung gegen 18 Jahre, Freiburger Kantonsgericht 2009/2010?); Allschwil BL (Cold Case, Zeugenaufruf 2022)",
-  "2006: Hinweise ohne Quelle/Datum – bz-Basel-Serie «zwischen 2001 und 2006 töteten in Basel mehrere Männer ihre Frauen» (nicht abrufbar); Le-Temps-Archivtitel ohne Datum: «Un drame de la jalousie, un mort à Vuadens», «Drame à Lutry: une jeune fille abattue», «Meurtre de Châtel-Saint-Denis», «Violence conjugale fatale à une Jurassienne», «Un meurtre familial à Porrentruy»; Emmen LU ca. 08.05.2006 (Frauenleiche aus der Kleinen Emme, Todesursache unbekannt); Vevey VD (Tat 24.12.2005, Leichen 04.01.2006 gefunden – gehört zu 2005)"
+  "2006: Hinweise ohne Quelle/Datum – bz-Basel-Serie «zwischen 2001 und 2006 töteten in Basel mehrere Männer ihre Frauen» (nicht abrufbar); Le-Temps-Archivtitel ohne Datum: «Un drame de la jalousie, un mort à Vuadens», «Drame à Lutry: une jeune fille abattue», «Meurtre de Châtel-Saint-Denis», «Violence conjugale fatale à une Jurassienne», «Un meurtre familial à Porrentruy»; Emmen LU ca. 08.05.2006 (Frauenleiche aus der Kleinen Emme, Todesursache unbekannt); Vevey VD (Tat 24.12.2005, Leichen 04.01.2006 gefunden – gehört zu 2005)",
+  "2005: Erste Recherche abgeschlossen, aber lückenhaft – 9 vollendete Tötungen (8 Femizide, 1 möglicher; 15 getötete Frauen/Mädchen, da Muri, Islisberg, La Chaux-de-Fonds, Ermatingen und Vevey mehrere weibliche Opfer) erfasst, kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Keine nationale PKS für 2005. Lücken v. a. ZH, BS/BL, GE, TI, FR, VS, LU und alle Versuche; viele Archive (news.ch, 20min, Le Temps, CH-Media, arcinfo) waren nicht abrufbar",
+  "2005: Gemeinde fehlt – SZ 07.06.2005 (59-Jähriger tötete Ehefrau mit Küchenmesser und sich selbst; Quelle nur swissinfo-Chronologie 5160566)",
+  "2005: Hinweise ohne Inhalt – news.ch «Frauenkappelen-Mordfall: Teilgeständnis» (ID 215983, vermutlich Mitte 2005), «Gericht spricht Angeklagten nach Mord in Flawil frei» (223850), «Leiche in der K.E.Z.O. entsorgt» (228882), «Erneut Familiendrama mit zwei Toten» (214761) – alle nicht abrufbar; Opfer/Tatjahr prüfen",
+  "2005: Verfahrensstand prüfen – Wartau/Weite SG (Bundesgericht nach KG 2012?), Niederhünigen BE (Urteil?), Noville VD (Urteil?), Lausanne/Morrens VD (Urteil?); Geschlecht der getöteten Stiefkinder in Wartau und des Säuglings in Niederhünigen unbekannt"
  ],
  "erledigt": [
   2026,
@@ -102,6 +106,7 @@
   2009,
   2008,
   2007,
-  2006
+  2006,
+  2005
  ]
 }
