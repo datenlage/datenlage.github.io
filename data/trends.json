@@ -1,233 +1,233 @@
 {
- "aktualisiert": "2026-12-31T17:57:19+00:00",
+ "aktualisiert": "2026-12-31T23:42:45+00:00",
  "aktuell": [
   {
-   "begriff": "schweiz",
-   "traffic": 20000,
-   "traffic_text": "20000+",
-   "seit": "Thu, 31 Dec 2026 09:20:00 -0800",
+   "begriff": "roland kaiser",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 31 Dec 2026 15:30:00 -0800",
    "news": [
     {
-     "titel": "Wann Sturm Eric die Schweiz am härtesten trifft",
-     "url": "https://www.blick.ch/schweiz/gefahrenstufe-4-bund-warnt-vor-orkanboeen-von-bis-zu-160-kmh/vsgvzlf",
+     "titel": "Roland Kaiser lässt Schwarzenberg 2027 aus und plant 39 Konzerte",
+     "url": "https://ms-aktuell.de/welt/roland-kaiser-schwarzenberg-31-12-2026/",
+     "quelle": "Münster Aktuell"
+    },
+    {
+     "titel": "Schlagerstar Roland Kaiser sagt Konzert in Sachsen ab",
+     "url": "https://www.gmx.at/magazine/unterhaltung/musik/schlager/schlagerstar-roland-kaiser-konzert-sachsen-43095140",
+     "quelle": "GMX.AT"
+    },
+    {
+     "titel": "Bauvorhaben auf der Waldbühne Schwarzenberg geplant: Konzertsaison 2027 lässt es zu",
+     "url": "https://www.freiepresse.de/erzgebirge/schwarzenberg/bauvorhaben-auf-der-waldbuehne-schwarzenberg-geplant-konzertsaison-2027-laesst-es-zu-artikel14537559",
+     "quelle": "Freie Presse"
+    }
+   ]
+  },
+  {
+   "begriff": "new year's day",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 31 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "titel": "Avoid lobster, wear yellow panties on Jan. 1 for a lucky 2027",
+     "url": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
+     "quelle": "USA Today"
+    },
+    {
+     "titel": "13 Unlucky Foods You Should Avoid Eating on New Year's Day",
+     "url": "https://www.mentalfloss.com/food/unlucky-foods-avoid-eating-new-year-s-day",
+     "quelle": "Mental Floss"
+    },
+    {
+     "titel": "Is it bad luck to clean on New Year’s Day? The rules on hoovering, bins and washing your hair",
+     "url": "https://www.thepinknews.com/2026/12/31/is-it-bad-luck-to-clean-new-years-day-eve-superstition/",
+     "quelle": "PinkNews"
+    }
+   ]
+  },
+  {
+   "begriff": "capodanno",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Thu, 31 Dec 2026 15:20:00 -0800",
+   "news": [
+    {
+     "titel": "La tempesta Eric provoca un inizio d’anno turbolento al Nord",
+     "url": "https://www.meteosvizzera.admin.ch/chi-siamo/meteosvizzera-blog/it/2026/12/latempestaericprovocauninizioannoturbolentoalnord.html",
+     "quelle": "MeteoSvizzera"
+    },
+    {
+     "titel": "La tempesta Eric spazzerà la Svizzera: venti violenti e abbondanti nevicate sono attesi fino a sabato",
+     "url": "https://www.letemps.ch/it/svizzera/la-tempesta-eric-spazzera-la-svizzera-venti-violenti-e-abbondanti-nevicate-sono-attesi-fino-a-sabato",
+     "quelle": "Le Temps"
+    },
+    {
+     "titel": "«Eric» apre il 2027: raffiche fino a 160 all'ora e neve anche in pianura",
+     "url": "https://www.cdt.ch/news/eric-apre-il-2027-raffiche-fino-a-160-allora-e-neve-anche-in-pianura-448555",
+     "quelle": "Corriere del Ticino"
+    }
+   ]
+  },
+  {
+   "begriff": "neujahr",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Thu, 31 Dec 2026 15:10:00 -0800",
+   "news": [
+    {
+     "titel": "Silvesterticker - Happy New Year! Europa startet ins 2027",
+     "url": "https://www.srf.ch/news/schweiz/silvesterticker-happy-new-year-europa-startet-ins-2027",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Jahreswechsel: Hier feiert die Welt bereits Neujahr",
+     "url": "https://www.blick.ch/ausland/jahreswechsel-hier-feiert-die-welt-bereits-neujahr/tmeew2z",
      "quelle": "Blick"
     },
     {
-     "titel": "Windiger Jahreswechsel - Sturmtief «Eric» – was kommt in den nächsten Tagen auf uns zu?",
-     "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-in-den-naechsten-tagen-auf-uns-zu",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Zahlreiche Skilifte im Berner Oberland geschlossen, Behörden warnen vor sehr starkem Sturm",
-     "url": "https://www.bernerzeitung.ch/sturmwind-an-silvester-skilifte-im-berner-oberland-zu-142579496914",
-     "quelle": "Berner Zeitung"
+     "titel": "Silvester: Die Welt feiert in das neue Jahr",
+     "url": "https://orf.at/stories/3452507/",
+     "quelle": "ORF"
     }
    ]
   },
   {
-   "begriff": "mémorial",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Thu, 31 Dec 2026 09:10:00 -0800",
+   "begriff": "jour de l'an",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Thu, 31 Dec 2026 15:10:00 -0800",
    "news": [
     {
-     "titel": "Crans-Montana : le chef des pompiers démissionne un an après l'incendie",
-     "url": "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-le-chef-des-pompiers-demissionne-un-an-apres-l-incendie-29463376.html",
+     "titel": "Nouvel An 2027 : le monde bascule dans la nouvelle année",
+     "url": "https://www.rts.ch/info/monde/2026/article/nouvel-an-2027-le-monde-bascule-dans-la-nouvelle-annee-29463534.html",
      "quelle": "rts.ch"
     },
     {
-     "titel": "Crans-Montana rend hommage aux victimes du Constellation",
-     "url": "https://www.rfj.ch/rfj/Actualite/Region/20261231-Crans-Montana-rend-hommage-aux-victimes-du-Constellation.html",
-     "quelle": "RFJ"
-    },
-    {
-     "titel": "\"On ne peut plus rien nous rendre\" : un an après la mort de Léo dans l'incendie de Crans-Montana, l'impossible deuil de ses parents",
-     "url": "https://www.franceinfo.fr/faits-divers/incendie-dans-un-bar-de-crans-montana-en-suisse/on-ne-peut-plus-rien-nous-rendre-un-an-apres-la-mort-de-leo-dans-l-incendie-de-crans-montana-l-impossible-deuil-de-ses-parents_8331675.html",
-     "quelle": "franceinfo"
-    }
-   ]
-  },
-  {
-   "begriff": "feuerwerksverbot schweiz",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Thu, 31 Dec 2026 08:20:00 -0800",
-   "news": [
-    {
-     "titel": "Du willst an Silvester böllern? Diese Regeln gelten",
-     "url": "https://www.beobachter.ch/gesetze-recht/hier-durfen-sie-noch-feuerwerk-zunden-994525",
-     "quelle": "Beobachter"
-    },
-    {
-     "titel": "Trotz Feuerwerksinitiative: Silvesterverkauf läuft gut",
-     "url": "https://www.srf.ch/news/schweiz/knaller-und-raketen-feuerwerksinitiative-drohendes-verbot-kurbelt-verkauf-an",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Feuerwerksverbot in der Schweiz: Ausland reagiert mit Begeisterung",
-     "url": "https://www.20min.ch/story/feuerwerksverbot-richtig-neidisch-im-ausland-wird-die-schweiz-gefeiert-103693720",
-     "quelle": "20 Minuten"
-    }
-   ]
-  },
-  {
-   "begriff": "feuerwerk zürich",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Thu, 31 Dec 2026 08:20:00 -0800",
-   "news": [
-    {
-     "titel": "Alles Wichtige zum Silvesterfeuerwerk in Zürich",
-     "url": "https://www.tagesanzeiger.ch/silvesterfeuerwerk-zuerich-die-wichtigsten-infos-840672995411",
-     "quelle": "Tages-Anzeiger"
-    },
-    {
-     "titel": "Raketen für (fast) alle: Der Zürcher Silvesterzauber trotzt dem Feuerwerks-Blues",
-     "url": "https://www.nzz.ch/zuerich/raketen-fuer-fast-alle-der-zuercher-silvesterzauber-trotzt-dem-feuerwerks-blues-ld.10103630",
-     "quelle": "NZZ"
-    },
-    {
-     "titel": "Silvester-Feuerwerk in Zürich: Wind und Schauer drohen – findet es trotzdem statt?",
-     "url": "https://www.20min.ch/story/region-zuerich-wind-und-regen-an-silvester-was-bedeutet-das-fuers-feuerwerk-103694250",
-     "quelle": "20 Minuten"
-    }
-   ]
-  },
-  {
-   "begriff": "rts info",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 08:10:00 -0800",
-   "news": [
-    {
-     "titel": "Magic Pass victime d'une cyberattaque: vos données ont peut-être été volées",
-     "url": "https://www.24heures.ch/magic-pass-des-pirates-accedent-aux-donnees-de-clients-121965341831",
+     "titel": "Nouvel An: le monde accueille peu à peu 2027",
+     "url": "https://www.24heures.ch/nouvel-an-le-monde-accueille-peu-a-peu-2027-799993306665",
      "quelle": "24 Heures"
     },
     {
-     "titel": "Le Magic Pass victime d’une cyberattaque: des données personnelles potentiellement dérobées",
-     "url": "https://www.lenouvelliste.ch/fait-divers/le-magic-pass-victime-dune-cyberattaque-des-donnees-personnelles-potentiellement-derobees-1527270",
-     "quelle": "Le Nouvelliste"
-    },
-    {
-     "titel": "Cyberattaque contre Magic Pass: des données de clients volées",
-     "url": "https://www.letemps.ch/cyber/cyberattaque-contre-magic-pass-des-donnees-de-clients-volees",
+     "titel": "En images – De Sydney à Dubaï en passant par Pyongyang, le monde est entré dans l’année 2027",
+     "url": "https://www.letemps.ch/monde/asie-oceanie/en-images-de-sydney-a-dubai-en-passant-par-pyongyang-le-monde-est-entre-dans-l-annee-2027",
      "quelle": "Le Temps"
     }
    ]
   },
   {
-   "begriff": "basel-landschaft",
+   "begriff": "new year countdown 2027",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "titel": "Hong Kong welcomes 2027 with huge fireworks display",
+     "url": "https://www.bbc.com/news/videos/cm1eegq0z1nyo",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "Licensable picture: New Year countdown in Hong Kong",
+     "url": "https://www.reutersconnect.com/item/new-year-countdown-in-hong-kong/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwUUQ3S0RH",
+     "quelle": "Reuters Connect"
+    },
+    {
+     "titel": "People in China, Singapore, and Mongolia are already celebrating the new year 2027",
+     "url": "https://unn.ua/en/news/china-singapore-and-mongolia-are-already-celebrating-the-new-year-2027",
+     "quelle": "Українські Національні Новини (УНН)"
+    }
+   ]
+  },
+  {
+   "begriff": "live uhr",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "titel": "++ Das neue Jahr hat begonnen ++ Rund 20.000 Menschen feiern in Berlins Mitte ++",
+     "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+     "quelle": "rbb24.de"
+    },
+    {
+     "titel": "rbb24 Abendschau vom 31.12.2026",
+     "url": "https://www.ardmediathek.de/video/rbb24-abendschau/rbb24-abendschau-vom-31-12-2026/rbb/Y3JpZDovL3JiYl80ZGMxODIzOS01MmY1LTQzN2EtODZmZC1kN2I1MTFmMmQ4MmFfcHVibGljYXRpb24",
+     "quelle": "ARD Mediathek"
+    },
+    {
+     "titel": "Vorfreude auf Mitternacht",
+     "url": "https://www.rbb-online.de/brandenburgaktuell/archiv/20261231_1930/countdown-silvester.html",
+     "quelle": "rbb24.de"
+    }
+   ]
+  },
+  {
+   "begriff": "countdown neujahr",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Thu, 31 Dec 2026 15:00:00 -0800",
+   "news": [
+    {
+     "titel": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor",
+     "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
+     "quelle": "BILD"
+    },
+    {
+     "titel": "Was läuft nach dem Countdown? Silvesternacht und Neujahr 2027 im TV: Kultnacht, Neujahrskonzert, Skispringen",
+     "url": "https://www.nacionale.com/de/articles/was-laeuft-nach-dem-countdown-silvesternacht-neujahr-2027-tv-kultnacht",
+     "quelle": "Nacionale"
+    },
+    {
+     "titel": "Der Quiz-Champion - Das Silvester-Special heute kostenlos mitraten",
+     "url": "https://www.dslweb.de/news/tv/der-quiz-champion-das-silvester-special-heute-kostenlos-mitraten.php",
+     "quelle": "dslweb"
+    }
+   ]
+  },
+  {
+   "begriff": "uhr",
    "traffic": 1000,
    "traffic_text": "1000+",
-   "seit": "Thu, 31 Dec 2026 08:10:00 -0800",
+   "seit": "Thu, 31 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "titel": "Garagenbetrieb in Vollbrand",
-     "url": "https://www.baselland.ch/politik-und-behorden/direktionen/sicherheitsdirektion/polizei/polizeimeldungen/garagenbetrieb-in-vollbrand",
-     "quelle": "Baselland"
+     "titel": "David Vocat - Feuerwehrchef von Crans-Montana tritt zurück",
+     "url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
+     "quelle": "SRF"
     },
     {
-     "titel": "«Starke Rauchentwicklung und un­angenehmer Geruch» – Autowerk­statt in Aesch stand in Vollbrand",
-     "url": "https://www.bazonline.ch/aesch-bl-brand-in-autowerkstatt-im-dorfkern-283549180321",
-     "quelle": "Basler Zeitung"
+     "titel": "Meloni und Macron Gedenken der Opfer von Crans-Montana VS",
+     "url": "https://www.swissinfo.ch/ger/meloni-und-macron-gedenken-der-opfer-von-crans-montana-vs/92620360",
+     "quelle": "SWI swissinfo.ch"
     },
     {
-     "titel": "Alertswiss meldet Brand in Werkstatt: Aesch BL",
-     "url": "https://www.blick.ch/schweiz/basel-landschaft/alertswiss-meldet-brand-in-werkstatt-aesch-bl/7krw9gf",
+     "titel": "Jahrestag des Infernos: So begeht Crans-Montana Silvester",
+     "url": "https://www.blick.ch/schweiz/westschweiz/wallis/jahrestag-des-infernos-so-begeht-crans-montana-silvester/cxv8vwp",
      "quelle": "Blick"
     }
    ]
   },
   {
-   "begriff": "tempête",
-   "traffic": 10000,
-   "traffic_text": "10000+",
-   "seit": "Thu, 31 Dec 2026 08:00:00 -0800",
-   "news": [
-    {
-     "titel": "Tempête Eric : des vents à 160 km/h et de la neige en Suisse",
-     "url": "https://www.rts.ch/info/suisse/2026/article/tempete-eric-des-vents-a-160-km-h-et-de-la-neige-en-suisse-29463124.html",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "Météo: Les puissantes rafales de la tempête Eric s'apprêtent à déferler sur la Suisse",
-     "url": "https://www.blick.ch/fr/suisse/meteo-les-puissantes-rafales-de-la-tempete-eric-sappretent-a-deferler-sur-la-suisse/qt9fq1z",
-     "quelle": "Blick"
-    },
-    {
-     "titel": "Genève renonce aux festivités de la Saint-Sylvestre sur la rade",
-     "url": "https://www.tdg.ch/geneve-la-ville-annule-le-feu-dartifice-du-reveillon-110479166357",
-     "quelle": "Tribune de Genève"
-    }
-   ]
-  },
-  {
-   "begriff": "geldwäsche",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 08:00:00 -0800",
-   "news": [
-    {
-     "titel": "Geldwäsche in Lübbecke: 23-Jähriger wird mit 800 Euro gelockt",
-     "url": "https://www.nw.de/lokal/kreis_minden_luebbecke/luebbecke/24493205_Geldwaesche-in-Luebbecke-23-Jaehriger-wird-mit-800-Euro-gelockt-v2.html",
-     "quelle": "Neue Westfälische"
-    },
-    {
-     "titel": "Armbrust-Angriff, Geldwäsche und Mordprozess: Diese Kriminalfälle bewegten 2026 Pforzheim und den Enzkreis",
-     "url": "https://www.pz-news.de/region_artikel,-Armbrust-Angriff-Geldwaesche-und-Mordprozess-Diese-Kriminalfaelle-bewegten-2026-Pforzheim-und-den-En-_arid,2384169.html",
-     "quelle": "PZ-news.de"
-    },
-    {
-     "titel": "Großbrände, tödliche Unfälle und Terrorverdacht: Als Mühlacker und der östliche Enzkreis 2026 den Atem anhielten",
-     "url": "https://www.pz-news.de/region_artikel,-Grossbraende-toedliche-Unfaelle-und-Terrorverdacht-Als-Muehlacker-und-der-oestliche-Enzkreis-2026-den-At-_arid,2384204.html",
-     "quelle": "PZ-news.de"
-    }
-   ]
-  },
-  {
-   "begriff": "hc davos",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 07:40:00 -0800",
-   "news": [
-    {
-     "titel": "Also doch – der HCD-Präsident macht Dampf",
-     "url": "https://www.watson.ch/sport/eismeister-zaugg/218673671-hcd-praesident-ueber-josh-holden-und-die-aktuelle-krise",
-     "quelle": "Watson"
-    },
-    {
-     "titel": "FC Altstätten: Nach dem 0:11-Debakel folgen sechs Heimsiege",
-     "url": "https://www.rheintaler.ch/artikel/kehrtwende-des-jahres-nach-dem-011-im-ersten-match-gewann-der-fc-altstaetten-jedes-heimspiel/",
-     "quelle": "Der Rheintaler"
-    },
-    {
-     "titel": "Holden und Alston weg? Blick-Leser haben klare Präferenz",
-     "url": "https://www.blick.ch/sport/eishockey/nl/hcd-blick-leser-haben-klare-praeferenz-zwischen-holden-und-alston/c703p35",
-     "quelle": "Blick"
-    }
-   ]
-  },
-  {
-   "begriff": "bazenheid",
+   "begriff": "countdown silvester",
    "traffic": 1000,
    "traffic_text": "1000+",
-   "seit": "Thu, 31 Dec 2026 07:30:00 -0800",
+   "seit": "Thu, 31 Dec 2026 14:50:00 -0800",
    "news": [
     {
-     "titel": "Bazenheid: Sattelauflieger kommt quer zur Strasse zum Stillstand",
-     "url": "https://www.sg.ch/news/sgch_kantonspolizei/2026/12/bazenheid--sattelauflieger-kommt-quer-zur-strasse-zum-stillstand.html",
-     "quelle": "Kanton St. Gallen"
+     "titel": "Countdown Silvester: Wo läuft heute der Countdown ins Jahr 2027 im TV? ZDF, ARD und RTLZWEI",
+     "url": "https://www.nacionale.com/de/articles/countdown-silvester-2026-tv-zdf-brandenburger-tor-ard-schlagerbooom-rtlzwei-uhrzeit",
+     "quelle": "Nacionale"
     },
     {
-     "titel": "Bazenheid SG: Sattelauflieger löst sich und blockiert Strasse",
-     "url": "https://imticker.ch/bazenheid-sg-sattelauflieger-loest-sich-und-blockiert-strasse/",
-     "quelle": "imTicker"
+     "titel": "Sarah Bora gewährt Einblicke in Dreharbeiten zu RTLZWEI-Silvestershow: \"Ich liebe Fernsehen, das Raum für Persönlichkeit und Spontaneität lässt\"",
+     "url": "https://www.schlagerpuls.com/news/sarah-bora-gewaehrt-einblicke-in-dreharbeiten-zu-rtlzwei-silvestershow-ich-liebe-fernsehen-das-raum-fuer-persoenlichkeit-und-spontaneitaet-laesst/",
+     "quelle": "Schlagerpuls"
     },
     {
-     "titel": "Sattelauflieger löst sich beim Einbiegen vom Zugfahrzeug und bleibt quer zur Strasse stehen",
-     "url": "https://polizei.news/2026/12/31/sattelauflieger-loest-sich-beim-einbiegen-vom-zugfahrzeug-und-bleibt-quer-zur-strasse-stehen/",
-     "quelle": "Polizei.news"
+     "titel": "Florian Silbereisens \"Silvester-Schlagerbooom\" bekommt Konkurrenz von vierstündiger Schlager-Show",
+     "url": "https://www.watson.de/unterhaltung/tv/676558403-florian-silbereisens-silvester-schlagerbooom-bekommt-konkurrenz-von-vierstuendiger-schlager-show",
+     "quelle": "Watson.de"
     }
    ]
   }
@@ -5797,6 +5797,116 @@
       "titel": "Bazenheid: Sattelauflieger kommt quer zur Strasse zum Stillstand",
       "url": "https://www.sg.ch/news/sgch_kantonspolizei/2026/12/bazenheid--sattelauflieger-kommt-quer-zur-strasse-zum-stillstand.html",
       "quelle": "Kanton St. Gallen"
+     }
+    ]
+   },
+   "roland kaiser": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Roland Kaiser lässt Schwarzenberg 2027 aus und plant 39 Konzerte",
+      "url": "https://ms-aktuell.de/welt/roland-kaiser-schwarzenberg-31-12-2026/",
+      "quelle": "Münster Aktuell"
+     }
+    ]
+   },
+   "new year's day": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Avoid lobster, wear yellow panties on Jan. 1 for a lucky 2027",
+      "url": "https://www.usatoday.com/story/life/2026/12/31/new-years-eve-2027-traditions-superstitions/93425459007/",
+      "quelle": "USA Today"
+     }
+    ]
+   },
+   "capodanno": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "La tempesta Eric provoca un inizio d’anno turbolento al Nord",
+      "url": "https://www.meteosvizzera.admin.ch/chi-siamo/meteosvizzera-blog/it/2026/12/latempestaericprovocauninizioannoturbolentoalnord.html",
+      "quelle": "MeteoSvizzera"
+     }
+    ]
+   },
+   "neujahr": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Silvesterticker - Happy New Year! Europa startet ins 2027",
+      "url": "https://www.srf.ch/news/schweiz/silvesterticker-happy-new-year-europa-startet-ins-2027",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "jour de l'an": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Nouvel An 2027 : le monde bascule dans la nouvelle année",
+      "url": "https://www.rts.ch/info/monde/2026/article/nouvel-an-2027-le-monde-bascule-dans-la-nouvelle-annee-29463534.html",
+      "quelle": "rts.ch"
+     }
+    ]
+   },
+   "new year countdown 2027": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Hong Kong welcomes 2027 with huge fireworks display",
+      "url": "https://www.bbc.com/news/videos/cm1eegq0z1nyo",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "live uhr": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "++ Das neue Jahr hat begonnen ++ Rund 20.000 Menschen feiern in Berlins Mitte ++",
+      "url": "https://www.rbb24.de/panorama/beitrag/2026/12/silvester-jahreswechsel-2026-2027-neujahr-ticker-newsblog.html",
+      "quelle": "rbb24.de"
+     }
+    ]
+   },
+   "countdown neujahr": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Lena Kesting: Vom Skispringen zur Silvestershow am Brandenburger Tor",
+      "url": "https://www.bild.de/unterhaltung/tv-fernsehformate/lena-kesting-vom-skispringen-zur-silvestershow-am-brandenburger-tor-6b27c4288046f03a1d38e7fc",
+      "quelle": "BILD"
+     }
+    ]
+   },
+   "uhr": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "David Vocat - Feuerwehrchef von Crans-Montana tritt zurück",
+      "url": "https://www.srf.ch/news/schweiz/david-vocat-feuerwehrchef-von-crans-montana-tritt-zurueck",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "countdown silvester": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Countdown Silvester: Wo läuft heute der Countdown ins Jahr 2027 im TV? ZDF, ARD und RTLZWEI",
+      "url": "https://www.nacionale.com/de/articles/countdown-silvester-2026-tv-zdf-brandenburger-tor-ard-schlagerbooom-rtlzwei-uhrzeit",
+      "quelle": "Nacionale"
      }
     ]
    }
