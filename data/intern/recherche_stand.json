@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2003,
+ "naechstes_jahr": 2002,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -86,7 +86,11 @@
   "2005: Verfahrensstand prüfen – Wartau/Weite SG (Bundesgericht nach KG 2012?), Niederhünigen BE (Urteil?), Noville VD (Urteil?), Lausanne/Morrens VD (Urteil?); Geschlecht der getöteten Stiefkinder in Wartau und des Säuglings in Niederhünigen unbekannt",
   "2004: Erste Recherche abgeschlossen, aber stark lückenhaft – 9 vollendete Tötungen (8 Femizide, 1 möglicher; 12 getötete Frauen/Mädchen, da Escholzmatt 2 und Lenk 3 weibliche Opfer) erfasst, kein Versuch gefunden. Hauptquelle waren die Tagesarchive von news.ch (letztemeldungen/TT.MM.2004), aber nur rund 40 Tagesseiten waren über die Suche erreichbar; Le Temps, Berner Zeitung, 20min und news.ch-Artikelseiten waren nicht abrufbar. Laut swissinfo (29.03.2004) sterben jährlich rund 40 Frauen durch den Partner (andere Schätzung als BFS). Lücken v. a. Romandie, TI, ZH, AG und alle Versuche. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet",
   "2004: Unklare Hinweise – Walenstadtberg SG, ca. Mitte März 2004 (Frau 54 getötet, Täterschaft unbekannt; news.ch 19.03.2004); Thalwil ZH, ca. Aug. 2004 (news.ch-Titel «Mörder von Thalwil hat psychische Probleme», ID 187949 – Opfer unbekannt); «Mordfall Brigitte Didier vor Gericht» (news.ch 191500, Tatjahr/Ort?); Frauenkappelen BE (Teilgeständnis 2005, Tatjahr?)",
-  "2004: Fehlende Angaben/Verfahrensstand – Lenk BE (Alter von Ehefrau und Töchtern, Datum 14. oder 15.07.), Escholzmatt LU (Alter der Ehefrau), Bischofszell/Leutswil TG (Urteil?), Magliaso TI (Urteil/Massnahme?), Basel Marktplatz (Jahr und Rechtskraft des Urteils, 20 Jahre), Erschmatt VS (Alter der Tochter, zweite Quelle)"
+  "2004: Fehlende Angaben/Verfahrensstand – Lenk BE (Alter von Ehefrau und Töchtern, Datum 14. oder 15.07.), Escholzmatt LU (Alter der Ehefrau), Bischofszell/Leutswil TG (Urteil?), Magliaso TI (Urteil/Massnahme?), Basel Marktplatz (Jahr und Rechtskraft des Urteils, 20 Jahre), Erschmatt VS (Alter der Tochter, zweite Quelle)",
+  "2003: Erste Recherche abgeschlossen, aber stark lückenhaft – nur 5 vollendete Tötungen (alle Femizide; 6 getötete Frauen/Mädchen, da in Pratteln zusätzlich ein 16-jähriges Mädchen getötet wurde) erfasst; der Versuch an der Ex-Freundin in Pratteln ist im gleichen Eintrag vermerkt, sonst kein Versuch gefunden. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Keine nationale PKS für 2003; Kripo VD 2003: 5 vollendete vorsätzliche Tötungen/Morde (Geschlecht nicht aufgeschlüsselt, keine als Frau identifiziert). Nicht abrufbar: letemps.ch, news.ch-Einzelartikel, police.be.ch, tagesanzeiger, 20min, derbund, luzernerzeitung. Tipp: doc.rero.ch (L'Express/L'Impartial 2003 als PDF) für NE/JU; news.ch-Tagesarchive (nur über Suchergebnisse erreichbar); bs.ch/medienmitteilungen/2003-…",
+  "2003: Hinweise ohne Zuordnung – news.ch «Frau brutal erstochen und erwürgt» (ID 156415, ca. Herbst 2003, evtl. Prozessbericht), «Mordanklage gegen ehemaligen Basler Polizisten» (160946), «20 Jahre für 'Säntispark'-Mörder» (207102), «Iraner muss wegen Mord 19 Jahre ins Zuchthaus» (194153), «Mord-Prozess 'Melanie'» (222899) – Tatjahr/Opfer prüfen; letemps.ch-Titel ohne Datum (u. a. «Genève: un agent de sécurité jugé… abattu épouse», «dix-huit ans de réclusion… découpé sa femme en morceaux», «deux jeunes femmes poignardées à Lausanne», «un homme tente de tuer sa femme en lui boutant le feu»)",
+  "2003: Verfahrensstand prüfen – Pratteln BL (Urteil Strafgericht Liestal 2006?), Le Locle NE (Urteil Cour d'assises?), Suhr AG (Urteil?, genaues Tatdatum; Fundtag 20.10.2003), Rupperswil AG (genauer Todeszeitpunkt, Tatwaffe)",
+  "2003: Grenzfall Zürich-Witikon ZH (02./03.12.2003, Familie mit Tochter 14 erschossen, Eltern planten gemeinsam) – siehe Issue #25"
  ],
  "erledigt": [
   2026,
@@ -111,6 +115,7 @@
   2007,
   2006,
   2005,
-  2004
+  2004,
+  2003
  ]
 }

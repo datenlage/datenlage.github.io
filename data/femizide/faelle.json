@@ -10333,7 +10333,131 @@
    "aktualisiert": "2026-12-31T03:44:04+00:00",
    "einstufung": "femizid",
    "begruendung": null
+  },
+  {
+   "id": "r2003-05",
+   "datum": "2003-10-20",
+   "datum_ungefaehr": true,
+   "versuch": false,
+   "gemeinde": "Suhr",
+   "kanton": "AG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Körperliche Gewalt (Schläge, Tritte)",
+   "verfahren": "unbekannt",
+   "weitere_opfer": "Die Frau wurde tot in ihrem Schlafzimmer gefunden (Fundtag); laut Polizei wurde sie vom Lebenspartner mit Faustschlägen und Fusstritten getötet.",
+   "berichte": [
+    "https://www.news.ch/letztemeldungen/27.10.2003/"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-01T00:42:19+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2003-04",
+   "datum": "2003-07-21",
+   "datum_ungefaehr": true,
+   "versuch": false,
+   "gemeinde": "Rupperswil",
+   "kanton": "AG",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 40,
+   "alter_taeter": 49,
+   "beziehung": "Ex-Partner",
+   "tatwaffe": null,
+   "verfahren": "Täter tot / kein Verfahren",
+   "weitere_opfer": "Der Tatverdächtige entführte seine Ex-Freundin auf offener Strasse und tötete danach mutmasslich sie und sich selbst (Datum der Entführung; genauer Todeszeitpunkt unbekannt).",
+   "berichte": [
+    "https://www.news.ch/letztemeldungen/24.07.2003/",
+    "https://www.news.ch/Mord+und+Selbstmord+nach+Entfuehrung+von+Ex+Freundin+in+Rupperswil/145756/detail.htm"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-01T00:42:19+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2003-03",
+   "datum": "2003-07-05",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Le Locle",
+   "kanton": "NE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 16,
+   "alter_taeter": 33,
+   "beziehung": "Bekannter",
+   "tatwaffe": "Schusswaffe",
+   "verfahren": "unbekannt",
+   "weitere_opfer": "Laut Untersuchungsrichter bestand wahrscheinlich eine Beziehung; die Jugendliche wollte sie offenbar beenden, der Tatverdächtige hatte sie zuvor zweimal bedroht. Er stellte sich nach der Tat der Polizei.",
+   "berichte": [
+    "https://doc.rero.ch/record/74770/files/2003-07-07.pdf"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-01T00:42:19+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2003-02",
+   "datum": "2003-07-04",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Pratteln",
+   "kanton": "BL",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 76,
+   "alter_taeter": null,
+   "beziehung": "unklar",
+   "tatwaffe": "Schusswaffe",
+   "verfahren": "Anklage erhoben",
+   "weitere_opfer": "Beziehungsdelikt: Ein 16-jähriges Mädchen und ein 51-jähriger Mann wurden ebenfalls erschossen; die 52-jährige Ex-Freundin des Tatverdächtigen wurde schwer verletzt (versuchte Tötung). Der Tatverdächtige wurde in Ungarn verhaftet und ausgeliefert; Anklage wegen mehrfachen, teilweise versuchten Mordes, Prozess 2006 (Urteil nicht gefunden).",
+   "berichte": [
+    "https://onlinereports.ch/a/prattler-bluttat-mordanklage-gegen-dilenc-7865",
+    "https://en.wikipedia.org/wiki/List_of_mass_shootings_in_Switzerland"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-01T00:42:19+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2003-01",
+   "datum": "2003-03-04",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": "Neuchâtel",
+   "kanton": "NE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Messer",
+   "verfahren": "verurteilt (rechtskräftig)",
+   "weitere_opfer": "Das Paar lebte seit rund einem Jahr getrennt (Streit um das Sorgerecht). Das jüngste Kind des Paares war bei der Tat anwesend. Urteil: lebenslange Freiheitsstrafe wegen Mordes (Cour d'assises 2004, vom Bundesgericht 2007 bestätigt).",
+   "berichte": [
+    "https://servat.unibe.ch/dfr/bger/2007/070201_6P-252-2006.html",
+    "https://doc.rero.ch/record/75050/files/2004-06-11.pdf",
+    "https://www.rtn.ch/Scripts/Index.aspx?id=2514270"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-01T00:42:19+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   }
  ],
- "aktualisiert": "2026-12-31T03:44:58+00:00"
+ "aktualisiert": "2027-01-01T00:42:19+00:00"
 }
