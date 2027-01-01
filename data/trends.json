@@ -1,235 +1,219 @@
 {
- "aktualisiert": "2027-01-01T16:47:52+00:00",
+ "aktualisiert": "2027-01-01T23:50:14+00:00",
  "aktuell": [
   {
-   "begriff": "al-nassr fc – al-hilal",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 08:30:00 -0800",
+   "begriff": "cnn",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 15:30:00 -0800",
    "news": [
     {
-     "titel": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
-     "url": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/",
-     "quelle": "صوت الإمارات"
+     "titel": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+     "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
+     "quelle": "People.com"
     },
     {
-     "titel": "Tavares Backs Martinelli and Bounou to Make the Difference in Derby",
-     "url": "https://jadwallive.com/en/news/23932",
-     "quelle": "jadwallive.com"
+     "titel": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+     "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
+     "quelle": "CNN"
     },
     {
-     "titel": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
-     "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33",
-     "quelle": "Goal.com"
+     "titel": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/",
+     "quelle": "Forbes"
     }
    ]
   },
   {
-   "begriff": "glückspost",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 08:10:00 -0800",
+   "begriff": "iran",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Fri, 1 Jan 2027 14:50:00 -0800",
    "news": [
     {
-     "titel": "«GlüPo»-Ranking: Das sind die 50 schönsten Frauen der Schweiz",
-     "url": "https://www.blick.ch/people-tv/schweiz/gluepo-ranking-das-sind-die-50-schoensten-frauen-der-schweiz/sm83k0q",
-     "quelle": "Blick"
+     "titel": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
+     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+     "quelle": "CNN"
     },
     {
-     "titel": "Vier Frauen aus Luzern und Zug unter den Schönsten 50",
-     "url": "https://www.zentralplus.ch/news/vier-frauen-aus-luzern-und-zug-unter-den-schoensten-50-2922377/",
-     "quelle": "zentralplus"
+     "titel": "Iran state media says explosions reported in Tehran and across country - follow live",
+     "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
+     "quelle": "BBC"
     },
     {
-     "titel": "Schwyzer Promis glänzen im Schönheitsranking",
-     "url": "https://www.bote.ch/nachrichten/schwyz/schwyzer-promis-glaenzen-im-schoenheitsranking-art-1738696",
+     "titel": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
+     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
+     "quelle": "Axios"
+    }
+   ]
+  },
+  {
+   "begriff": "wizards – spurs",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 14:40:00 -0800",
+   "news": [
+    {
+     "titel": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
+     "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/",
+     "quelle": "Buttondown"
+    },
+    {
+     "titel": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+     "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/",
+     "quelle": "Washington City Paper"
+    },
+    {
+     "titel": "Spurs Wizards Basketball",
+     "url": "https://www.idahostatejournal.com/sports/national/spurs-wizards-basketball/image_647dd00f-06dc-5ac3-9920-db02b347f9ca.html",
+     "quelle": "Idaho State Journal"
+    }
+   ]
+  },
+  {
+   "begriff": "flightradar24",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 13:50:00 -0800",
+   "news": [
+    {
+     "titel": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+     "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+     "quelle": "ESPN"
+    },
+    {
+     "titel": "ROTOR Act becomes law",
+     "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
+     "quelle": "Flightradar24"
+    },
+    {
+     "titel": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
+     "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
+     "quelle": "Fox News"
+    }
+   ]
+  },
+  {
+   "begriff": "ducks – devils",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Fri, 1 Jan 2027 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
+     "url": "https://www.allaboutthejersey.com/devils-games/76947/2026-27-gamethread-42-new-jersey-devils-at-anaheim-ducks",
+     "quelle": "All About The Jersey"
+    },
+    {
+     "titel": "Devils Ducks Hockey",
+     "url": "https://www.corsicanadailysun.com/sports/national_sports/devils-ducks-hockey/image_aa2a8dd9-7a0b-54ea-baa9-4d7e343c72f9.html",
+     "quelle": "Corsicana Daily Sun"
+    },
+    {
+     "titel": "A Day in Anaheim | DEVILS DOWNLOAD",
+     "url": "https://www.nhl.com/devils/video/a-day-in-anaheim-devils-download-6410383911112",
+     "quelle": "NHL.com"
+    }
+   ]
+  },
+  {
+   "begriff": "luke littler",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Fri, 1 Jan 2027 13:10:00 -0800",
+   "news": [
+    {
+     "titel": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – live",
+     "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+     "quelle": "The Guardian"
+    },
+    {
+     "titel": "World Darts Championship: Why Luke Littler vs Luke Humphries semi-final at Alexandra Palace will be 'absolute belter'",
+     "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+     "quelle": "Sky Sports"
+    },
+    {
+     "titel": "Did Andrew Gilding beat Luke Humphries? No, Humphries won their world darts quarter-final 5-1",
+     "url": "https://www.nacionale.com/en/articles/andrew-gilding-luke-humphries-result-world-darts-championship-quarter-final",
+     "quelle": "Nacionale"
+    }
+   ]
+  },
+  {
+   "begriff": "auf und davon",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 12:40:00 -0800",
+   "news": [
+    {
+     "titel": "Schweizer Auswanderer – Costa Rica, Frankreich, Colorado | Das Update 2026",
+     "url": "https://www.srf.ch/play/tv/auf-und-davon/video/schweizer-auswanderer---costa-rica-frankreich-colorado--das-update-2026?urn=urn:srf:video:02d7b0fa-29d9-4574-bfdd-9906b9fa5b5e",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Mit über 100 Tieren ins Ausland – diese Schweizer wagen das Abenteuer",
+     "url": "https://www.bluewin.ch/de/lifestyle/reisen/mit-ueber-100-tieren-ins-ausland-diese-schweizer-wagen-das-abenteuer-li.3719028",
+     "quelle": "blue News"
+    },
+    {
+     "titel": "Auf und davon am 02. Januar 2027 um 15:10 Uhr auf SF 1",
+     "url": "https://www.tvmovie.de/tv/auf-und-davon-epg-241941934",
+     "quelle": "TV Movie"
+    }
+   ]
+  },
+  {
+   "begriff": "luzerner kantonsspital",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 12:30:00 -0800",
+   "news": [
+    {
+     "titel": "Luzern behandelt Lungenkrebs erstmals mit Mikrowellenstrahlung",
+     "url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/luzerner-kantonsspital-testet-mikrowellenstrahlung-gegen-lungenkrebs-ld.4291154",
+     "quelle": "Luzerner Zeitung"
+    },
+    {
+     "titel": "Lungenkrebs: LUKS setzt Bronchoskopie-Roboter zur Therapie ein",
+     "url": "https://www.medinside.ch/de/lungenkrebs-luks-setzt-bronchoskopie-roboter-zur-therapie-ein-20261228",
+     "quelle": "Medinside"
+    },
+    {
+     "titel": "Schweizer Premiere in Luzern: Ärzte behandeln Lungenkrebs mit neuer Methode",
+     "url": "https://www.bote.ch/nachrichten/zentralschweiz/luzerner-kantonsspital-testet-mikrowellenstrahlung-gegen-lungenkrebs-art-1739369",
      "quelle": "www.bote.ch"
     }
    ]
   },
   {
-   "begriff": "lucas pinheiro braathen",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Fri, 1 Jan 2027 08:00:00 -0800",
-   "news": [
-    {
-     "titel": "2026–27 Alpine World Cup Standings: Shiffrin Is Back",
-     "url": "https://skiracing.com/2026-27-alpine-world-cup-year-end-review/",
-     "quelle": "Ski Racing Media"
-    },
-    {
-     "titel": "David v Goliath: Colturi leads non-traditional skiing nations' charge",
-     "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/david-v-goliath-colturi-s-run-inspires-non-traditional-skiing-nations",
-     "quelle": "International Ski and Snowboard Federation (FIS)"
-    },
-    {
-     "titel": "Lara Colturi wins Courchevel slalom in dominant style to extend breakout World Cup ski season",
-     "url": "https://www.ncnewsonline.com/sports/national_sports/lara-colturi-wins-courchevel-slalom-in-dominant-style-to-extend-breakout-world-cup-ski-season/article_f27bb5bc-8eff-5ecb-8a60-0a0b9e84d1c1.html",
-     "quelle": "New Castle News"
-    }
-   ]
-  },
-  {
-   "begriff": "luca de meo gucci",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 07:50:00 -0800",
-   "news": [
-    {
-     "titel": "Kering chief’s comments could breach code of ethics, experts say",
-     "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
-     "quelle": "Financial Times"
-    },
-    {
-     "titel": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-     "url": "https://www.bbc.com/news/articles/cvj66889373do",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
-     "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
-     "quelle": "The Guardian"
-    }
-   ]
-  },
-  {
-   "begriff": "finance",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 07:40:00 -0800",
-   "news": [
-    {
-     "titel": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
-     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
-     "quelle": "Yahoo Finance"
-    },
-    {
-     "titel": "US stocks stumble to end 2026, down for fourth straight day",
-     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
-     "quelle": "Reuters"
-    },
-    {
-     "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
-     "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
-     "quelle": "AP News"
-    }
-   ]
-  },
-  {
-   "begriff": "christoph blocher",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Fri, 1 Jan 2027 07:20:00 -0800",
-   "news": [
-    {
-     "titel": "Christoph Blocher: So schwer war seine Lungenentzündung",
-     "url": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck",
-     "quelle": "SRF"
-    },
-    {
-     "titel": "Christoph Blocher spricht über seine schwere Erkrankung im Spital",
-     "url": "https://www.schweizheute.ch/schweiz/christoph-blocher-nach-schwerer-lungenentzuendung-im-spital-ld.4291856",
-     "quelle": "Schweiz heute"
-    },
-    {
-     "titel": "«Sehr ernst»: Christoph Blocher spricht über Lungenentzündung",
-     "url": "https://www.20min.ch/story/svp-doyen-sehr-ernst-christoph-blocher-spricht-ueber-lungenentzuendung-103695180",
-     "quelle": "20 Minuten"
-    }
-   ]
-  },
-  {
-   "begriff": "gary anderson",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 07:00:00 -0800",
-   "news": [
-    {
-     "titel": "World Darts Championship 2027 LIVE: Ross Smith beats Gary Anderson in quarter-finals - scores, results & updates",
-     "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "World Darts Championship LIVE! Luke Littler, Luke Humphries, Gary Anderson in quarter-final action at Alexandra Palace",
-     "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
-     "quelle": "Sky Sports"
-    },
-    {
-     "titel": "Soutar and Anderson miss out on World Darts Championship semi-finals",
-     "url": "https://news.stv.tv/sport/alan-soutar-and-gary-anderson-miss-out-on-world-darts-championship-semi-finals",
-     "quelle": "STV News"
-    }
-   ]
-  },
-  {
-   "begriff": "appenzell24.ch",
+   "begriff": "gin",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 06:50:00 -0800",
+   "seit": "Fri, 1 Jan 2027 12:30:00 -0800",
    "news": [
     {
-     "titel": "Silvesterchlaustreiben bei «wederigem» Wetter",
-     "url": "https://appenzell24.ch/news/chlaustreiben-bei-wederigem-wetter/",
-     "quelle": "Appenzell24.ch"
+     "titel": "The World’s Best 2026 Gin-According To The Top Spirit Competitions",
+     "url": "https://www.forbes.com/sites/joemicallef/2026/12/29/the-worlds-best-2026-gin-according-to-the-top-spirit-competitions/",
+     "quelle": "Forbes"
     },
     {
-     "titel": "... und Silvester im Dorf",
-     "url": "https://tposcht.ch/news/und-silvester-im-dorf/",
-     "quelle": "Tüüfner Poscht"
+     "titel": "Want a Truly Dry Martini? San Francisco's Junipero Gin Was Built for It",
+     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/want-truly-dry-martini-san-164500699.html",
+     "quelle": "Yahoo"
     },
     {
-     "titel": "Auf diesen Routen sind die Silvesterchläuse in Stein unterwegs",
-     "url": "https://herisau24.ch/articles/427828-auf-diesen-routen-sind-die-silvesterchlaeuse-in-stein-unterwegs",
-     "quelle": "Herisau24"
+     "titel": "Trade deals bring New Year cheer! Swiss chocolates, Scotch whisky, beer, British cars, wines & more to ge",
+     "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
+     "quelle": "The Times of India"
     }
    ]
   },
   {
-   "begriff": "neige",
-   "traffic": 20000,
-   "traffic_text": "20000+",
-   "seit": "Fri, 1 Jan 2027 05:50:00 -0800",
-   "news": [
-    {
-     "titel": "Tempête Eric : des rafales à 138 km/h et de la neige en Suisse",
-     "url": "https://www.rts.ch/info/suisse/2027/article/tempete-eric-des-rafales-a-138-km-h-et-de-la-neige-en-suisse-29463862.html",
-     "quelle": "rts.ch"
-    },
-    {
-     "titel": "De nombreuses coupures de courant à cause de la tempête Eric",
-     "url": "https://www.rfj.ch/rfj/Actualite/Region/20270101-De-nombreuses-coupures-de-courant-a-cause-de-la-tempete-Eric.html",
-     "quelle": "RFJ"
-    },
-    {
-     "titel": "Genève renonce aux festivités de la Saint-Sylvestre sur la rade",
-     "url": "https://www.tdg.ch/geneve-la-ville-annule-le-feu-dartifice-du-reveillon-110479166357",
-     "quelle": "Tribune de Genève"
-    }
-   ]
-  },
-  {
-   "begriff": "monts jura",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Fri, 1 Jan 2027 05:50:00 -0800",
-   "news": [
-    {
-     "titel": "Ain. 35 skieurs bloqués sur une remontée mécanique de Mijoux secourus par les pompiers",
-     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/35-skieurs-bloques-sur-une-remontee-mecanique-de-mijoux-recourus-par-les-pompiers",
-     "quelle": "Le Progrès"
-    },
-    {
-     "titel": "35 Skieurs Bloqués sur une Remontée Mécanique à Monts Jura",
-     "url": "https://www.lematin.ch/story/france-voisine-35-skieurs-bloques-sur-un-telepherique-a-monts-jura-103695188",
-     "quelle": "Le Matin"
-    },
-    {
-     "titel": "Ain. Coincés sur un télésiège, 35 skieurs dont 23 enfants évacués par les pompiers spécialisés",
-     "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/coinces-sur-un-telesiege-35-skieurs-dont-23-enfants-evacues-par-les-pompiers-specialises",
-     "quelle": "Le JSL"
-    }
-   ]
+   "begriff": "погода завтра",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 12:10:00 -0800",
+   "news": []
   }
  ],
  "tage": {
@@ -6119,6 +6103,110 @@
       "quelle": "Le Progrès"
      }
     ]
+   },
+   "cnn": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+      "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
+      "quelle": "People.com"
+     }
+    ]
+   },
+   "iran": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
+      "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
+      "quelle": "CNN"
+     }
+    ]
+   },
+   "wizards – spurs": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
+      "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/",
+      "quelle": "Buttondown"
+     }
+    ]
+   },
+   "flightradar24": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
+      "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
+      "quelle": "ESPN"
+     }
+    ]
+   },
+   "ducks – devils": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
+      "url": "https://www.allaboutthejersey.com/devils-games/76947/2026-27-gamethread-42-new-jersey-devils-at-anaheim-ducks",
+      "quelle": "All About The Jersey"
+     }
+    ]
+   },
+   "luke littler": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – live",
+      "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
+      "quelle": "The Guardian"
+     }
+    ]
+   },
+   "auf und davon": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Schweizer Auswanderer – Costa Rica, Frankreich, Colorado | Das Update 2026",
+      "url": "https://www.srf.ch/play/tv/auf-und-davon/video/schweizer-auswanderer---costa-rica-frankreich-colorado--das-update-2026?urn=urn:srf:video:02d7b0fa-29d9-4574-bfdd-9906b9fa5b5e",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "luzerner kantonsspital": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Luzern behandelt Lungenkrebs erstmals mit Mikrowellenstrahlung",
+      "url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/luzerner-kantonsspital-testet-mikrowellenstrahlung-gegen-lungenkrebs-ld.4291154",
+      "quelle": "Luzerner Zeitung"
+     }
+    ]
+   },
+   "gin": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "The World’s Best 2026 Gin-According To The Top Spirit Competitions",
+      "url": "https://www.forbes.com/sites/joemicallef/2026/12/29/the-worlds-best-2026-gin-according-to-the-top-spirit-competitions/",
+      "quelle": "Forbes"
+     }
+    ]
+   },
+   "погода завтра": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": []
    }
   }
  }
