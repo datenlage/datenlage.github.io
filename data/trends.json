@@ -1,201 +1,233 @@
 {
- "aktualisiert": "2027-01-01T07:12:32+00:00",
+ "aktualisiert": "2027-01-01T16:47:52+00:00",
  "aktuell": [
   {
-   "begriff": "wetter",
-   "traffic": 2000,
-   "traffic_text": "2000+",
-   "seit": "Thu, 31 Dec 2026 23:00:00 -0800",
+   "begriff": "al-nassr fc – al-hilal",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 08:30:00 -0800",
    "news": [
     {
-     "titel": "Weatherwatch - Stürmischer Start ins neue Jahr",
-     "url": "https://www.srf.ch/meteo/meteo-stories/weatherwatch-stuermischer-start-ins-neue-jahr",
+     "titel": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
+     "url": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/",
+     "quelle": "صوت الإمارات"
+    },
+    {
+     "titel": "Tavares Backs Martinelli and Bounou to Make the Difference in Derby",
+     "url": "https://jadwallive.com/en/news/23932",
+     "quelle": "jadwallive.com"
+    },
+    {
+     "titel": "Three left-backs: how did Postecoglou cover Al-Nassr's absences for the Al-Hilal derby?",
+     "url": "https://www.goal.com/en/news/three-left-backs-how-did-postecoglou-cover-al-nassr-s-absences-for-the-al-hilal-derby/blt13d8af2303a97e33",
+     "quelle": "Goal.com"
+    }
+   ]
+  },
+  {
+   "begriff": "glückspost",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 08:10:00 -0800",
+   "news": [
+    {
+     "titel": "«GlüPo»-Ranking: Das sind die 50 schönsten Frauen der Schweiz",
+     "url": "https://www.blick.ch/people-tv/schweiz/gluepo-ranking-das-sind-die-50-schoensten-frauen-der-schweiz/sm83k0q",
+     "quelle": "Blick"
+    },
+    {
+     "titel": "Vier Frauen aus Luzern und Zug unter den Schönsten 50",
+     "url": "https://www.zentralplus.ch/news/vier-frauen-aus-luzern-und-zug-unter-den-schoensten-50-2922377/",
+     "quelle": "zentralplus"
+    },
+    {
+     "titel": "Schwyzer Promis glänzen im Schönheitsranking",
+     "url": "https://www.bote.ch/nachrichten/schwyz/schwyzer-promis-glaenzen-im-schoenheitsranking-art-1738696",
+     "quelle": "www.bote.ch"
+    }
+   ]
+  },
+  {
+   "begriff": "lucas pinheiro braathen",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Fri, 1 Jan 2027 08:00:00 -0800",
+   "news": [
+    {
+     "titel": "2026–27 Alpine World Cup Standings: Shiffrin Is Back",
+     "url": "https://skiracing.com/2026-27-alpine-world-cup-year-end-review/",
+     "quelle": "Ski Racing Media"
+    },
+    {
+     "titel": "David v Goliath: Colturi leads non-traditional skiing nations' charge",
+     "url": "https://www.fis-ski.com/alpine-skiing/news/2026-27/david-v-goliath-colturi-s-run-inspires-non-traditional-skiing-nations",
+     "quelle": "International Ski and Snowboard Federation (FIS)"
+    },
+    {
+     "titel": "Lara Colturi wins Courchevel slalom in dominant style to extend breakout World Cup ski season",
+     "url": "https://www.ncnewsonline.com/sports/national_sports/lara-colturi-wins-courchevel-slalom-in-dominant-style-to-extend-breakout-world-cup-ski-season/article_f27bb5bc-8eff-5ecb-8a60-0a0b9e84d1c1.html",
+     "quelle": "New Castle News"
+    }
+   ]
+  },
+  {
+   "begriff": "luca de meo gucci",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 07:50:00 -0800",
+   "news": [
+    {
+     "titel": "Kering chief’s comments could breach code of ethics, experts say",
+     "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+     "quelle": "Financial Times"
+    },
+    {
+     "titel": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+     "url": "https://www.bbc.com/news/articles/cvj66889373do",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+     "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video",
+     "quelle": "The Guardian"
+    }
+   ]
+  },
+  {
+   "begriff": "finance",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 07:40:00 -0800",
+   "news": [
+    {
+     "titel": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+     "quelle": "Yahoo Finance"
+    },
+    {
+     "titel": "US stocks stumble to end 2026, down for fourth straight day",
+     "url": "https://www.reuters.com/business/wall-st-set-weakest-year-since-2022-ai-jitters-rate-hikes-dent-appetite-2026-12-31/",
+     "quelle": "Reuters"
+    },
+    {
+     "titel": "Markets slide, oil prices soar and Treasury yields tick higher to close out a turbulent 2026",
+     "url": "https://apnews.com/article/stock-markets-holiday-rates-inflation-jobs-98875c4d203d516faf7cc4cf894e86a2",
+     "quelle": "AP News"
+    }
+   ]
+  },
+  {
+   "begriff": "christoph blocher",
+   "traffic": 1000,
+   "traffic_text": "1000+",
+   "seit": "Fri, 1 Jan 2027 07:20:00 -0800",
+   "news": [
+    {
+     "titel": "Christoph Blocher: So schwer war seine Lungenentzündung",
+     "url": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck",
      "quelle": "SRF"
     },
     {
-     "titel": "Orkanböen bis 130 km/h: Neujahrs-Sturm fegt über Deutschland!",
-     "url": "https://www.bild.de/news/wetter/orkanboeen-bis-130-km-h-neujahrs-sturm-fegt-ueber-deutschland-6b364ec0ef53c0d3c695f3fa",
-     "quelle": "BILD"
+     "titel": "Christoph Blocher spricht über seine schwere Erkrankung im Spital",
+     "url": "https://www.schweizheute.ch/schweiz/christoph-blocher-nach-schwerer-lungenentzuendung-im-spital-ld.4291856",
+     "quelle": "Schweiz heute"
     },
     {
-     "titel": "WetterTicker: Das neue Jahr startet mit Sturm und Schnee",
-     "url": "https://www.wetteronline.de/wetterticker/wetterticker-das-neue-jahr-startet-mit-sturm-und-schnee--66a10610-868c-4212-800b-cba647f0b1fd",
-     "quelle": "WetterOnline"
+     "titel": "«Sehr ernst»: Christoph Blocher spricht über Lungenentzündung",
+     "url": "https://www.20min.ch/story/svp-doyen-sehr-ernst-christoph-blocher-spricht-ueber-lungenentzuendung-103695180",
+     "quelle": "20 Minuten"
     }
    ]
   },
   {
-   "begriff": "virus",
+   "begriff": "gary anderson",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Thu, 31 Dec 2026 23:00:00 -0800",
+   "seit": "Fri, 1 Jan 2027 07:00:00 -0800",
    "news": [
     {
-     "titel": "How viruses can easily spread from the bathroom to other areas of your home",
-     "url": "https://www.cnn.com/2026/12/29/health/virus-spread-house-bathroom-wellness",
-     "quelle": "CNN"
+     "titel": "World Darts Championship 2027 LIVE: Ross Smith beats Gary Anderson in quarter-finals - scores, results & updates",
+     "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
+     "quelle": "BBC"
     },
     {
-     "titel": "Viruses placed in two home bathrooms reached beds, couches and kitchens within a day",
-     "url": "https://www.earth.com/lifestyle/viruses-placed-in-two-home-bathrooms-reached-beds-couches-and-kitchens-within-a-day/",
-     "quelle": "Earth.com"
+     "titel": "World Darts Championship LIVE! Luke Littler, Luke Humphries, Gary Anderson in quarter-final action at Alexandra Palace",
+     "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
+     "quelle": "Sky Sports"
     },
     {
-     "titel": "Bathroom Viruses Spread Across Homes Within 24 Hours",
-     "url": "https://cwibc.co.id/en/bathroom-viruses-household-spread",
-     "quelle": "cwibc.co.id"
+     "titel": "Soutar and Anderson miss out on World Darts Championship semi-finals",
+     "url": "https://news.stv.tv/sport/alan-soutar-and-gary-anderson-miss-out-on-world-darts-championship-semi-finals",
+     "quelle": "STV News"
     }
    ]
   },
   {
-   "begriff": "der bergdoktor",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Thu, 31 Dec 2026 22:40:00 -0800",
+   "begriff": "appenzell24.ch",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 06:50:00 -0800",
    "news": [
     {
-     "titel": "Trennung & Adoptionsdrama: Der packende „Bergdoktor“-Staffelstart",
-     "url": "https://www.bunte.de/entertainment/serien/trennung-adoptionsdrama-der-packende-bergdoktor-staffelstart_8c2adb6e-01a2-481d-ac97-9dad88369809.html",
-     "quelle": "BUNTE.de"
+     "titel": "Silvesterchlaustreiben bei «wederigem» Wetter",
+     "url": "https://appenzell24.ch/news/chlaustreiben-bei-wederigem-wetter/",
+     "quelle": "Appenzell24.ch"
     },
     {
-     "titel": "Freud und Leid: Eine Jubiläumsstaffel voller Emotionen",
-     "url": "https://www.tz.de/stars/freud-und-leid-eine-jubilaeumsstaffel-voller-emotionen-zr-94660674.html",
-     "quelle": "TZ"
+     "titel": "... und Silvester im Dorf",
+     "url": "https://tposcht.ch/news/und-silvester-im-dorf/",
+     "quelle": "Tüüfner Poscht"
     },
     {
-     "titel": "„Der Bergdoktor“: Darum lieben oder hassen ZDF-Zuschauer die Serie",
-     "url": "https://www.kino.de/tv/der-bergdoktor-darum-lieben-oder-hassen-zdf-zuschauer-die-serie--01MACF3KVW2JBXMVV6GB42K3QG",
-     "quelle": "KINO.DE"
+     "titel": "Auf diesen Routen sind die Silvesterchläuse in Stein unterwegs",
+     "url": "https://herisau24.ch/articles/427828-auf-diesen-routen-sind-die-silvesterchlaeuse-in-stein-unterwegs",
+     "quelle": "Herisau24"
     }
    ]
   },
   {
-   "begriff": "christina hänni",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Thu, 31 Dec 2026 22:30:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "météo",
-   "traffic": 10000,
-   "traffic_text": "10000+",
-   "seit": "Thu, 31 Dec 2026 21:50:00 -0800",
+   "begriff": "neige",
+   "traffic": 20000,
+   "traffic_text": "20000+",
+   "seit": "Fri, 1 Jan 2027 05:50:00 -0800",
    "news": [
     {
-     "titel": "Alerte tempête : Genève annule le Réveillon et le feu d'artifice",
-     "url": "https://www.rts.ch/info/regions/geneve/2026/article/alerte-tempete-geneve-annule-le-reveillon-et-le-feu-d-artifice-29463332.html",
+     "titel": "Tempête Eric : des rafales à 138 km/h et de la neige en Suisse",
+     "url": "https://www.rts.ch/info/suisse/2027/article/tempete-eric-des-rafales-a-138-km-h-et-de-la-neige-en-suisse-29463862.html",
      "quelle": "rts.ch"
     },
     {
-     "titel": "Tempête Eric en Valais: forts vents et jusqu’à 1 m 40 de neige attendus en altitude. «Il est très déconseillé de se promener»",
-     "url": "https://www.lenouvelliste.ch/valais/tempete-eric-en-valais-forts-vents-et-jusqu-a-1-m-40-de-neige-attendus-en-altitude-il-est-tres-deconseille-de-se-promener-1527325",
-     "quelle": "Le Nouvelliste"
+     "titel": "De nombreuses coupures de courant à cause de la tempête Eric",
+     "url": "https://www.rfj.ch/rfj/Actualite/Region/20270101-De-nombreuses-coupures-de-courant-a-cause-de-la-tempete-Eric.html",
+     "quelle": "RFJ"
     },
     {
-     "titel": "Avec la tempête «Eric», la Suisse s'attend aux pires rafales depuis des décennies",
-     "url": "https://www.24heures.ch/eric-la-tempete-menace-la-suisse-avec-des-rafales-a-130-km-h-530263234397",
-     "quelle": "24 Heures"
+     "titel": "Genève renonce aux festivités de la Saint-Sylvestre sur la rade",
+     "url": "https://www.tdg.ch/geneve-la-ville-annule-le-feu-dartifice-du-reveillon-110479166357",
+     "quelle": "Tribune de Genève"
     }
    ]
   },
   {
-   "begriff": "weather",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 21:50:00 -0800",
+   "begriff": "monts jura",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Fri, 1 Jan 2027 05:50:00 -0800",
    "news": [
     {
-     "titel": "New England’s nature: A Boston 25 weather special",
-     "url": "https://www.boston25news.com/news/local/new-englands-nature-boston-25-weather-special/K4CCRUQ3GZFUPN5SRQZHFTGPJY/",
-     "quelle": "Boston 25 News"
+     "titel": "Ain. 35 skieurs bloqués sur une remontée mécanique de Mijoux secourus par les pompiers",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/35-skieurs-bloques-sur-une-remontee-mecanique-de-mijoux-recourus-par-les-pompiers",
+     "quelle": "Le Progrès"
     },
     {
-     "titel": "Saturday morning's forecast with Meteorologist Danielle Miller",
-     "url": "https://www.wsoctv.com/weather/saturday-mornings-forecast-with-meteorologist-danielle-miller/66840f36-ee65-47fa-bcf1-46ec4e5d8927/",
-     "quelle": "WSOC TV"
+     "titel": "35 Skieurs Bloqués sur une Remontée Mécanique à Monts Jura",
+     "url": "https://www.lematin.ch/story/france-voisine-35-skieurs-bloques-sur-un-telepherique-a-monts-jura-103695188",
+     "quelle": "Le Matin"
     },
     {
-     "titel": "Boston weather today: Rain ends this morning as winds reach 80 kph and temperatures hit 12°C",
-     "url": "https://timesofindia.indiatimes.com/weather/us/boston-weather-today-rain-ends-this-morning-as-winds-reach-80-kph-and-temperatures-hit-12c/articleshow/137040243.cms",
-     "quelle": "The Times of India"
-    }
-   ]
-  },
-  {
-   "begriff": "spielplatz",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 21:40:00 -0800",
-   "news": [
-    {
-     "titel": "Seine-Saint-Denis: In einem der größten Parks der Île-de-France wird ein neuer inklusiver Spielplatz eröffnet",
-     "url": "https://www.sortiraparis.com/de/nachricht/in-paris/articles/362734-seine-saint-denis-ein-neuer-inklusiver-spielplatz-eroffnet-in-einem-der-grossten-parks-der-ile-de-france",
-     "quelle": "Sortir à Paris"
-    },
-    {
-     "titel": "Böller-Explosion: Bub (8) verliert auf Spielplatz drei Finger",
-     "url": "https://www.20min.ch/story/boeller-explosion-bub-8-geht-auf-den-spielplatz-und-verliert-drei-finger-103694387",
-     "quelle": "20 Minuten"
-    },
-    {
-     "titel": "Teenager erleidet in Kärnten schwere Handverletzung durch Böller",
-     "url": "https://nachrichten.jetzt/2026/12/teenager-erleidet-in-kaernten-schwere-handverletzung-durch-boeller/",
-     "quelle": "nachrichten.jetzt"
-    }
-   ]
-  },
-  {
-   "begriff": "meteo",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Thu, 31 Dec 2026 21:40:00 -0800",
-   "news": []
-  },
-  {
-   "begriff": "david vocat",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Thu, 31 Dec 2026 20:50:00 -0800",
-   "news": [
-    {
-     "titel": "\"It’s hard to be here again, but we can begin to turn the page\": in Crans-Montana, a leaden silence enveloped the Constellation as people gathered with the pain of remembrance",
-     "url": "https://www.letemps.ch/en/switzerland/valais/it-s-hard-to-be-here-again-but-we-can-begin-to-turn-the-page-in-crans-montana-a-leaden-silence-enveloped-the-constellation-as-people-gathered-with-the-pain-of-remembrance",
-     "quelle": "Le Temps"
-    },
-    {
-     "titel": "Crans-Montana prepares for a New Year’s Eve like no other",
-     "url": "https://www.swissinfo.ch/eng/various/crans-montana-a-new-years-eve-like-no-other/92617705",
-     "quelle": "SWI swissinfo.ch"
-    },
-    {
-     "titel": "A New Year’s Day Inferno in the Swiss Mountains",
-     "url": "https://www.newyorker.com/magazine/2027/01/04/a-new-years-day-inferno-in-the-swiss-mountains",
-     "quelle": "The New Yorker"
-    }
-   ]
-  },
-  {
-   "begriff": "michelle",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Thu, 31 Dec 2026 16:30:00 -0800",
-   "news": [
-    {
-     "titel": "‘You should feel like you didn’t get enough done’: New Mexico Gov. Lujan Grisham says goodbye",
-     "url": "https://sourcenm.com/2026/12/23/you-should-feel-like-you-didnt-get-enough-done-new-mexico-gov-lujan-grisham-says-goodbye/",
-     "quelle": "Source New Mexico"
-    },
-    {
-     "titel": "Governor Michelle Lujan Grisham. . Eight years ago, New Mexicans gave me the privilege of serving as their governor. I've thought about that trust every single day, and I'm grateful for it. Eight years ago, New Mexicans gave me the privilege of serving as their governor. I've thought about that trust every single day, and I'm grateful for it. Together, we did big things. New Mexico became the first state to make child care a right in law, and the only state that offers universal child care, free pre-K and free college. We added 150,000 jobs, including in rural communities. We put nearly a billion dollars back in families' pockets through tax cuts, and we're now among the top five states for reducing child poverty. And we showed that a state can grow its economy and protect its land at the same time: New Mexico generated 52% of its power from renewable sources last year, five years ahead of schedule. We were tested by a pandemic, by the largest wildfire in state history and by a fede",
-     "url": "https://www.facebook.com/GovMLG/videos/eight-years-ago-new-mexicans-gave-me-the-privilege-of-serving-as-their-governor/3755643321260322/",
-     "quelle": "Facebook"
-    },
-    {
-     "titel": "Gov. Michelle Lujan Grisham gives final message before leaving office",
-     "url": "https://www.kob.com/new-mexico/gov-michelle-lujan-grisham-gives-final-message-before-leaving-office/",
-     "quelle": "KOB 4"
+     "titel": "Ain. Coincés sur un télésiège, 35 skieurs dont 23 enfants évacués par les pompiers spécialisés",
+     "url": "https://www.lejsl.com/faits-divers-justice/2027/01/01/coinces-sur-un-telesiege-35-skieurs-dont-23-enfants-evacues-par-les-pompiers-specialises",
+     "quelle": "Le JSL"
     }
    ]
   }
@@ -5975,6 +6007,116 @@
       "titel": "‘You should feel like you didn’t get enough done’: New Mexico Gov. Lujan Grisham says goodbye",
       "url": "https://sourcenm.com/2026/12/23/you-should-feel-like-you-didnt-get-enough-done-new-mexico-gov-lujan-grisham-says-goodbye/",
       "quelle": "Source New Mexico"
+     }
+    ]
+   },
+   "al-nassr fc – al-hilal": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Today's match schedule and broadcast channels: Al Nassr and Al Hilal in the Riyadh derby, and Al Ahly face Suez Petrojet",
+      "url": "https://www.voiceofemirates.com/en/sport/2027/01/01/todays-match-schedule-and-broadcast-channels-al-nassr-and-al-hilal-in-the-riyadh-derby-and-al-ahly-face-suez-petrojet/",
+      "quelle": "صوت الإمارات"
+     }
+    ]
+   },
+   "glückspost": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "«GlüPo»-Ranking: Das sind die 50 schönsten Frauen der Schweiz",
+      "url": "https://www.blick.ch/people-tv/schweiz/gluepo-ranking-das-sind-die-50-schoensten-frauen-der-schweiz/sm83k0q",
+      "quelle": "Blick"
+     }
+    ]
+   },
+   "lucas pinheiro braathen": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "2026–27 Alpine World Cup Standings: Shiffrin Is Back",
+      "url": "https://skiracing.com/2026-27-alpine-world-cup-year-end-review/",
+      "quelle": "Ski Racing Media"
+     }
+    ]
+   },
+   "luca de meo gucci": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Kering chief’s comments could breach code of ethics, experts say",
+      "url": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
+      "quelle": "Financial Times"
+     }
+    ]
+   },
+   "finance": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-notch-single-digit-gains-in-2026-despite-late-year-slump-210149147.html",
+      "quelle": "Yahoo Finance"
+     }
+    ]
+   },
+   "christoph blocher": {
+    "traffic": 1000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Christoph Blocher: So schwer war seine Lungenentzündung",
+      "url": "https://www.srf.ch/news/schweiz/schwere-lungenentzuendung-christoph-blocher-meldet-sich-aus-rehaklinik-zurueck",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "gary anderson": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "World Darts Championship 2027 LIVE: Ross Smith beats Gary Anderson in quarter-finals - scores, results & updates",
+      "url": "https://www.bbc.com/sport/darts/live/cjvg2v5dypyxt",
+      "quelle": "BBC"
+     }
+    ]
+   },
+   "appenzell24.ch": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Silvesterchlaustreiben bei «wederigem» Wetter",
+      "url": "https://appenzell24.ch/news/chlaustreiben-bei-wederigem-wetter/",
+      "quelle": "Appenzell24.ch"
+     }
+    ]
+   },
+   "neige": {
+    "traffic": 20000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Tempête Eric : des rafales à 138 km/h et de la neige en Suisse",
+      "url": "https://www.rts.ch/info/suisse/2027/article/tempete-eric-des-rafales-a-138-km-h-et-de-la-neige-en-suisse-29463862.html",
+      "quelle": "rts.ch"
+     }
+    ]
+   },
+   "monts jura": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Ain. 35 skieurs bloqués sur une remontée mécanique de Mijoux secourus par les pompiers",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/01/35-skieurs-bloques-sur-une-remontee-mecanique-de-mijoux-recourus-par-les-pompiers",
+      "quelle": "Le Progrès"
      }
     ]
    }
