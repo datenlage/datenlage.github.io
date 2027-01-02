@@ -1,5 +1,5 @@
 {
- "naechstes_jahr": 2000,
+ "naechstes_jahr": 1999,
  "untergrenze": 2000,
  "offene_nachrecherche": [
   "2021: Versuchte Femizide lückenhaft (nur 2 gefunden; 20 Minuten nennt für 2021 acht versuchte Femizide). Medienmitteilungs-Archive der Kantonspolizeien durchsehen, v. a. Romandie, TI. Ausserdem fehlen vermutlich vollendete Fälle in Mai, September und November 2021",
@@ -98,7 +98,10 @@
   "2001: Erste Recherche abgeschlossen, aber stark lückenhaft – 9 Fälle erfasst (5 vollendete Femizide, 1 möglicher Femizid, 3 versuchte Femizide; 6 getötete Frauen, da in La Chaux-de-Fonds 2 Frauen getötet wurden, dazu weitere Kinder in Au-Wädenswil, Melano, Jongny). BFS-Bericht «Homicides dans le couple» (2008, Grafik) deutet für 2001 auf rund 22 in Paarbeziehungen getötete Frauen und rund 30 Versuche hin – es fehlen also viele Fälle. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet. Nicht abrufbar: letemps.ch (Archiv/Monatsindizes letemps.ch/archive/2001MM), news.ch-Einzelartikel (nur Tagesübersichten news.ch/letztemeldungen/TT.MM.2001/ teilweise), rero-PDFs nur Anfang lesbar, RSI/CdT/laRegione 2001 nicht online; Polizeimeldungen (bs.ch, vd.ch) erst ab 2002",
   "2001: Hinweise ohne Quelle/Datum – news.ch-Titel «Mord in Kirchlindach: Täter ist geständig» (ID 70767, ca. Nov./Dez. 2001, Opfer?), «Mord von Spiez: Neue Hinweise» (52937, ca. Juni 2001, Opfer?), «Winkel ZH: Tödliche Messerstiche» (27369, Ende 2000/Anfang 2001?); Le-Temps-Titel ohne Datum: «Drame à Lutry: une jeune fille abattue», «Meurtre en famille sur les hauts de Vevey», «Deux jeunes femmes poignardées à Lausanne: l'énigme d'un drame tamoul», «Vaud: il voulait tuer sa femme pour ne pas la perdre», «Un sexagénaire avoue le meurtre de son épouse», «Le corps d'une jeune femme découvert dans le canton de Zurich»",
   "2001: Fehlende Angaben/Verfahrensstand – La Chaux-de-Fonds NE (genaues Tatdatum vor dem Fund 31.03., Rechtskraft lebenslänglich 2002), VS 10.07.2001 (Versuch; Gemeinde, Urteil nach BGer-Rückweisung 2004 – bleibt es ein Tötungsversuch?), VD Est vaudois 19.08.2001 (Gemeinde), Au-Wädenswil ZH (genaues Datum, Fund ca. 02.10.), Jongny VD (Datum, Alter), Luzern 11.10.2001 (Alter des Opfers), ZH 02.11.2001 (Gemeinde, neues Urteil nach Kassationsgericht 2005), SH 15.12.2001 (Gemeinde, Alter)",
-  "2001: Grenzfall Serientötungen Betagtenzentrum Eichhof Luzern (9 betagte Frauen, Jan.–Juni 2001) – siehe Issue #27"
+  "2001: Grenzfall Serientötungen Betagtenzentrum Eichhof Luzern (9 betagte Frauen, Jan.–Juni 2001) – siehe Issue #27",
+  "2000: Erste Recherche abgeschlossen, aber stark lückenhaft – nur 4 Fälle erfasst (2 vollendete Femizide, 1 weiterer vollendeter Femizid mit Täter-Suizid, 1 versuchter Femizid). Laut einer von der Uni Fribourg gehosteten Studie (perso.unifr.ch/derechopenal/assets/files/temas/t_20080528_94.pdf) wurden 2000 in der Schweiz 17 Frauen im häuslichen Bereich getötet. Für die Deutschschweiz (ZH, Ostschweiz, Zentralschweiz, BE, AG, BL) und das Tessin wurde kein belegter Fall gefunden; Zeitungsarchive (news.ch, letemps.ch, Beobachter, doc.rero.ch-PDFs) waren nicht oder nur teilweise abrufbar. Die ältere offene Nachrecherche wurde in diesem Lauf nicht bearbeitet",
+  "2000: Fehlende Angaben – Basel 13.12.2000 (Gemeinde in den Quellen nicht genannt), Genf 17.12.2000 (Gemeinde, Alter), Corsier-sur-Vevey VD (genaues Tatdatum, Fund Ende Mai 2000); Hinweise ohne Inhalt: Beobachter «Ein Messerstich beendet 30 Jahre Ehe» (Jahr/Ort?), Le-Temps-Titel ohne Datum zu Genfer Prozessen («Un sexagénaire jugé à Genève pour le meurtre de sa femme», «Douze ans de prison pour un mari meurtrier»)",
+  "2000: Grenzfälle Wohlen AG (Dreifachmord an Frauen, Okt. 2000) und Dulliken SO (Schiesserei im Restaurant, 04.02.2000) – siehe Issue #28"
  ],
  "erledigt": [
   2026,
@@ -126,6 +129,7 @@
   2004,
   2003,
   2002,
-  2001
+  2001,
+  2000
  ]
 }

@@ -11044,7 +11044,105 @@
    "aktualisiert": "2027-01-02T00:38:07+00:00",
    "einstufung": "femizid",
    "begruendung": null
+  },
+  {
+   "id": "r2000-04",
+   "datum": "2000-12-17",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": null,
+   "kanton": "GE",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": null,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": "Messer",
+   "verfahren": "verurteilt (rechtskräftig)",
+   "weitere_opfer": "Der Ehemann erstach seine Frau mit einem Messerstich ins Herz; die älteste Tochter sah die Tat (Gemeinde nicht bekannt). Cour d'assises Genf 18.06.2002: vorsätzliche Tötung, 10 Jahre Zuchthaus; vom Bundesgericht am 05.03.2003 bestätigt.",
+   "berichte": [
+    "https://servat.unibe.ch/dfr/bger/2003/030305_6S-13-2003.html",
+    "https://servat.unibe.ch/dfr/bger/2003/030305_6P-3-2003.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-02T03:45:04+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2000-03",
+   "datum": "2000-12-13",
+   "datum_ungefaehr": false,
+   "versuch": false,
+   "gemeinde": null,
+   "kanton": "BS",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 23,
+   "alter_taeter": 28,
+   "beziehung": "Ex-Partner",
+   "tatwaffe": "Würgen und Dolch",
+   "verfahren": "verurteilt (rechtskräftig)",
+   "weitere_opfer": "Der Tatverdächtige würgte seine Ex-Freundin in deren Wohnung und schnitt ihr mit einem Dolch die Kehle durch; Auslöser war die Trennung und ihre Heiratspläne mit einem anderen Mann, zuvor wiederholte Gewalt. Er floh ins Ausland und wurde erst 2016 verurteilt (Mord); Appellationsgericht BS 2019: 16½ Jahre, vom Bundesgericht am 19.02.2020 bestätigt.",
+   "berichte": [
+    "https://www.cash.ch/news/44-jahriger-tamile-nach-16-jahren-basel-wegen-mord-verurteilt-525390",
+    "https://servat.unibe.ch/dfr/bger/2020/200219_6B_1366-2019.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-02T03:45:04+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2000-02",
+   "datum": "2000-05-15",
+   "datum_ungefaehr": true,
+   "versuch": false,
+   "gemeinde": "Corsier-sur-Vevey",
+   "kanton": "VD",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": 24,
+   "alter_taeter": 23,
+   "beziehung": "Partner / Ehemann",
+   "tatwaffe": null,
+   "verfahren": "Täter tot / kein Verfahren",
+   "weitere_opfer": "Ende Mai 2000 wurden in einem Waldstück die seit Wochen toten Körper eines jungen Ehepaars aus Moldawien gefunden; laut Untersuchungsrichter ein Beziehungsdelikt – der Ehemann soll seine Frau getötet und sich danach erhängt haben. Tatzeitpunkt nur ungefähr bekannt (einige Wochen vor dem Fund, Meldung 30.05.2000).",
+   "berichte": [
+    "https://www.swissinfo.ch/eng/demographics/crime-of-passion-enacted-at-chaplin-home-in-switzerland/1504844"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-02T03:45:04+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
+  },
+  {
+   "id": "r2000-01",
+   "datum": "2000-01-01",
+   "datum_ungefaehr": false,
+   "versuch": true,
+   "gemeinde": "Bagnes",
+   "kanton": "VS",
+   "lat": null,
+   "lon": null,
+   "ortsgenauigkeit": null,
+   "alter_opfer": null,
+   "alter_taeter": 26,
+   "beziehung": "Ex-Partner",
+   "tatwaffe": "Schusswaffe (Sturmgewehr)",
+   "verfahren": "verurteilt (rechtskräftig)",
+   "weitere_opfer": "In der Neujahrsnacht lauerte der Tatverdächtige seiner Ex-Partnerin, die sich im August 1999 von ihm getrennt hatte, in Villette auf und schoss mehrmals mit dem Sturmgewehr auf sie; sie überlebte lebensgefährlich verletzt. Bezirksgericht Entremont 2002 und Kantonsgericht VS: versuchter Mord, 8 Jahre Zuchthaus; vom Bundesgericht am 11.03.2003 bestätigt.",
+   "berichte": [
+    "https://servat.unibe.ch/dfr/bger/2003/030311_6S-21-2003.html"
+   ],
+   "erfasst": "Recherche",
+   "aktualisiert": "2027-01-02T03:45:04+00:00",
+   "einstufung": "femizid",
+   "begruendung": null
   }
  ],
- "aktualisiert": "2027-01-02T00:39:09+00:00"
+ "aktualisiert": "2027-01-02T03:45:04+00:00"
 }
