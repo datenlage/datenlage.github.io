@@ -1,219 +1,235 @@
 {
- "aktualisiert": "2027-01-01T23:50:14+00:00",
+ "aktualisiert": "2027-01-02T06:43:32+00:00",
  "aktuell": [
   {
-   "begriff": "cnn",
+   "begriff": "feu d'artifice",
    "traffic": 100,
    "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 15:30:00 -0800",
+   "seit": "Fri, 1 Jan 2027 22:00:00 -0800",
    "news": [
     {
-     "titel": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
-     "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882",
-     "quelle": "People.com"
+     "titel": "En Suisse comme chez nos voisins, les feux d’artifice ont fait des ravages pour le Nouvel An",
+     "url": "https://www.letemps.ch/suisse/en-suisse-comme-chez-nos-voisins-les-feux-d-artifice-ont-fait-des-ravages-pour-le-nouvel-an",
+     "quelle": "Le Temps"
     },
     {
-     "titel": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
-     "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid",
-     "quelle": "CNN"
+     "titel": "Ce Nouvel An marque le début de la fin des pétards en Suisse",
+     "url": "https://www.watson.ch/fr/suisse/fete/972584710-petards-et-fusees-a-nouvel-an-voici-ce-qui-est-permis",
+     "quelle": "Watson"
     },
     {
-     "titel": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
-     "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/",
-     "quelle": "Forbes"
+     "titel": "Feux d'artifice : les ventes bondissent en Suisse avant l'interdiction",
+     "url": "https://www.rts.ch/info/economie/2026/article/feux-d-artifice-les-ventes-bondissent-en-suisse-avant-l-interdiction-29463264.html",
+     "quelle": "rts.ch"
     }
    ]
   },
   {
-   "begriff": "iran",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Fri, 1 Jan 2027 14:50:00 -0800",
+   "begriff": "wetter",
+   "traffic": 50000,
+   "traffic_text": "50000+",
+   "seit": "Fri, 1 Jan 2027 21:50:00 -0800",
    "news": [
     {
-     "titel": "Live updates: Explosions heard in Tehran and elsewhere, according to Iranian media",
-     "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes",
-     "quelle": "CNN"
-    },
-    {
-     "titel": "Iran state media says explosions reported in Tehran and across country - follow live",
-     "url": "https://www.bbc.com/news/live/cm9wwgg2vnk9t",
-     "quelle": "BBC"
-    },
-    {
-     "titel": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-     "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel",
-     "quelle": "Axios"
-    }
-   ]
-  },
-  {
-   "begriff": "wizards – spurs",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 14:40:00 -0800",
-   "news": [
-    {
-     "titel": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
-     "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/",
-     "quelle": "Buttondown"
-    },
-    {
-     "titel": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
-     "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/",
-     "quelle": "Washington City Paper"
-    },
-    {
-     "titel": "Spurs Wizards Basketball",
-     "url": "https://www.idahostatejournal.com/sports/national/spurs-wizards-basketball/image_647dd00f-06dc-5ac3-9920-db02b347f9ca.html",
-     "quelle": "Idaho State Journal"
-    }
-   ]
-  },
-  {
-   "begriff": "flightradar24",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 13:50:00 -0800",
-   "news": [
-    {
-     "titel": "Aviation bill stemming from 2025 midair crash over Potomac River signed into law",
-     "url": "https://www.espn.com/olympics/story/_/id/50929328/aviation-bill-stemming-25-potomac-crash-becomes-law",
-     "quelle": "ESPN"
-    },
-    {
-     "titel": "ROTOR Act becomes law",
-     "url": "https://www.flightradar24.com/blog/aviation-news/aviation-safety/rotor-act-becomes-law/",
-     "quelle": "Flightradar24"
-    },
-    {
-     "titel": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
-     "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
-     "quelle": "Fox News"
-    }
-   ]
-  },
-  {
-   "begriff": "ducks – devils",
-   "traffic": 500,
-   "traffic_text": "500+",
-   "seit": "Fri, 1 Jan 2027 13:10:00 -0800",
-   "news": [
-    {
-     "titel": "2026-27 Gamethread #42: New Jersey Devils at Anaheim Ducks",
-     "url": "https://www.allaboutthejersey.com/devils-games/76947/2026-27-gamethread-42-new-jersey-devils-at-anaheim-ducks",
-     "quelle": "All About The Jersey"
-    },
-    {
-     "titel": "Devils Ducks Hockey",
-     "url": "https://www.corsicanadailysun.com/sports/national_sports/devils-ducks-hockey/image_aa2a8dd9-7a0b-54ea-baa9-4d7e343c72f9.html",
-     "quelle": "Corsicana Daily Sun"
-    },
-    {
-     "titel": "A Day in Anaheim | DEVILS DOWNLOAD",
-     "url": "https://www.nhl.com/devils/video/a-day-in-anaheim-devils-download-6410383911112",
-     "quelle": "NHL.com"
-    }
-   ]
-  },
-  {
-   "begriff": "luke littler",
-   "traffic": 1000,
-   "traffic_text": "1000+",
-   "seit": "Fri, 1 Jan 2027 13:10:00 -0800",
-   "news": [
-    {
-     "titel": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – live",
-     "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries",
-     "quelle": "The Guardian"
-    },
-    {
-     "titel": "World Darts Championship: Why Luke Littler vs Luke Humphries semi-final at Alexandra Palace will be 'absolute belter'",
-     "url": "https://www.skysports.com/darts/live-blog/13628868/world-darts-championship-live-luke-littler-luke-humphries-gary-anderson-in-quarter-final-action-at-alexandra-palace",
-     "quelle": "Sky Sports"
-    },
-    {
-     "titel": "Did Andrew Gilding beat Luke Humphries? No, Humphries won their world darts quarter-final 5-1",
-     "url": "https://www.nacionale.com/en/articles/andrew-gilding-luke-humphries-result-world-darts-championship-quarter-final",
-     "quelle": "Nacionale"
-    }
-   ]
-  },
-  {
-   "begriff": "auf und davon",
-   "traffic": 100,
-   "traffic_text": "100+",
-   "seit": "Fri, 1 Jan 2027 12:40:00 -0800",
-   "news": [
-    {
-     "titel": "Schweizer Auswanderer – Costa Rica, Frankreich, Colorado | Das Update 2026",
-     "url": "https://www.srf.ch/play/tv/auf-und-davon/video/schweizer-auswanderer---costa-rica-frankreich-colorado--das-update-2026?urn=urn:srf:video:02d7b0fa-29d9-4574-bfdd-9906b9fa5b5e",
+     "titel": "Windiger Jahreswechsel - Sturmtief «Eric» – was kommt ab heute auf uns zu?",
+     "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-ab-heute-auf-uns-zu",
      "quelle": "SRF"
     },
     {
-     "titel": "Mit über 100 Tieren ins Ausland – diese Schweizer wagen das Abenteuer",
-     "url": "https://www.bluewin.ch/de/lifestyle/reisen/mit-ueber-100-tieren-ins-ausland-diese-schweizer-wagen-das-abenteuer-li.3719028",
-     "quelle": "blue News"
+     "titel": "«Bin schockiert»: So erlebt die Community das Sturmtief Eric",
+     "url": "https://www.20min.ch/story/wetter-bin-schockiert-so-erlebt-die-community-das-sturmtief-eric-103695304",
+     "quelle": "20 Minuten"
     },
     {
-     "titel": "Auf und davon am 02. Januar 2027 um 15:10 Uhr auf SF 1",
-     "url": "https://www.tvmovie.de/tv/auf-und-davon-epg-241941934",
-     "quelle": "TV Movie"
+     "titel": "Stürmischer Start ins Jahr: Luzern verschiebt Feuerwerk, Skipisten bleiben zu",
+     "url": "https://www.nzz.ch/panorama/stuermischer-jahresstart-feuerwerk-in-luzern-vertagt-skipisten-geschlossen-ld.10105770",
+     "quelle": "NZZ"
     }
    ]
   },
   {
-   "begriff": "luzerner kantonsspital",
+   "begriff": "meteorologia",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 12:30:00 -0800",
+   "seit": "Fri, 1 Jan 2027 21:40:00 -0800",
    "news": [
     {
-     "titel": "Luzern behandelt Lungenkrebs erstmals mit Mikrowellenstrahlung",
-     "url": "https://www.luzernerzeitung.ch/zentralschweiz/kanton-luzern/luzerner-kantonsspital-testet-mikrowellenstrahlung-gegen-lungenkrebs-ld.4291154",
-     "quelle": "Luzerner Zeitung"
+     "titel": "Previsão do tempo para Belo Horizonte hoje: queda nas temperaturas e muitas nuvens à noite",
+     "url": "https://revistaforum.com.br/clima/belo-horizonte-previsao-02-01-2027/",
+     "quelle": "Revista Fórum"
     },
     {
-     "titel": "Lungenkrebs: LUKS setzt Bronchoskopie-Roboter zur Therapie ein",
-     "url": "https://www.medinside.ch/de/lungenkrebs-luks-setzt-bronchoskopie-roboter-zur-therapie-ein-20261228",
-     "quelle": "Medinside"
+     "titel": "Calor de até 40°C e retorno das chuvas marcam primeira semana de 2027 em MG",
+     "url": "https://www.metropoles.com/minas-gerais/calor-de-ate-40c-e-retorno-das-chuvas-marcam-primeira-semana-de-2027-em-mg",
+     "quelle": "Metrópoles"
     },
     {
-     "titel": "Schweizer Premiere in Luzern: Ärzte behandeln Lungenkrebs mit neuer Methode",
-     "url": "https://www.bote.ch/nachrichten/zentralschweiz/luzerner-kantonsspital-testet-mikrowellenstrahlung-gegen-lungenkrebs-art-1739369",
-     "quelle": "www.bote.ch"
+     "titel": "Santos Dumont tem risco de chuva isolada nesta sexta-feira, aponta previsão do Inmet",
+     "url": "https://portal14b.com.br/Publicacao.aspx?id=721961",
+     "quelle": "Portal 14B"
     }
    ]
   },
   {
-   "begriff": "gin",
-   "traffic": 200,
-   "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 12:30:00 -0800",
+   "begriff": "météo",
+   "traffic": 2000,
+   "traffic_text": "2000+",
+   "seit": "Fri, 1 Jan 2027 21:30:00 -0800",
    "news": [
     {
-     "titel": "The World’s Best 2026 Gin-According To The Top Spirit Competitions",
-     "url": "https://www.forbes.com/sites/joemicallef/2026/12/29/the-worlds-best-2026-gin-according-to-the-top-spirit-competitions/",
-     "quelle": "Forbes"
+     "titel": "Météo: vents violents puis neige en plaine, ce que réserve le week-end en Suisse romande",
+     "url": "https://www.24heures.ch/meteo-dun-temps-tempetueux-ce-week-end-a-un-lundi-radieux-246689794500",
+     "quelle": "24 Heures"
     },
     {
-     "titel": "Want a Truly Dry Martini? San Francisco's Junipero Gin Was Built for It",
-     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/want-truly-dry-martini-san-164500699.html",
-     "quelle": "Yahoo"
+     "titel": "Météo du jour: un mardi sec et partagé avant le retour de la pluie",
+     "url": "https://www.24heures.ch/meteo-un-mardi-sec-et-partage-avant-le-retour-de-la-pluie-569890523174",
+     "quelle": "24 Heures"
     },
     {
-     "titel": "Trade deals bring New Year cheer! Swiss chocolates, Scotch whisky, beer, British cars, wines & more to ge",
-     "url": "https://timesofindia.indiatimes.com/business/india-business/trade-deals-bring-new-year-cheer-swiss-chocolates-scotch-whisky-british-cars-wines-more-to-get-cheaper-from-january-1-2027-check-full-list/articleshow/137200279.cms",
-     "quelle": "The Times of India"
+     "titel": "Météo du jour: grisaille et faibles bruines ce lundi sur la Suisse romande",
+     "url": "https://www.24heures.ch/meteo-grisaille-tenace-sur-la-suisse-romande-ce-lundi-766866401308",
+     "quelle": "24 Heures"
     }
    ]
   },
   {
-   "begriff": "погода завтра",
+   "begriff": "weather",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Fri, 1 Jan 2027 21:30:00 -0800",
+   "news": [
+    {
+     "titel": "Legambiente Report: 244 extreme weather events since 2015, Lazio the hardest-hit region in Italy",
+     "url": "https://www.agenzianova.com/en/news/Legambiente-report%3A-244-extreme-weather-events-since-2015--Lazio-the-hardest-hit-region-in-Italy/",
+     "quelle": "Agenzia Nova"
+    },
+    {
+     "titel": "Environmental report: 244 extreme weather events in Italy since 2015",
+     "url": "https://www.voiceofemirates.com/en/lifestyle/2027/01/02/environmental-report-244-extreme-weather-events-in-italy-since-2015/",
+     "quelle": "صوت الإمارات"
+    },
+    {
+     "titel": "Tuscany: 2026 set to be an exceptional year for extreme weather events",
+     "url": "https://firenze.repubblica.it/en/news/2026/12/30/news/tuscany_2026_set_to_be_an_exceptional_year_for_extreme_weather_events-425835442/",
+     "quelle": "la Repubblica"
+    }
+   ]
+  },
+  {
+   "begriff": "bild",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 21:20:00 -0800",
+   "news": [
+    {
+     "titel": "Krieg im Nahen Osten - USA und Israel: Militäroperation gegen den Iran gestartet",
+     "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-und-israel-militaeroperation-gegen-den-iran-gestartet",
+     "quelle": "SRF"
+    },
+    {
+     "titel": "Briefing am Samstagmorgen",
+     "url": "https://www.nzz.ch/briefing/briefing-am-samstagmorgen-ld.10106312",
+     "quelle": "NZZ"
+    },
+    {
+     "titel": "Trump greift erneut den Iran an - jetzt wird der Ruf nach einem Impeachment lauter",
+     "url": "https://www.tagesanzeiger.ch/iran-trump-laesst-erneut-den-iran-angreifen-demokraten-sind-empoert-720546685740",
+     "quelle": "Tages-Anzeiger"
+    }
+   ]
+  },
+  {
+   "begriff": "google",
+   "traffic": 500,
+   "traffic_text": "500+",
+   "seit": "Fri, 1 Jan 2027 20:30:00 -0800",
+   "news": [
+    {
+     "titel": "Google raises Pixel 11 prices by up to $350",
+     "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "quelle": "The Verge"
+    },
+    {
+     "titel": "Google Adds Massive Price Increases to Pixel 11 Pro Series",
+     "url": "https://www.droid-life.com/2027/01/01/google-adds-massive-price-increases-to-pixel-11-pro-series/",
+     "quelle": "Droid Life"
+    },
+    {
+     "titel": "Google hikes Pixel 11 prices in the US, UK, Germany, and Japan",
+     "url": "https://www.phonearena.com/news/pixel-11-series-prices-now-higher-in-several-countries_id185889",
+     "quelle": "PhoneArena"
+    }
+   ]
+  },
+  {
+   "begriff": "emirates",
+   "traffic": 100,
+   "traffic_text": "100+",
+   "seit": "Fri, 1 Jan 2027 20:00:00 -0800",
+   "news": [
+    {
+     "titel": "Dubai Flights Affected by Partial Closure of U.A.E. Airspace",
+     "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/dubai-flights-impacted-due-to-partial-closure-of-u-a-e-airspace-UruelqoXZ0rggV6HUw0v",
+     "quelle": "WSJ"
+    },
+    {
+     "titel": "Air India, IndiGo and Emirates issue advisories amid fresh US-Israel strikes on Iran",
+     "url": "https://www.thenewsminute.com/news/air-india-indigo-and-emirates-issue-advisories-amid-fresh-us-israel-strikes-on-iran",
+     "quelle": "The News Minute"
+    },
+    {
+     "titel": "'One Battle After Another': Fresh US Strikes Put India's Aviation At Risk",
+     "url": "https://www.ndtv.com/business-news/us-iran-war-how-rising-oil-prices-could-hit-india-aviation-sector-raise-airfares-12540880",
+     "quelle": "NDTV"
+    }
+   ]
+  },
+  {
+   "begriff": "dubai",
    "traffic": 200,
    "traffic_text": "200+",
-   "seit": "Fri, 1 Jan 2027 12:10:00 -0800",
-   "news": []
+   "seit": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "titel": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+     "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+     "quelle": "The New York Times"
+    },
+    {
+     "titel": "Iran fires missiles after new joint US-Israeli attack",
+     "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities",
+     "quelle": "Al Jazeera"
+    },
+    {
+     "titel": "IRGC Lists Enemy Targets Destroyed in Counterattacks - Politics news - Tasnim News Agency",
+     "url": "https://www.tasnimnews.ir/en/news/2027/01/02/3786846/irgc-lists-enemy-targets-destroyed-in-counterattacks",
+     "quelle": "Tasnim"
+    }
+   ]
+  },
+  {
+   "begriff": "bbc news",
+   "traffic": 200,
+   "traffic_text": "200+",
+   "seit": "Fri, 1 Jan 2027 16:30:00 -0800",
+   "news": [
+    {
+     "titel": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+     "url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+     "quelle": "BBC"
+    },
+    {
+     "titel": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+     "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+     "quelle": "CNBC"
+    },
+    {
+     "titel": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+     "url": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+     "quelle": "Financial Times"
+    }
+   ]
   }
  ],
  "tage": {
@@ -6207,6 +6223,118 @@
     "traffic": 200,
     "gesehen": 1,
     "news": []
+   }
+  },
+  "2027-01-02": {
+   "feu d'artifice": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "En Suisse comme chez nos voisins, les feux d’artifice ont fait des ravages pour le Nouvel An",
+      "url": "https://www.letemps.ch/suisse/en-suisse-comme-chez-nos-voisins-les-feux-d-artifice-ont-fait-des-ravages-pour-le-nouvel-an",
+      "quelle": "Le Temps"
+     }
+    ]
+   },
+   "wetter": {
+    "traffic": 50000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Windiger Jahreswechsel - Sturmtief «Eric» – was kommt ab heute auf uns zu?",
+      "url": "https://www.srf.ch/news/schweiz/windiger-jahreswechsel-sturmtief-eric-was-kommt-ab-heute-auf-uns-zu",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "meteorologia": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Previsão do tempo para Belo Horizonte hoje: queda nas temperaturas e muitas nuvens à noite",
+      "url": "https://revistaforum.com.br/clima/belo-horizonte-previsao-02-01-2027/",
+      "quelle": "Revista Fórum"
+     }
+    ]
+   },
+   "météo": {
+    "traffic": 2000,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Météo: vents violents puis neige en plaine, ce que réserve le week-end en Suisse romande",
+      "url": "https://www.24heures.ch/meteo-dun-temps-tempetueux-ce-week-end-a-un-lundi-radieux-246689794500",
+      "quelle": "24 Heures"
+     }
+    ]
+   },
+   "weather": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Legambiente Report: 244 extreme weather events since 2015, Lazio the hardest-hit region in Italy",
+      "url": "https://www.agenzianova.com/en/news/Legambiente-report%3A-244-extreme-weather-events-since-2015--Lazio-the-hardest-hit-region-in-Italy/",
+      "quelle": "Agenzia Nova"
+     }
+    ]
+   },
+   "bild": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Krieg im Nahen Osten - USA und Israel: Militäroperation gegen den Iran gestartet",
+      "url": "https://www.srf.ch/news/international/nahost/krieg-im-nahen-osten-usa-und-israel-militaeroperation-gegen-den-iran-gestartet",
+      "quelle": "SRF"
+     }
+    ]
+   },
+   "google": {
+    "traffic": 500,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Google raises Pixel 11 prices by up to $350",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "quelle": "The Verge"
+     }
+    ]
+   },
+   "emirates": {
+    "traffic": 100,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Dubai Flights Affected by Partial Closure of U.A.E. Airspace",
+      "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/dubai-flights-impacted-due-to-partial-closure-of-u-a-e-airspace-UruelqoXZ0rggV6HUw0v",
+      "quelle": "WSJ"
+     }
+    ]
+   },
+   "dubai": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Live Updates: U.S. and Israel Launch Fresh Strikes on Iran, Reigniting War",
+      "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes",
+      "quelle": "The New York Times"
+     }
+    ]
+   },
+   "bbc news": {
+    "traffic": 200,
+    "gesehen": 1,
+    "news": [
+     {
+      "titel": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "url": "https://www.bbc.com/news/articles/cv4gg681zw37o",
+      "quelle": "BBC"
+     }
+    ]
    }
   }
  }
